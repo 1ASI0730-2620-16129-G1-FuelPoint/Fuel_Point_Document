@@ -262,8 +262,8 @@ En esta sección se presentan los esquemas estructurales (wireframes) de baja fi
   <img src="./../assets/chapter-4/Wireframe1.png" alt="Wireframe" width="100%"/>
 </div>
 
-* **Header (Navegación):** Se utiliza una organización horizontal fija con el logotipo a la izquierda, los enlaces de navegación centralizados (*Home, How it works, Benefits, Pricing, Testimonials, Contact) y el botón principal de *Call to Action (*"Request a Demo"*) resaltado a la derecha para incentivar la conversión inmediata.
-* **Hero Section (Home):** Ocupa la primera vista con un título de propuesta de valor centrado, un subtítulo descriptivo y un botón primario de "Request a Demo", acompañado de un placeholder (caja gris) para una imagen representativa del dashboard de Full-Tank a la derecha.
+* **Header (Navegación):** Se utiliza una organización horizontal fija con el logotipo a la izquierda, los enlaces de navegación centralizados (*Home, How it works, Benefits, Pricing, Testimonials, Contact*) y el botón principal de *Call to Action* (*"Request a Demo"*) resaltado a la derecha para incentivar la conversión inmediata.
+* **Hero Section (Home):** Ocupa la primera vista con un título de propuesta de valor centrado, un subtítulo descriptivo y un botón primario de "Request a Demo", acompañado de un marcador de imagen para una vista representativa del dashboard de FullTank a la derecha.
 * **Body Sections:**
   * **How it works:** Se organiza secuencialmente en 3 o 4 columnas, mostrando los pasos del flujo operativo.
   * **Benefits & Testimonials:** Se estructuran de forma matricial para facilitar la lectura de características clave y generar confianza al mostrar los casos de éxito de otras empresas.
@@ -272,25 +272,25 @@ En esta sección se presentan los esquemas estructurales (wireframes) de baja fi
 
 ### 4.3.2 Landing Page Mock-up
 
-**Hero de nuestra landing:** El hero de nuestra plataforma FullTank presenta una grafica principal relacionada con la gestión eficiente de combustible en entornos industriales, transmitiendo control, tecnología y optimización. Incluye un título claro: "Leave the chaos. behind. Manage fuel like a pro". Una breve descripción resume la propuesta de valor, destacando la automatización del proceso de compra y distribución. Un botón de llamado a la acción "Comenzar ahora" invita a los usuarios a iniciar su experiencia. En la parte superior, una barra de navegación permite acceder fácilmente a todas las secciones, garantizando una experiencia fluida e intuitiva.
+**Hero de nuestra landing:** El hero de nuestra plataforma FullTank presenta una gráfica principal relacionada con la gestión eficiente de combustible en entornos industriales, transmitiendo control, tecnología y optimización. Incluye un título claro: "Leave the chaos behind. Manage fuel like a pro". Una breve descripción resume la propuesta de valor, destacando la automatización del proceso de compra y distribución. Un botón de llamado a la acción "Comenzar ahora" invita a los usuarios a iniciar su experiencia. En la parte superior, una barra de navegación permite acceder fácilmente a todas las secciones, garantizando una experiencia fluida e intuitiva.
 
-![alt text](../assets/chapter-4/landing1.png)
+![Mock-up de la sección Hero de la Landing Page de FullTank](../assets/chapter-4/landing1.png)
 
 
-**Features:** La sección de "Features" muestra las funcionalidades clave de FullTank. El diseño sigue una forma de cards para la facil lectura
+**Features:** La sección de "Features" muestra las funcionalidades clave de FullTank. El diseño sigue una forma de cards para la fácil lectura.
 
-![alt text](../assets/chapter-4/landing2.png)
+![Mock-up de la sección Features de la Landing Page de FullTank](../assets/chapter-4/landing2.png)
 
 **About Us:** La sección "About Us" presenta a FuelPoint, la empresa detrás de FullTank. Aquí compartimos nuestra misión de digitalizar la gestión de combustible y nuestros valores de innovación, eficiencia y confiabilidad.
-![alt text](../assets/chapter-4/landing3.png)
+![Mock-up de la sección About Us de la Landing Page de FullTank](../assets/chapter-4/landing3.png)
 
 **Plans:** En la sección "Plans", detallamos los planes de suscripción disponibles. Las tarjetas incluyen opciones como "Plan Starter" y "Plan Pro", mostrando precios, características y beneficios. También se ofrece la opción de visualizar precios mensuales o anuales, facilitando la elección según las necesidades del cliente.
 
-![alt text](../assets/chapter-4/landing4.png)
+![Mock-up de la sección Plans de la Landing Page de FullTank](../assets/chapter-4/landing4.png)
 
 **Footer:** El Footer de la landing page contiene enlaces útiles y recursos adicionales.
 
-![alt text](../assets/chapter-4/landing5.png)
+![Mock-up de la sección Footer de la Landing Page de FullTank](../assets/chapter-4/landing5.png)
 ---
 
 ## 4.4 Web Applications UX/UI Design
@@ -424,7 +424,7 @@ Este wireframe muestra una pantalla de detalle de una orden, cuyo propósito es 
 
 **Wireframe 15**
 
-Este wireframe muestra una pantalla para gestionar solicitudes entrantes de proveedores, donde el usuario puede revisar y tomar acciones sobre pedidos de forma rápida, usando filtros y una tabla con las solicitudes
+Este wireframe muestra una pantalla para gestionar solicitudes entrantes de proveedores, donde el usuario puede revisar y tomar acciones sobre pedidos de forma rápida, usando filtros y una tabla con las solicitudes.
 
 <div align="center">
   <img src="../assets/chapter-4/wireframe-supplierRequest.png" alt="Estilos" width="700"/>
@@ -440,7 +440,7 @@ El wireframe representa un dashboard para la gestión operativa de una plataform
 
 **Wireframe 17**
 
-El wireframe representa una pantalla de la cuenta, donde puede verificar los datos de su cuenta, su seguridad y ver las notificaciones
+El wireframe representa una pantalla de la cuenta, donde puede verificar los datos de su cuenta, su seguridad y ver las notificaciones.
 
 <div align="center">
   <img src="../assets/chapter-4/wireframe-supplierAccount.png" alt="Estilos" width="700"/>
@@ -448,7 +448,7 @@ El wireframe representa una pantalla de la cuenta, donde puede verificar los dat
 
 **Wireframe 18**
 
-El wireframe representa una pantalla de fletes, donde se puede revisar el costo de los fletes y revisar que conductor será el más apropiado
+El wireframe representa una pantalla de fletes, donde se puede revisar el costo de los fletes y revisar qué conductor será el más apropiado.
 
 <div align="center">
   <img src="../assets/chapter-4/wireframe-supplierFleet.png" alt="Estilos" width="700"/>
@@ -456,7 +456,7 @@ El wireframe representa una pantalla de fletes, donde se puede revisar el costo 
 
 **Wireframe 19**
 
-El wireframe representa una pantalla para gestionar reportes, donde se puede revisar las ventas que fueron concluidas y las ventas actuales. Por otra parte, existen los filtos para este tipo de imagenes que les sera útil ya que permite buscar la informacion más rápido.
+El wireframe representa una pantalla para gestionar reportes, donde se puede revisar las ventas que fueron concluidas y las ventas actuales. Por otra parte, existen los filtros para este tipo de imágenes que les será útil ya que permite buscar la información más rápido.
 
 <div align="center">
   <img src="../assets/chapter-4/wireframe-supplierReport.png" alt="Estilos" width="700"/>
@@ -464,7 +464,7 @@ El wireframe representa una pantalla para gestionar reportes, donde se puede rev
 
 **Wireframe 20**
 
-El wireframe representa una pantalla de gestion de reportes, aqui se pueden revisar las estadisticas de la empresa como la cantidad de clientes o las órdenes activas. Además, se puede revisar que sector está invirtiendo más en combustible
+El wireframe representa una pantalla de gestión de reportes; aquí se pueden revisar las estadísticas de la empresa como la cantidad de clientes o las órdenes activas. Además, se puede revisar qué sector está invirtiendo más en combustible.
 
 <div align="center">
   <img src="../assets/chapter-4/wireframe-supplierReport2.png" alt="Estilos" width="700"/>
@@ -1185,8 +1185,8 @@ Siguiendo a Gothelf y Seiden (2021), el tipo de prototipo se eligió según qui�
 
 **Enlaces y Evidencia de Prototipado Interactivo**
 
-- **Diseño y prototipo interactivo en Figma:** [FullTank en Figma (Desktop y Mobile)](https://www.figma.com/design/ZMHB35H60u2eUhctevkVKc/Fullank-Completo?node-id=0-1&t=I3nr2x0tcAinM7gE-1)
-- **Grabación de sustentación y recorrido en Microsoft Stream:** [FullTank - Sustentación y Recorrido del Prototipo Interactivo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318620_upc_edu_pe/IQD-Y375Tn-qTL4_5hJtuQ8QAbHWOzNnv9YkDF7B09hJdfw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=i63Yxn)
+- **Diseño y prototipo interactivo en Figma:** [FullTank en Figma (Desktop y Mobile)](https://www.figma.com/design/ZMHB35H60u2eUhctevkVKc/Fullank-Completo?node-id=0-1&t=I3nr2x0tcAinM7gE-1) — https://www.figma.com/design/ZMHB35H60u2eUhctevkVKc/Fullank-Completo?node-id=0-1&t=I3nr2x0tcAinM7gE-1
+- **Grabación de sustentación y recorrido en Microsoft Stream:** [FullTank - Sustentación y Recorrido del Prototipo Interactivo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318620_upc_edu_pe/IQD-Y375Tn-qTL4_5hJtuQ8QAbHWOzNnv9YkDF7B09hJdfw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=i63Yxn) — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318620_upc_edu_pe/IQD-Y375Tn-qTL4_5hJtuQ8QAbHWOzNnv9YkDF7B09hJdfw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=i63Yxn
 
 <div align="center">
   <img src="../assets/chapter-4/mockup-desktop-buyer-dashboard.png" alt="Mockup del dashboard del solicitante para el prototipo interactivo" width="750"/>

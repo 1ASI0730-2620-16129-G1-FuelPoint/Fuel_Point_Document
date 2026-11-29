@@ -10,7 +10,7 @@ Para garantizar un flujo de trabajo estructurado, predecible y colaborativo a lo
 
 * **Trello**: Servicio de gestión de proyectos basado en el marco de trabajo ágil Kanban y tableros visuales. Se emplea para estructurar y priorizar el Product Backlog y los Sprint Backlogs de cada iteración, asignar responsables, gestionar el flujo de tarjetas de trabajo (*To Do*, *In Process*, *To Review*, *Done*) y monitorear el avance global de las tareas del equipo.
   * *Ruta oficial:* [https://trello.com](https://trello.com)
-  * *Tablero del proyecto:* [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6)
+  * *Tablero del proyecto:* [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6) — https://trello.com/b/6h5mZ8L6
 * **Google Meet**: Plataforma de comunicación audiovisual y conferencias en tiempo real de Google. Se utiliza para la ejecución de los eventos del marco de trabajo Scrum, tales como el *Sprint Planning*, reuniones de sincronización (*Daily Stand-ups*), *Sprint Review* y *Sprint Retrospective*, promoviendo la alineación continua de los integrantes.
   * *Ruta oficial:* [https://meet.google.com](https://meet.google.com)
 * **WhatsApp**: Aplicación de mensajería instantánea multiplataforma empleada como canal de comunicación operativa directa, rápida y cotidiana entre los integrantes del equipo para resolver consultas puntuales y notificar hitos de integración.
@@ -118,7 +118,7 @@ A la fecha del presente informe, la organización oficial cuenta con cuatro repo
    * **Nombre:** `Full_Tank_Backend`
    * **Propósito:** Aloja la API RESTful de FullTank desarrollada en C# con ASP.NET Core (.NET 10), Entity Framework Core 10 y PostgreSQL 18 (con soporte de contenedorización local en MySQL 8), organizada como monolito modular con nueve Bounded Contexts (`Iam`, `Catalog`, `Inventory`, `Ordering`, `Equipment`, `Fulfillment`, `Payment`, `Notification`, `ReportingAndAnalytics`) sobre una capa común (`Shared`). Incluye el proyecto de pruebas `TechnoSac.FullTank.Platform.Tests`, el `Dockerfile` de la API y el Blueprint `render.yaml`.
    * **URL pública:** [https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend)
-   * **URL de despliegue en producción:** [https://fulltank-av2-api-hqhk.onrender.com](https://fulltank-av2-api-hqhk.onrender.com) ([Documentación Swagger UI](https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html))
+   * **URL de despliegue en producción:** [https://fulltank-av2-api-hqhk.onrender.com](https://fulltank-av2-api-hqhk.onrender.com) ([Documentación Swagger UI](https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html) — https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html)
 
 #### Estrategia de Ramificación GitFlow
 
@@ -177,7 +177,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### HTML (HTML5)
 
-* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) y especificación [W3C HTML5 Standard](https://html.spec.whatwg.org/).
+* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) — https://google.github.io/styleguide/htmlcssguide.html y especificación [W3C HTML5 Standard](https://html.spec.whatwg.org/) — https://html.spec.whatwg.org/.
 * **Reglas de codificación:**
   1. **Nomenclatura y minúsculas:** Todas las etiquetas, elementos y nombres de atributos deben escribirse estrictamente en minúsculas (`<section>`, `<input>`, `class="..."`).
   2. **Estructura semántica:** Utilizar etiquetas semánticas de HTML5 (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`) en lugar de contenedores genéricos `<div>` indiscriminados.
@@ -188,7 +188,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### CSS (CSS3)
 
-* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) y especificaciones del [W3C CSS](https://www.w3.org/Style/CSS/).
+* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) — https://google.github.io/styleguide/htmlcssguide.html y especificaciones del [W3C CSS](https://www.w3.org/Style/CSS/) — https://www.w3.org/Style/CSS/.
 * **Reglas de codificación:**
   1. **Convención BEM (Block, Element, Modifier):** La nomenclatura de clases debe estructurarse siguiendo BEM en minúsculas con guiones simples o dobles:
      * Bloque: `.navbar`, `.station-card`
@@ -201,7 +201,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### JavaScript y Vue 3
 
-* **Fuentes oficiales:** [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) y [Vue 3 Official Style Guide](https://vuejs.org/style-guide/).
+* **Fuentes oficiales:** [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) — https://github.com/airbnb/javascript y [Vue 3 Official Style Guide](https://vuejs.org/style-guide/) — https://vuejs.org/style-guide/.
 * **Reglas de codificación:**
   1. **Declaración de variables:** Emplear exclusivamente `const` para referencias inmutables y `let` cuando la variable deba reasignarse dentro de su ámbito léxico. Queda prohibido el uso de `var`.
   2. **Nomenclatura en inglés:**
@@ -214,7 +214,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### C# (ASP.NET Core & Entity Framework Core)
 
-* **Fuentes oficiales:** [Microsoft C# Coding Conventions](https://learn.microsoft.com/dotnet/csharp/fundamentals/coding-style/coding-conventions) y [Framework Design Guidelines](https://learn.microsoft.com/dotnet/standard/design-guidelines/).
+* **Fuentes oficiales:** [Microsoft C# Coding Conventions](https://learn.microsoft.com/dotnet/csharp/fundamentals/coding-style/coding-conventions) — https://learn.microsoft.com/dotnet/csharp/fundamentals/coding-style/coding-conventions y [Framework Design Guidelines](https://learn.microsoft.com/dotnet/standard/design-guidelines/) — https://learn.microsoft.com/dotnet/standard/design-guidelines/.
 * **Reglas de codificación:**
   1. **Convenciones de mayúsculas y minúsculas (Casing):**
      * `PascalCase`: Nombres de clases, registros (*records*), interfaces, métodos, propiedades, eventos y espacios de nombres (ejemplo: `FuelStation`, `CalculateFuelCost()`, `StationAddress`).
@@ -227,7 +227,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### Gherkin (Criterios de Aceptación de Historias de Usuario)
 
-* **Fuentes oficiales:** [Cucumber Gherkin Reference](https://cucumber.io/docs/gherkin/reference/).
+* **Fuentes oficiales:** [Cucumber Gherkin Reference](https://cucumber.io/docs/gherkin/reference/) — https://cucumber.io/docs/gherkin/reference/.
 * **Reglas de redacción:**
   1. **Palabras clave estándar:** Estructurar cada escenario empleando la sintaxis formal: `Scenario`, `Given`, `When`, `Then`, `And`, `But`.
   2. **Enfoque de comportamiento de negocio (BDD):** Los pasos deben describir la intención del usuario y el resultado esperado desde el punto de vista funcional, sin acoplar detalles de implementación técnica (por ejemplo, evitar mencionar nombres de botones HTML o sentencias SQL).
@@ -243,7 +243,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### Markdown (Documentación del Proyecto)
 
-* **Fuentes oficiales:** [CommonMark Specification](https://commonmark.org/) y [Markdownlint Rules](https://github.com/DavidAnson/markdownlint).
+* **Fuentes oficiales:** [CommonMark Specification](https://commonmark.org/) — https://commonmark.org/ y [Markdownlint Rules](https://github.com/DavidAnson/markdownlint) — https://github.com/DavidAnson/markdownlint.
 * **Reglas de redacción:**
   1. **Jerarquía estricta de encabezados:** Utilizar un único título principal `#` (H1) por documento y respetar la progresión secuencial (`#` -> `##` -> `###` -> `####`) sin omitir niveles intermedios.
   2. **Espaciado y legibilidad:** Incluir siempre una línea en blanco antes y después de encabezados, listas, tablas y bloques de código delimitados.
@@ -280,8 +280,8 @@ A continuación se detalla la configuración técnica y el procedimiento de desp
   * Verificación de pruebas unitarias: `npm test` (ejecución automatizada de suites de prueba con Vitest para stores y clientes API).
   * Compilación y empaquetado optimizado: `npm run build:demo` o `npm run build`, lo cual produce los bundles minimizados en el directorio `/dist`.
   * Servidor de desarrollo local: `npm run dev` (iniciando el entorno de recarga rápida con Vite en `http://localhost:5173/`).
-* **Estrategia de despliegue y CI/CD:** Firebase Hosting, proyecto `full-tank-964e2`, con publicación del directorio `dist` y reescritura de rutas SPA (`source: "**"`, `destination: "/index.html"`). El despliegue se encuentra 100% automatizado mediante GitHub Actions (`.github/workflows/ci-cd.yml`), ejecutando sobre Node.js 22 la instalación determinista (`npm ci`), la suite de pruebas unitarias con Vitest (`npm test`), la compilación productiva (`npm run build` conectada a la API real en Render), la verificación previa del endpoint `/health` del backend y el despliegue automático a Firebase Hosting en cada actualización de `main`, generando además `dist/deployment.json` para auditoría de versión. Acceso público en producción: [FullTank Web Application](https://full-tank-964e2.web.app/iam/login).
-* **Integración con los Web Services (Sprint 3):** Despliegue completado y operativo. La Web Application en producción ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/)) fue compilada y desplegada conectada a la API real en producción con `VITE_USE_FAKE_API=false` y `VITE_FULLTANK_API_URL=https://fulltank-av2-api-hqhk.onrender.com/api/v1` (commit `503ecd5`), validado públicamente en `deployment.json`.
+* **Estrategia de despliegue y CI/CD:** Firebase Hosting, proyecto `full-tank-964e2`, con publicación del directorio `dist` y reescritura de rutas SPA (`source: "**"`, `destination: "/index.html"`). El despliegue se encuentra 100% automatizado mediante GitHub Actions (`.github/workflows/ci-cd.yml`), ejecutando sobre Node.js 22 la instalación determinista (`npm ci`), la suite de pruebas unitarias con Vitest (`npm test`), la compilación productiva (`npm run build` conectada a la API real en Render), la verificación previa del endpoint `/health` del backend y el despliegue automático a Firebase Hosting en cada actualización de `main`, generando además `dist/deployment.json` para auditoría de versión. Acceso público en producción: [FullTank Web Application](https://full-tank-964e2.web.app/iam/login) — https://full-tank-964e2.web.app/iam/login.
+* **Integración con los Web Services (Sprint 3):** Despliegue completado y operativo. La Web Application en producción ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/) — https://full-tank-964e2.web.app/) fue compilada y desplegada conectada a la API real en producción con `VITE_USE_FAKE_API=false` y `VITE_FULLTANK_API_URL=https://fulltank-av2-api-hqhk.onrender.com/api/v1` (commit `503ecd5`), validado públicamente en `deployment.json`.
 
 #### 3. Web Services / RESTful API (Backend)
 
@@ -432,7 +432,7 @@ En el Sprint 1 se definieron dos aspectos principales de trabajo: el desarrollo 
 
 El objetivo principal del Sprint 1 es diseñar, maquetar y publicar la primera versión operativa de la Landing Page de FullTank con soporte bilingüe (inglés y español) y secciones informativas completas para clientes solicitantes y proveedores de combustible.
 
-**Tablero de seguimiento:** [FullTank · FuelPoint en Trello](https://trello.com/b/6h5mZ8L6) (la vista consolidada del tablero y sus 10 historias de la Landing Page se registran en la sección [3.3 Product Backlog](chapter3.md#33-product-backlog)).
+**Tablero de seguimiento:** [FullTank · FuelPoint en Trello](https://trello.com/b/6h5mZ8L6) — https://trello.com/b/6h5mZ8L6 (la vista consolidada del tablero y sus 10 historias de la Landing Page se registran en la sección [3.3 Product Backlog](chapter3.md#33-product-backlog)).
 
 <div align="center">
   <img src="../assets/chapter-5/trello-sprint-1.png" alt="Historias de usuario de la Landing Page en el Product Backlog de Trello." width="850"/>
@@ -673,7 +673,7 @@ Durante el Sprint 1, nuestro equipo culminó la implementación de la Landing Pa
 #### 5.2.1.5. Execution Evidence for Sprint Review
 
 > **Grabación de Sustentación y Recorrido de la Landing Page (AV1):**
-> [Ver exposición AV1 en YouTube](https://youtu.be/slU0pE19KAY) — *(Duración: **21:27**)*.
+> [Ver exposición AV1 en YouTube](https://youtu.be/slU0pE19KAY) — https://youtu.be/slU0pE19KAY — *(Duración: **21:27**)*.
 
 En el sprint 1 se diseñó el primer modelo de la landing page. Esta cuenta con diferentes secciones para acceso de los usuarios. Algunas evidencias son:
 - **Home:** Presenta de manera rápida el propósito y valor de FullTank para captar la atención del visitante.
@@ -958,7 +958,7 @@ Las revisiones por pares de los Pull Requests se realizaron de forma cruzada ent
 
 El objetivo principal del Sprint 2 es implementar, integrar y desplegar la primera versión funcional de la Web Application de FullTank en Vue 3 y PrimeVue organizada por Bounded Contexts independientes, cubriendo los flujos operativos de compradores y proveedores de combustible mediante adaptadores demo y pruebas unitarias automatizadas.
 
-**Tablero del Sprint Backlog:** [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6) (34 historias completadas en *Hecho*, 87 Story Points).
+**Tablero del Sprint Backlog:** [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6) — https://trello.com/b/6h5mZ8L6 (34 historias completadas en *Hecho*, 87 Story Points).
 
 <div align="center">
   <img src="../assets/chapter-5/trello-sprint-2.png" alt="Historias de la aplicación web en la columna «Hecho» del tablero de Trello." width="850"/>
@@ -1257,7 +1257,7 @@ A continuación se detalla la desagregación de las Historias de Usuario en tare
 
 #### 5.2.2.4. Development Evidence for Sprint Review
 
-**Repositorio oficial:** [Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend).
+**Repositorio oficial:** [Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend.
 
 Durante el Sprint 2 se implementó la arquitectura modular del frontend en ramas temáticas por Bounded Context, integradas hacia `develop` y liberadas en `main` mediante Pull Requests (#2 al #11) bajo el tag `v1.0.0`. A continuación se presentan los commits verificados por rama en el repositorio oficial:
 
@@ -1456,17 +1456,17 @@ Durante el Sprint 2 se implementó la arquitectura modular del frontend en ramas
 
 | Pull Request | Rama | SHA de cabeza | Cuenta autora | Título publicado | Estado verificado |
 |---|---|---|---|---|---|
-| [#1](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/1) | `feat/frontend-title-i18n` | `7c2c47a` | `BralexCD` | feat: titulo FullTank y docs demo | Cerrado sin integrar |
-| [#2](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/2) | `feat/shared` | `2adc9d1` | `BralexCD` | feat(shared): incorporar base minima de FullTank | Integrado |
-| [#3](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/3) | `feat/iam` | `b856edb` | `BralexCD` | feat(iam): add demo authentication and session management | Integrado |
-| [#4](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/4) | `feat/fulfillment` | `1751254` | `Franz2308` | feat(fulfillment): fleet and driver logistics management | Integrado |
-| [#5](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/5) | `feat/notification` | `e9717cb` | `Franz2308` | feat(notification): alert center, unread counter, and reactive toast triggers | Integrado |
-| [#6](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/6) | `feat/equipment` | `b1f8e9c` | `JoanCS` | feat(equipment): client machinery and fuel tank monitoring | Integrado |
-| [#7](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/7) | `feat/inventory` | `4561913` | `JoanCS` | feat(inventory): supplier fuel tank stock and alert thresholds | Integrado |
-| [#8](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/8) | `feat/catalog` | `a05238f` | `enrique-mantilla` | feat(catalog): product catalog, provider directory and fuel request panel | Integrado |
-| [#9](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/9) | `feat/ordering` | `932360c` | `enrique-mantilla` | feat(ordering): fuel orders, requests lifecycle and dispatch management | Integrado |
-| [#10](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/10) | `feat/payment` | `e6c62b3` | `joanfpp2-ai` | feat(payment): invoice registry, payment verification and voucher upload | Integrado |
-| [#11](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/11) | `feat/reporting` | `375f4be` | `joanfpp2-ai` | feat(reporting): buyer and provider analytics dashboards and KPI metrics | Integrado |
+| [#1](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/1) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/1 | `feat/frontend-title-i18n` | `7c2c47a` | `BralexCD` | feat: titulo FullTank y docs demo | Cerrado sin integrar |
+| [#2](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/2) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/2 | `feat/shared` | `2adc9d1` | `BralexCD` | feat(shared): incorporar base minima de FullTank | Integrado |
+| [#3](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/3) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/3 | `feat/iam` | `b856edb` | `BralexCD` | feat(iam): add demo authentication and session management | Integrado |
+| [#4](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/4) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/4 | `feat/fulfillment` | `1751254` | `Franz2308` | feat(fulfillment): fleet and driver logistics management | Integrado |
+| [#5](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/5) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/5 | `feat/notification` | `e9717cb` | `Franz2308` | feat(notification): alert center, unread counter, and reactive toast triggers | Integrado |
+| [#6](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/6) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/6 | `feat/equipment` | `b1f8e9c` | `JoanCS` | feat(equipment): client machinery and fuel tank monitoring | Integrado |
+| [#7](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/7) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/7 | `feat/inventory` | `4561913` | `JoanCS` | feat(inventory): supplier fuel tank stock and alert thresholds | Integrado |
+| [#8](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/8) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/8 | `feat/catalog` | `a05238f` | `enrique-mantilla` | feat(catalog): product catalog, provider directory and fuel request panel | Integrado |
+| [#9](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/9) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/9 | `feat/ordering` | `932360c` | `enrique-mantilla` | feat(ordering): fuel orders, requests lifecycle and dispatch management | Integrado |
+| [#10](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/10) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/10 | `feat/payment` | `e6c62b3` | `joanfpp2-ai` | feat(payment): invoice registry, payment verification and voucher upload | Integrado |
+| [#11](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/11) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/11 | `feat/reporting` | `375f4be` | `joanfpp2-ai` | feat(reporting): buyer and provider analytics dashboards and KPI metrics | Integrado |
 
 Los diez Pull Requests (#2 al #11) correspondientes a la base compartida y a cada uno de los Bounded Contexts fueron integrados hacia `develop` y liberados en `main` bajo la etiqueta `v1.0.0`. El repositorio incorpora un flujo de integración continua en GitHub Actions que ejecuta las 90 pruebas unitarias y despliega automáticamente la Web Application en Firebase Hosting ante cada actualización publicada.
 
@@ -1474,10 +1474,10 @@ Los diez Pull Requests (#2 al #11) correspondientes a la base compartida y a cad
 
 #### 5.2.2.5. Execution Evidence for Sprint Review
 
-La Web Application publicada en [Firebase Hosting](https://full-tank-964e2.web.app/iam/login) fue evaluada funcionalmente en sesiones completas para los roles de empresa compradora y empresa proveedora, validando los flujos de navegación en resoluciones de escritorio (**1440 × 1000 px**) y dispositivo móvil (**390 × 844 px**).
+La Web Application publicada en [Firebase Hosting](https://full-tank-964e2.web.app/iam/login) — https://full-tank-964e2.web.app/iam/login fue evaluada funcionalmente en sesiones completas para los roles de empresa compradora y empresa proveedora, validando los flujos de navegación en resoluciones de escritorio (**1440 × 1000 px**) y dispositivo móvil (**390 × 844 px**).
 
 > **Grabación de Sustentación y Recorrido de la Aplicación Web (TB1):**
-> [Ver exposición TB1 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBOLr6orh8kSYVocJuNA4awAZE_KVDNpkV2wqSCSsXiDLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7koIIx) — *(Archivo: `upc-pre-202620-1asi0730-16129-fuelpoint-expo-tb1.mp4` · Duración: **21:39**)*.
+> [Ver exposición TB1 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBOLr6orh8kSYVocJuNA4awAZE_KVDNpkV2wqSCSsXiDLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7koIIx) — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBOLr6orh8kSYVocJuNA4awAZE_KVDNpkV2wqSCSsXiDLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7koIIx — *(Archivo: `upc-pre-202620-1asi0730-16129-fuelpoint-expo-tb1.mp4` · Duración: **21:39**)*.
 
 ##### 1. Autenticación y registro
 
@@ -1639,8 +1639,8 @@ Las respuestas, validaciones y manejo de errores de estos contratos se validaron
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
 - **Alojamiento:** Firebase Hosting, proyecto `full-tank-964e2`.
-- **Acceso público en producción:** [https://full-tank-964e2.web.app/](https://full-tank-964e2.web.app/) ([Iniciar sesión](https://full-tank-964e2.web.app/iam/login)).
-- **Repositorio oficial:** [Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend).
+- **Acceso público en producción:** [https://full-tank-964e2.web.app/](https://full-tank-964e2.web.app/) ([Iniciar sesión](https://full-tank-964e2.web.app/iam/login) — https://full-tank-964e2.web.app/iam/login).
+- **Repositorio oficial:** [Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend.
 - **Verificación operativa:** disponibilidad continua con respuesta HTTP 200 y acceso funcional para los segmentos comprador y proveedor.
 
 ##### Configuración de publicación y pipeline CI/CD
@@ -1674,7 +1674,7 @@ Véanse [resultados de verificación](../assets/chapter-5/ejecucion-tb1/VERIFICA
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
 Resumen:
-Durante el Sprint 2, el equipo colaboró activamente en el repositorio oficial de la aplicación web ([Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend)) para la implementación modular de los Bounded Contexts en Vue 3 y PrimeVue, la ejecución de pruebas unitarias con Vitest y el despliegue funcional en Firebase Hosting.
+Durante el Sprint 2, el equipo colaboró activamente en el repositorio oficial de la aplicación web ([Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) para la implementación modular de los Bounded Contexts en Vue 3 y PrimeVue, la ejecución de pruebas unitarias con Vitest y el despliegue funcional en Firebase Hosting.
 
 Evidencia de Colaboración:
 
@@ -1709,7 +1709,7 @@ Los diez Pull Requests (#2 al #11) correspondientes a los módulos de negocio y 
 | Payment | Joan Payano (`joanfpp2-ai`) | PR #10 (`feat/payment`) | Integrado en `develop` y `main`. |
 | Reporting | Joan Payano (`joanfpp2-ai`) | PR #11 (`feat/reporting`) | Integrado en `develop` y `main`. |
 
-Fuentes: [Pull Requests del frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pulls), [Contributors](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/graphs/contributors), [Network Graph](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/network) y [consulta conservada de la API](../assets/chapter-5/ejecucion-tb1/github-pull-requests.json).
+Fuentes: [Pull Requests del frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pulls) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pulls, [Contributors](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/graphs/contributors) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/graphs/contributors, [Network Graph](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/network) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/network y [consulta conservada de la API](../assets/chapter-5/ejecucion-tb1/github-pull-requests.json).
 
 La integración exitosa de los diez Pull Requests demuestra el trabajo coordinado de los cinco integrantes del equipo bajo la estrategia GitFlow. Cada Bounded Context fue desarrollado en su rama temática correspondiente, validado con sus respectivas pruebas unitarias y coordinado a través del bus de eventos transversal (`coordination.service.js`) antes de su consolidación final y despliegue a producción.
 
@@ -1940,7 +1940,7 @@ En cuanto al coliderazgo técnico del Sprint 3, en *Pruebas automatizadas (xUnit
 
 El objetivo principal del Sprint 3 es construir, probar y desplegar en la nube los Web Services RESTful de FullTank en ASP.NET Core con persistencia relacional y conectar la Web Application en producción para soportar el ciclo operativo completo entre compradores y proveedores.
 
-**Tablero del Sprint Backlog:** [FullTank · FuelPoint | Sprint 3 en Trello](https://trello.com/b/CBQSmZA1/sprint-3).
+**Tablero del Sprint Backlog:** [FullTank · FuelPoint | Sprint 3 en Trello](https://trello.com/b/CBQSmZA1/sprint-3) — https://trello.com/b/CBQSmZA1/sprint-3.
 
 <div align="center">
   <img src="../assets/chapter-5/trello-sprint-3.png" alt="Tablero de Trello oficial de FullTank para el Sprint 3 con las 27 historias técnicas" width="850"/>
@@ -2283,9 +2283,9 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
-**Repositorios oficiales del Sprint 3:** [Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend) y [Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) (integración con la API en producción).
+**Repositorios oficiales del Sprint 3:** [Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend y [Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend (integración con la API en producción).
 
-El historial integrado en la rama `main` del backend culmina en la versión de liberación [`daee12a`](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/commit/daee12a) (*Merge branch 'release/postgresql' into main*), registrando **98 commits** (73 commits de trabajo y 25 merges `--no-ff`). Las ramas funcionales se consolidaron inicialmente mediante `release/backend` (`fde0498`, MySQL 8), migraron a **PostgreSQL 18** en Render mediante `release/postgresql` (`daee12a`) y se integraron finalmente con la aplicación web en Firebase Hosting (`503ecd5`).
+El historial integrado en la rama `main` del backend culmina en la versión de liberación [`daee12a`](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/commit/daee12a) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/commit/daee12a (*Merge branch 'release/postgresql' into main*), registrando **98 commits** (73 commits de trabajo y 25 merges `--no-ff`). Las ramas funcionales se consolidaron inicialmente mediante `release/backend` (`fde0498`, MySQL 8), migraron a **PostgreSQL 18** en Render mediante `release/postgresql` (`daee12a`) y se integraron finalmente con la aplicación web en Firebase Hosting (`503ecd5`).
 
 <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
     <thead>
@@ -2675,7 +2675,7 @@ El historial integrado en la rama `main` del backend culmina en la versión de l
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
 > **Grabación de Sustentación y Recorrido del Sprint 3 (AV2):**
-> [Ver exposición AV2 en YouTube](https://youtu.be/hCiBUy9RI-Y) — *(Duración: **09:01**)*.
+> [Ver exposición AV2 en YouTube](https://youtu.be/hCiBUy9RI-Y) — https://youtu.be/hCiBUy9RI-Y — *(Duración: **09:01**)*.
 
 Los Web Services RESTful fueron validados tanto en entorno aislado de contenedores (**7 de noviembre de 2026** y actualización a PostgreSQL 18 el **12 de noviembre de 2026**) como en el despliegue en producción conectado con la Web Application (**13–14 de noviembre de 2026**), comprobando la compilación Release en .NET 10, la suite de pruebas automatizadas y el flujo operativo completo de extremo a extremo.
 
@@ -2730,7 +2730,7 @@ Las siguientes capturas corresponden a la prueba de extremo a extremo realizada 
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
-La API expone documentación interactiva OpenAPI 3.0 mediante Swagger UI (título *FullTank API*, versión `v1`), disponible y operativa públicamente en la nube en `https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html` (así como en el entorno local en `http://localhost:5204/swagger`). El código fuente y la configuración de contratos OpenAPI residen en el repositorio [Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend) (commits de configuración, documentación operativa y despliegue `97f61a1`, `bfd1454`, `d3d0a98`, `d7f6c08` y release `daee12a`). Los endpoints protegidos requieren el encabezado `Authorization: Bearer <token>` obtenido tras autenticarse mediante `POST /api/v1/authentication/sign-in`.
+La API expone documentación interactiva OpenAPI 3.0 mediante Swagger UI (título *FullTank API*, versión `v1`), disponible y operativa públicamente en la nube en `https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html` (así como en el entorno local en `http://localhost:5204/swagger`). El código fuente y la configuración de contratos OpenAPI residen en el repositorio [Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend (commits de configuración, documentación operativa y despliegue `97f61a1`, `bfd1454`, `d3d0a98`, `d7f6c08` y release `daee12a`). Los endpoints protegidos requieren el encabezado `Authorization: Bearer <token>` obtenido tras autenticarse mediante `POST /api/v1/authentication/sign-in`.
 
 A continuación, se presentan las evidencias visuales de la interfaz Swagger UI en producción, organizada según los Bounded Contexts de la arquitectura del sistema:
 
@@ -2854,20 +2854,20 @@ Para garantizar la sostenibilidad operativa y escalabilidad en la nube dentro de
    - **URL pública de Swagger:** `https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html`
 
 3. **Integración Extremo a Extremo con la Web Application (Firebase Hosting):**
-   La aplicación web publicada en Firebase Hosting ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/)) fue compilada y desplegada automáticamente mediante el pipeline de CI/CD de GitHub Actions apuntando directamente al entorno productivo de Render (`https://fulltank-av2-api-hqhk.onrender.com/api/v1`). El manifiesto de despliegue público confirma la integración activa entre ambos servicios:
+   La aplicación web publicada en Firebase Hosting ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/) — https://full-tank-964e2.web.app/) fue compilada y desplegada automáticamente mediante el pipeline de CI/CD de GitHub Actions apuntando directamente al entorno productivo de Render (`https://fulltank-av2-api-hqhk.onrender.com/api/v1`). El manifiesto de despliegue público confirma la integración activa entre ambos servicios:
 
 <div align="center">
   <img src="../assets/chapter-5/despliegue/deployment-firebase.png" alt="Manifiesto de despliegue en producción deployment.json en Firebase Hosting" width="850"/>
   <p><em>Figura 5.2.3.7.2: Manifiesto de despliegue en producción (deployment.json) en Firebase Hosting — Confirmación de enlace activo con los Web Services en Render.</em></p>
 </div>
 
-**Estado de culminación del despliegue:** La totalidad de los Web Services RESTful del Sprint 3 y la base de datos relacional se encuentran plenamente desplegados en Render y sincronizados con el frontend en Firebase Hosting, soportando el flujo integral de solicitudes, despachos y facturación en producción.
+**Estado de culminación del despliegue:** Los Web Services RESTful completados del Sprint 3 (17 historias técnicas completas y 7 parciales en los nueve Bounded Contexts) y la base de datos relacional PostgreSQL 18 se encuentran desplegados en Render y sincronizados con el frontend en Firebase Hosting, soportando el flujo central de solicitudes, despachos y facturación en producción (quedando 3 historias técnicas planificadas para el cierre en el Sprint 4).
 
 ---
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
-Durante el Sprint 3 el equipo trabajó en el repositorio [Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend) siguiendo GitFlow con ramas temáticas por Bounded Context (`feat/*`), pruebas (`test/*`) e infraestructura (`build/*`, `chore/*`), integradas en `develop` / `integration/backend` y liberadas en `main` mediante `release/backend` (`fde0498`) y `release/postgresql` (`daee12a`).
+Durante el Sprint 3 el equipo trabajó en el repositorio [Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend siguiendo GitFlow con ramas temáticas por Bounded Context (`feat/*`), pruebas (`test/*`) e infraestructura (`build/*`, `chore/*`), integradas en `develop` / `integration/backend` y liberadas en `main` mediante `release/backend` (`fde0498`) y `release/postgresql` (`daee12a`).
 
 Distribución de commits en `main` al release `daee12a` (**12 de noviembre de 2026**):
 
@@ -2881,7 +2881,7 @@ Distribución de commits en `main` al release `daee12a` (**12 de noviembre de 20
 
 ##### Insights
 
-El análisis de actividad y pulso de desarrollo del repositorio `Full_Tank_Backend` (98 commits totales integrados en `main`, con 73 commits de trabajo directo y 25 merges de integración) refleja la concentración del esfuerzo en la consolidación de los Web Services, la migración a PostgreSQL 18 y la suite de 89 pruebas automatizadas, consultable en tiempo real en [Pulse en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/pulse).
+El análisis de actividad y pulso de desarrollo del repositorio `Full_Tank_Backend` (98 commits totales integrados en `main`, con 73 commits de trabajo directo y 25 merges de integración) refleja la concentración del esfuerzo en la consolidación de los Web Services, la migración a PostgreSQL 18 y la suite de 89 pruebas automatizadas, consultable en tiempo real en [Pulse en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/pulse) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/pulse.
 
 <div align="center">
   <img src="../assets/chapter-5/insights-3.png" alt="Actividad del repositorio Full_Tank_Backend en GitHub Pulse entre el 14 de octubre y el 14 de noviembre de 2026." width="850"/>
@@ -2890,7 +2890,7 @@ El análisis de actividad y pulso de desarrollo del repositorio `Full_Tank_Backe
 
 ##### Contributors
 
-El gráfico de contribuciones confirma la participación activa de los cuatro integrantes en la implementación de sus respectivos Bounded Contexts y pruebas automatizadas (`BralexCD` con 51 commits, `enrique-mantilla` con 19, `Franz2308` con 17 y `joanfpp2-ai` con 11): [Contributors en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/graphs/contributors).
+El gráfico de contribuciones confirma la participación activa de los cuatro integrantes en la implementación de sus respectivos Bounded Contexts y pruebas automatizadas (`BralexCD` con 51 commits, `enrique-mantilla` con 19, `Franz2308` con 17 y `joanfpp2-ai` con 11): [Contributors en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/graphs/contributors) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/graphs/contributors.
 
 <div align="center">
   <img src="../assets/chapter-5/contributors-3.png" alt="Gráficos de contribuciones por integrante en el repositorio Full_Tank_Backend." width="850"/>
@@ -2899,7 +2899,7 @@ El gráfico de contribuciones confirma la participación activa de los cuatro in
 
 ##### Network graph
 
-El grafo de ramas evidencia la aplicación del flujo GitFlow con ramas temáticas (`feat/*`, `test/*`, `build/*`, `chore/*`) integradas de manera ordenada hasta los releases `fde0498` y `daee12a` en `main`: [Network Graph en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/network).
+El grafo de ramas evidencia la aplicación del flujo GitFlow con ramas temáticas (`feat/*`, `test/*`, `build/*`, `chore/*`) integradas de manera ordenada hasta los releases `fde0498` y `daee12a` en `main`: [Network Graph en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/network) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/network.
 
 <div align="center">
   <img src="../assets/chapter-5/network-3.png" alt="Grafo de commits y ramas del repositorio Full_Tank_Backend." width="850"/>
@@ -2921,7 +2921,7 @@ Principales herramientas de comunicación: GitHub (control de versiones e integr
 
 ### 5.3.1. Diseño de Entrevistas
 
-Para el proceso de validación del incremento de software desarrollado durante los Sprints 1, 2 y 3, se estructuró un conjunto de guías de entrevistas semiestructuradas orientadas a contrastar las hipótesis iniciales de Lean UX frente a la experiencia real de los usuarios al interactuar con el prototipo funcional desplegado en producción ([FullTank Web App](https://full-tank-964e2.web.app/)).
+Para el proceso de validación del incremento de software desarrollado durante los Sprints 1, 2 y 3, se estructuró un conjunto de guías de entrevistas semiestructuradas orientadas a contrastar las hipótesis iniciales de Lean UX frente a la experiencia real de los usuarios al interactuar con el prototipo funcional desplegado en producción ([FullTank Web App](https://full-tank-964e2.web.app/) — https://full-tank-964e2.web.app/).
 
 El instrumento se organizó de manera diferenciada para cada uno de los dos segmentos objetivo del modelo de negocio de FullTank:
 1. **Segmento 1: Empresas solicitantes de combustible (Compradores)** — Centrado en la exploración de catálogo, cotización, vinculación de maquinaria/equipos, solicitud de abastecimiento y trazabilidad de pedidos.
@@ -2957,7 +2957,14 @@ A continuación, se detallan las guías de entrevista diseñadas para ambos segm
 
 ### 5.3.2. Registro de Entrevistas
 
-Las entrevistas de validación se realizan con **3 a 5 representantes por segmento (6 a 10 en total)**. Cada entrevistado usa la Web Application con una cuenta operativa de su segmento, ejecuta un conjunto de tareas mientras piensa en voz alta y, al final, responde las preguntas de la guía de 5.3.1. Cada registro sigue el formato de la sección [2.2.2](chapter2.md#222-registro-de-entrevistas) e incluye la grabación, las tareas realizadas y los hallazgos.
+Las entrevistas de validación se realizan con **3 a 5 representantes por segmento (6 a 10 en total)**. Cada entrevistado usa la Web Application con una cuenta operativa de su segmento, ejecuta un conjunto de tareas vinculadas a las metas del *User Persona* correspondiente mientras piensa en voz alta y, al final, responde las preguntas de la guía de 5.3.1. Cada registro sigue el formato de la sección [2.2.2](chapter2.md#222-registro-de-entrevistas) e incluye la grabación, las tareas realizadas y los hallazgos.
+
+**Protocolo y metas de usuario evaluadas (Segmento 1 — *User Persona* [Carlos Ramírez Torres](chapter2.md#231-user-personas)):**
+1. **Meta 1 (Continuidad operativa de maquinaria):** identificar unidades con bajo nivel de combustible y gestionar su reabastecimiento con un proveedor compatible.
+2. **Meta 2 (Trazabilidad y control de entrega):** verificar el estado de los pedidos activos y las notificaciones operativas sin recurrir a llamadas telefónicas ni mensajería externa.
+3. **Meta 3 (Control financiero y auditoría):** completar el pago de una orden, obtener su comprobante digital y consultar el gasto mensual por equipo.
+
+> *Observación metodológica:* en la primera sesión (E1) el entrevistador brindó orientación puntual cuando el participante se bloqueó al elegir la cuenta de acceso y al validar la capacidad restante del equipo; ambos momentos se registraron como hallazgos de usabilidad (#6 y #7) y refuerzan la directriz para el Sprint 4 de presentar únicamente las metas de negocio sin indicaciones específicas de interfaz.
 
 **Segmento 1: Empresas solicitantes de combustible**
 
@@ -2971,7 +2978,7 @@ Las entrevistas de validación se realizan con **3 a 5 representantes por segmen
 | **Cargo y empresa** | Asistente de logística y almacén en una empresa constructora mediana de Lima Norte (comprador). Fue entrevistado también en la etapa de Needfinding ([2.2.2](chapter2.md#222-registro-de-entrevistas)). |
 | **Fecha** | 12 de noviembre de 2026 |
 | **Modalidad** | Google Meet, con la pantalla del entrevistado compartida |
-| **Aplicación evaluada** | Web Application publicada en Firebase Hosting ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/iam/login)), cuenta operativa de comprador |
+| **Aplicación evaluada** | Web Application publicada en Firebase Hosting ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/iam/login) — https://full-tank-964e2.web.app/iam/login), cuenta operativa de comprador |
 | **Inicio del video** | 00:00 |
 | **Fin del video** | 20:06 |
 | **Link del video** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318620_upc_edu_pe/IQD0d-oI1gIDTZiCz0JJZ-RtAa51OEsD6ojaPZxYjaDgspY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=oKir2m |
@@ -2990,7 +2997,7 @@ Las entrevistas de validación se realizan con **3 a 5 representantes por segmen
 | **Cargo y empresa** | Coordinador de compras y abastecimiento en una empresa de transporte y distribución logística en Lima Este (comprador). Fue entrevistado también en la etapa de Needfinding ([2.2.2](chapter2.md#222-registro-de-entrevistas)). |
 | **Fecha** | 13 de noviembre de 2026 |
 | **Modalidad** | Microsoft Teams, con la pantalla del entrevistado compartida |
-| **Aplicación evaluada** | Web Application publicada en Firebase Hosting ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/iam/login)) conectada a la API RESTful en Render, cuenta de comprador |
+| **Aplicación evaluada** | Web Application publicada en Firebase Hosting ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/iam/login) — https://full-tank-964e2.web.app/iam/login) conectada a la API RESTful en Render, cuenta de comprador |
 | **Inicio del video** | 00:00 |
 | **Fin del video** | 18:24 |
 | **Link del video** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319057_upc_edu_pe/IQDMMhBaDW31QaSwAxP9_ZlXAVUCbf_fgjEA5JrOcAoHLCg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4DLQ8d |
@@ -3009,7 +3016,7 @@ Las entrevistas de validación se realizan con **3 a 5 representantes por segmen
 | **Cargo y empresa** | Encargado de gestión de abastecimiento y coordinación logística de combustible en el sector energético y de obra civil (comprador). Fue entrevistado también en la etapa de Needfinding ([2.2.2](chapter2.md#222-registro-de-entrevistas)). |
 | **Fecha** | 14 de noviembre de 2026 |
 | **Modalidad** | Videollamada, con la plataforma FullTank compartida en vivo |
-| **Aplicación evaluada** | Web Application publicada en Firebase Hosting ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/equipment)) conectada a la API RESTful en Render, cuenta de comprador (`Transportes del Sur S.A.`) |
+| **Aplicación evaluada** | Web Application publicada en Firebase Hosting ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/equipment) — https://full-tank-964e2.web.app/equipment) conectada a la API RESTful en Render, cuenta de comprador (`Transportes del Sur S.A.`) |
 | **Inicio del video** | 00:00 |
 | **Fin del video** | 09:43 |
 | **Link del video** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319057_upc_edu_pe/IQCn3_dnw0IbRJpRAhy0IW39AdJHxOHPYmFHquOsebuMltI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=xhnGAZ |
@@ -3045,7 +3052,7 @@ La tabla se actualiza a medida que se registran nuevas entrevistas. La frecuenci
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-La evaluación de experiencia de usuario se ejecutó aplicando las **10 heurísticas de usabilidad de Jakob Nielsen**, principios de **Diseño Inclusivo** y criterios de **Arquitectura de Información** sobre los recorridos de la Web Application ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/)) con base en las sesiones de validación del Segmento 1 (`Daniel Angelo Siqueiros Cruz`, `Carlos Gutierrez` y `Alessandro Gonzales`).
+La evaluación de experiencia de usuario se ejecutó aplicando las **10 heurísticas de usabilidad de Jakob Nielsen**, principios de **Diseño Inclusivo** y criterios de **Arquitectura de Información** sobre los recorridos de la Web Application ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/) — https://full-tank-964e2.web.app/) con base en las sesiones de validación del Segmento 1 (`Daniel Angelo Siqueiros Cruz`, `Carlos Gutierrez` y `Alessandro Gonzales`).
 
 | Campo | Detalle |
 |---|---|
@@ -3074,10 +3081,11 @@ Las siguientes tareas correspondientes al flujo del segmento Proveedor completar
 
 **Escala de severidad**
 
-Los hallazgos se califican de acuerdo con la siguiente escala de severidad:
+Los hallazgos se califican de acuerdo con la escala de severidad de Jakob Nielsen (`0` a `4`):
 
 | Nivel | Descripción |
 |:---:|---|
+| **0** | **No es un problema:** no se percibe como un fallo de usabilidad por parte de los usuarios ni afecta la ejecución de la tarea. |
 | **1** | **Problema superficial:** puede ser fácilmente superado por el usuario u ocurre con muy poca frecuencia; no requiere corrección inmediata salvo disponibilidad de tiempo. |
 | **2** | **Problema menor:** ocurre con moderada frecuencia o presenta cierta dificultad para el usuario; prioridad baja para el siguiente release. |
 | **3** | **Problema mayor:** ocurre con frecuencia o los usuarios no logran resolverlo por sí mismos; prioridad alta de corrección. |
@@ -3196,10 +3204,10 @@ El video About-the-Product presenta FullTank a los dos segmentos objetivo: el pr
 |---|---|
 | **Nombre del archivo** | `upc-pre-202620-1asi0730-16129-fuelpoint-about-the-product.mp4` |
 | **Duración** | `02:13` |
-| **Enlace de publicación** | [YouTube (Público / Incrustado)](https://www.youtube.com/watch?v=Pu_9CAwoQ9k) · [Microsoft Stream (Institucional UPC)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319057_upc_edu_pe/IQCPKLBLwm1dRqTXFocr_NDLAc-UL3_xtE5YgzoztbDQ6V4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dADcmL) |
-| **Ubicación en la Landing Page** | [FullTank Landing Page (`#como-funciona`)](https://1asi0730-2620-16129-g1-fuelpoint.github.io/Full_Tank_Landing_Page/#como-funciona) |
+| **Enlace de publicación** | [YouTube (Público / Incrustado)](https://www.youtube.com/watch?v=Pu_9CAwoQ9k) — https://www.youtube.com/watch?v=Pu_9CAwoQ9k · [Microsoft Stream (Institucional UPC)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319057_upc_edu_pe/IQCPKLBLwm1dRqTXFocr_NDLAc-UL3_xtE5YgzoztbDQ6V4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dADcmL) — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319057_upc_edu_pe/IQCPKLBLwm1dRqTXFocr_NDLAc-UL3_xtE5YgzoztbDQ6V4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dADcmL |
+| **Ubicación en la Landing Page** | [FullTank Landing Page (`#como-funciona`)](https://1asi0730-2620-16129-g1-fuelpoint.github.io/Full_Tank_Landing_Page/#como-funciona) — https://1asi0730-2620-16129-g1-fuelpoint.github.io/Full_Tank_Landing_Page/#como-funciona |
 
-El video se encuentra incrustado activamente en la sección `#como-funciona` del archivo `index.html` del repositorio [Full_Tank_Landing_Page](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Landing_Page) mediante el reproductor embebido `https://www.youtube.com/embed/Pu_9CAwoQ9k` (commit `20372c4`).
+El video se encuentra incrustado activamente en la sección `#como-funciona` del archivo `index.html` del repositorio [Full_Tank_Landing_Page](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Landing_Page) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Landing_Page mediante el reproductor embebido `https://www.youtube.com/embed/Pu_9CAwoQ9k` (commit `20372c4`).
 
 <div align="center">
   <img src="../assets/chapter-5/video-about-the-product-landing.png" alt="Video About-the-Product reproducido en la sección «How it works» de la Landing Page." width="850"/>
