@@ -78,11 +78,11 @@ A continuación se presentan las evidencias de participación activa y balancead
 
 #### Gráfico de Contribuciones y Commits por Integrante (`Insights -> Contributors`)
 El flujo de trabajo colaborativo y la participación equitativa de los integrantes del equipo se audita directamente en las métricas del repositorio oficial:
-- **Enlace a métricas de colaboradores en GitHub:** [GitHub Contributors Graph - Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/graphs/contributors)
+- **Enlace a métricas de colaboradores en GitHub:** [GitHub Contributors Graph - Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/graphs/contributors) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/graphs/contributors
 
 #### Historial de Ramas y Pull Requests (`Network Graph`)
 La trazabilidad del modelo GitFlow mediante ramas de características independientes (`feat/*`), integración continua en `develop` y lanzamientos de versión se audita en el grafo de red oficial:
-- **Enlace al grafo de red de GitHub:** [GitHub Network Graph - Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/network)
+- **Enlace al grafo de red de GitHub:** [GitHub Network Graph - Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/network) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/network
 
 ---
 
@@ -192,7 +192,7 @@ El siguiente cuadro recoge las acciones declaradas por los integrantes y sus con
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| **Trabaja en equipo para proporcionar liderazgo en forma conjunta.** | **Corvacho Damian, Brayan Alexis**<br>• **AV1:** Lideró la formulación del Solution Profile, antecedentes (5W2H) y la estrategia de Lean UX. Coordinó la configuración inicial de los repositorios en la organización de GitHub.<br>• **TB1:** Lideró la arquitectura técnica del frontend (`feat/shared`), estandarizando la modularización por Bounded Contexts en Vue 3 y consolidando la integración del módulo de autenticación y gestión de sesiones (`feat/iam`, PR #3 integrado en `develop` y `main`). [Video de Sustentación Individual ABET SO5](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBpJTQmQ-GCSLqgcJMMXiKDAdbkbObBQoDbAiynOSheS8E?e=mgfoOP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D).<br><br>**Huingo Tello, Frank Anthony**<br>• **AV1:** Lideró el diseño de entrevistas cualitativas para empresas solicitantes y proveedoras, y gestionó la consolidación de grabaciones de video en Microsoft Stream.<br>• **TB1:** Asumió el liderazgo del Bounded Context de Fulfillment y Logística (`feat/fulfillment`, PR #4) y del módulo de Notificaciones (`feat/notification`, PR #5), definiendo la estructura de despacho de combustible.<br><br>**Payano Puchuri, Joan Fabricio**<br>• **AV1:** Lideró el diseño del sistema visual (*Style Guidelines*) en Figma, definiendo paleta cromática, tipografía y lineamientos de accesibilidad WCAG.<br>• **TB1:** Lideró el diseño e implementación del Bounded Context de Pagos (`feat/payment`, PR #10) y de Reportería Operativa (`feat/reporting`, PR #11), estructurando la carga de comprobantes y métricas.<br><br>**Mantilla Maldonado, Enrique Manuel**<br>• **AV1:** Lideró el levantamiento y refinamiento de Historias de Usuario con sintaxis Gherkin y la priorización del Product Backlog en Trello según valor de negocio.<br>• **TB1:** Lideró la implementación de los módulos de Catálogo (`feat/catalog`, PR #8) y Gestión de Órdenes (`feat/ordering`, PR #9), coordinando el flujo de estados transaccionales.<br><br>**Carhuayal Suarez, Joan Salvador**<br>• **AV1:** Lideró el modelado arquitectónico con Domain-Driven Design (Big Picture EventStorming, Bounded Contexts y diagramas C4 Context y Container).<br>• **TB1:** Lideró la implementación del Bounded Context de Inventario (`feat/inventory`, PR #7) y Equipos (`feat/equipment`, PR #6), consolidando las evidencias de desarrollo del Sprint 2. | **Conclusiones AV1:**<br>El equipo demostró un liderazgo compartido y horizontal al distribuir la responsabilidad de los diversos frentes del proyecto (investigación de usuarios, diseño UX/UI, modelado arquitectónico y desarrollo web). Esta estructura permitió que las decisiones técnicas se tomaran por consenso fundamentado, logrando culminar con éxito la primera versión funcional y desplegada de la Landing Page.<br><br>**Conclusiones TB1:**<br>Para la entrega del Trabajo Parcial, el liderazgo se consolidó a través del modelo de *Aspect Leaders* por Bounded Context. Cada integrante asumió la titularidad técnica sobre su módulo asignado en la Web Application, defendiendo sus pull requests, aplicando revisiones de código estrictas y coordinando las dependencias intermodulares sin depender de una única figura centralizada. |
+| **Trabaja en equipo para proporcionar liderazgo en forma conjunta.** | **Corvacho Damian, Brayan Alexis**<br>• **AV1:** Lideró la formulación del Solution Profile, antecedentes (5W2H) y la estrategia de Lean UX. Coordinó la configuración inicial de los repositorios en la organización de GitHub.<br>• **TB1:** Lideró la arquitectura técnica del frontend (`feat/shared`), estandarizando la modularización por Bounded Contexts en Vue 3 y consolidando la integración del módulo de autenticación y gestión de sesiones (`feat/iam`, PR #3 integrado en `develop` y `main`). [Video de Sustentación Individual ABET SO5](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBpJTQmQ-GCSLqgcJMMXiKDAdbkbObBQoDbAiynOSheS8E?e=mgfoOP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBpJTQmQ-GCSLqgcJMMXiKDAdbkbObBQoDbAiynOSheS8E?e=mgfoOP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D.<br><br>**Huingo Tello, Frank Anthony**<br>• **AV1:** Lideró el diseño de entrevistas cualitativas para empresas solicitantes y proveedoras, y gestionó la consolidación de grabaciones de video en Microsoft Stream.<br>• **TB1:** Asumió el liderazgo del Bounded Context de Fulfillment y Logística (`feat/fulfillment`, PR #4) y del módulo de Notificaciones (`feat/notification`, PR #5), definiendo la estructura de despacho de combustible.<br><br>**Payano Puchuri, Joan Fabricio**<br>• **AV1:** Lideró el diseño del sistema visual (*Style Guidelines*) en Figma, definiendo paleta cromática, tipografía y lineamientos de accesibilidad WCAG.<br>• **TB1:** Lideró el diseño e implementación del Bounded Context de Pagos (`feat/payment`, PR #10) y de Reportería Operativa (`feat/reporting`, PR #11), estructurando la carga de comprobantes y métricas.<br><br>**Mantilla Maldonado, Enrique Manuel**<br>• **AV1:** Lideró el levantamiento y refinamiento de Historias de Usuario con sintaxis Gherkin y la priorización del Product Backlog en Trello según valor de negocio.<br>• **TB1:** Lideró la implementación de los módulos de Catálogo (`feat/catalog`, PR #8) y Gestión de Órdenes (`feat/ordering`, PR #9), coordinando el flujo de estados transaccionales.<br><br>**Carhuayal Suarez, Joan Salvador**<br>• **AV1:** Lideró el modelado arquitectónico con Domain-Driven Design (Big Picture EventStorming, Bounded Contexts y diagramas C4 Context y Container).<br>• **TB1:** Lideró la implementación del Bounded Context de Inventario (`feat/inventory`, PR #7) y Equipos (`feat/equipment`, PR #6), consolidando las evidencias de desarrollo del Sprint 2. | **Conclusiones AV1:**<br>El equipo demostró un liderazgo compartido y horizontal al distribuir la responsabilidad de los diversos frentes del proyecto (investigación de usuarios, diseño UX/UI, modelado arquitectónico y desarrollo web). Esta estructura permitió que las decisiones técnicas se tomaran por consenso fundamentado, logrando culminar con éxito la primera versión funcional y desplegada de la Landing Page.<br><br>**Conclusiones TB1:**<br>Para la entrega del Trabajo Parcial, el liderazgo se consolidó a través del modelo de *Aspect Leaders* por Bounded Context. Cada integrante asumió la titularidad técnica sobre su módulo asignado en la Web Application, defendiendo sus pull requests, aplicando revisiones de código estrictas y coordinando las dependencias intermodulares sin depender de una única figura centralizada. |
 | **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Corvacho Damian, Brayan Alexis**<br>• **AV1:** Estableció las convenciones de GitFlow y Conventional Commits, y facilitó las reuniones de retrospectiva en Google Meet.<br>• **TB1:** Diseñó el plan de integración por ramas para evitar colisiones de código, implementó 41 pruebas unitarias en `iam.store.spec.js` y mantuvo el build continuo de la aplicación.<br><br>**Huingo Tello, Frank Anthony**<br>• **AV1:** Colaboró en la maquetación HTML/CSS de la sección Testimonios de la Landing Page y documentó los resúmenes de entrevistas de Needfinding.<br>• **TB1:** Implementó las vistas de asignación de choferes y cisternas, ejecutó pruebas de interfaz de usuario y colaboró en el cumplimiento de las tarjetas del Sprint Backlog 2.<br><br>**Payano Puchuri, Joan Fabricio**<br>• **AV1:** Desarrolló los componentes gráficos de la sección Planes y Precios de la Landing Page y colaboró en la creación de los Empathy Maps.<br>• **TB1:** Desarrolló las pruebas de stores y selectores de pagos (`payment.store.spec.js`), integró componentes de gráficos con PrimeVue y verificó la adaptabilidad responsive.<br><br>**Mantilla Maldonado, Enrique Manuel**<br>• **AV1:** Implementó las secciones Home y How It Works de la Landing Page, asegurando la consistencia semántica del contenido.<br>• **TB1:** Desarrolló las vistas de creación de solicitudes y detalle de órdenes, colaborando en la sincronización de estados con el resto del equipo en los daily meetings.<br><br>**Carhuayal Suarez, Joan Salvador**<br>• **AV1:** Diseñó el diagrama Entidad-Relación relacional y colaboró en el selector de idiomas i18n de la Landing Page.<br>• **TB1:** Implementó las vistas de monitoreo de capacidad de tanques, desarrolló las pruebas de inventario (`inventory.store.spec.js`) y documentó la configuración de despliegue. | **Conclusiones AV1:**<br>Se fomentó un ambiente de trabajo transparente e inclusivo mediante canales sincrónicos (Google Meet) y asincrónicos (WhatsApp, Trello), donde todos los integrantes aportaron activamente en la definición de metas. Se cumplió el 100% de los compromisos adquiridos en el Sprint 1 dentro de los plazos establecidos.<br><br>**Conclusiones TB1:**<br>El entorno colaborativo maduró significativamente durante el Sprint 2 mediante la integración gradual de 9 Bounded Contexts sobre una base común limpia. La adopción de Pull Requests formales con revisión por pares aseguró que ningún integrante publicara código sin validación cruzada. El cumplimiento riguroso del Sprint Backlog 2 permitió desplegar la primera versión de la Web Application con altos estándares de calidad. |
 
 ---
@@ -3217,8 +3217,8 @@ Siguiendo a Gothelf y Seiden (2021), el tipo de prototipo se eligió según qui�
 
 **Enlaces y Evidencia de Prototipado Interactivo**
 
-- **Diseño y prototipo interactivo en Figma:** [FullTank en Figma (Desktop y Mobile)](https://www.figma.com/design/ZMHB35H60u2eUhctevkVKc/Fullank-Completo?node-id=0-1&t=I3nr2x0tcAinM7gE-1)
-- **Grabación de sustentación y recorrido en Microsoft Stream:** [FullTank - Sustentación y Recorrido del Prototipo Interactivo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318620_upc_edu_pe/IQD-Y375Tn-qTL4_5hJtuQ8QAbHWOzNnv9YkDF7B09hJdfw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=i63Yxn)
+- **Diseño y prototipo interactivo en Figma:** [FullTank en Figma (Desktop y Mobile)](https://www.figma.com/design/ZMHB35H60u2eUhctevkVKc/Fullank-Completo?node-id=0-1&t=I3nr2x0tcAinM7gE-1) — https://www.figma.com/design/ZMHB35H60u2eUhctevkVKc/Fullank-Completo?node-id=0-1&t=I3nr2x0tcAinM7gE-1
+- **Grabación de sustentación y recorrido en Microsoft Stream:** [FullTank - Sustentación y Recorrido del Prototipo Interactivo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318620_upc_edu_pe/IQD-Y375Tn-qTL4_5hJtuQ8QAbHWOzNnv9YkDF7B09hJdfw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=i63Yxn) — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318620_upc_edu_pe/IQD-Y375Tn-qTL4_5hJtuQ8QAbHWOzNnv9YkDF7B09hJdfw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=i63Yxn
 
 <div align="center">
   <img src="../assets/chapter-4/mockup-desktop-buyer-dashboard.png" alt="Mockup del dashboard del solicitante para el prototipo interactivo" width="750"/>
@@ -3680,7 +3680,7 @@ Para garantizar un flujo de trabajo estructurado, predecible y colaborativo a lo
 
 * **Trello**: Servicio de gestión de proyectos basado en el marco de trabajo ágil Kanban y tableros visuales. Se emplea para estructurar y priorizar el Product Backlog y los Sprint Backlogs de cada iteración, asignar responsables, gestionar el flujo de tarjetas de trabajo (*To Do*, *In Process*, *To Review*, *Done*) y monitorear el avance global de las tareas del equipo.
   * *Ruta oficial:* [https://trello.com](https://trello.com)
-  * *Tablero del proyecto:* [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6)
+  * *Tablero del proyecto:* [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6) — https://trello.com/b/6h5mZ8L6
 * **Google Meet**: Plataforma de comunicación audiovisual y conferencias en tiempo real de Google. Se utiliza para la ejecución de los eventos del marco de trabajo Scrum, tales como el *Sprint Planning*, reuniones de sincronización (*Daily Stand-ups*), *Sprint Review* y *Sprint Retrospective*, promoviendo la alineación continua de los integrantes.
   * *Ruta oficial:* [https://meet.google.com](https://meet.google.com)
 * **WhatsApp**: Aplicación de mensajería instantánea multiplataforma empleada como canal de comunicación operativa directa, rápida y cotidiana entre los integrantes del equipo para resolver consultas puntuales y notificar hitos de integración.
@@ -3829,7 +3829,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### HTML (HTML5)
 
-* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) y especificación [W3C HTML5 Standard](https://html.spec.whatwg.org/).
+* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) — https://google.github.io/styleguide/htmlcssguide.html y especificación [W3C HTML5 Standard](https://html.spec.whatwg.org/) — https://html.spec.whatwg.org/.
 * **Reglas de codificación:**
   1. **Nomenclatura y minúsculas:** Todas las etiquetas, elementos y nombres de atributos deben escribirse estrictamente en minúsculas (`<section>`, `<input>`, `class="..."`).
   2. **Estructura semántica:** Utilizar etiquetas semánticas de HTML5 (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`) en lugar de contenedores genéricos `<div>` indiscriminados.
@@ -3840,7 +3840,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### CSS (CSS3)
 
-* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) y especificaciones del [W3C CSS](https://www.w3.org/Style/CSS/).
+* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) — https://google.github.io/styleguide/htmlcssguide.html y especificaciones del [W3C CSS](https://www.w3.org/Style/CSS/) — https://www.w3.org/Style/CSS/.
 * **Reglas de codificación:**
   1. **Convención BEM (Block, Element, Modifier):** La nomenclatura de clases debe estructurarse siguiendo BEM en minúsculas con guiones simples o dobles:
      * Bloque: `.navbar`, `.station-card`
@@ -3853,7 +3853,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### JavaScript y Vue 3
 
-* **Fuentes oficiales:** [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) y [Vue 3 Official Style Guide](https://vuejs.org/style-guide/).
+* **Fuentes oficiales:** [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) — https://github.com/airbnb/javascript y [Vue 3 Official Style Guide](https://vuejs.org/style-guide/) — https://vuejs.org/style-guide/.
 * **Reglas de codificación:**
   1. **Declaración de variables:** Emplear exclusivamente `const` para referencias inmutables y `let` cuando la variable deba reasignarse dentro de su ámbito léxico. Queda prohibido el uso de `var`.
   2. **Nomenclatura en inglés:**
@@ -3866,7 +3866,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### C# (ASP.NET Core & Entity Framework Core)
 
-* **Fuentes oficiales:** [Microsoft C# Coding Conventions](https://learn.microsoft.com/dotnet/csharp/fundamentals/coding-style/coding-conventions) y [Framework Design Guidelines](https://learn.microsoft.com/dotnet/standard/design-guidelines/).
+* **Fuentes oficiales:** [Microsoft C# Coding Conventions](https://learn.microsoft.com/dotnet/csharp/fundamentals/coding-style/coding-conventions) — https://learn.microsoft.com/dotnet/csharp/fundamentals/coding-style/coding-conventions y [Framework Design Guidelines](https://learn.microsoft.com/dotnet/standard/design-guidelines/) — https://learn.microsoft.com/dotnet/standard/design-guidelines/.
 * **Reglas de codificación:**
   1. **Convenciones de mayúsculas y minúsculas (Casing):**
      * `PascalCase`: Nombres de clases, registros (*records*), interfaces, métodos, propiedades, eventos y espacios de nombres (ejemplo: `FuelStation`, `CalculateFuelCost()`, `StationAddress`).
@@ -3879,7 +3879,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### Gherkin (Criterios de Aceptación de Historias de Usuario)
 
-* **Fuentes oficiales:** [Cucumber Gherkin Reference](https://cucumber.io/docs/gherkin/reference/).
+* **Fuentes oficiales:** [Cucumber Gherkin Reference](https://cucumber.io/docs/gherkin/reference/) — https://cucumber.io/docs/gherkin/reference/.
 * **Reglas de redacción:**
   1. **Palabras clave estándar:** Estructurar cada escenario empleando la sintaxis formal: `Scenario`, `Given`, `When`, `Then`, `And`, `But`.
   2. **Enfoque de comportamiento de negocio (BDD):** Los pasos deben describir la intención del usuario y el resultado esperado desde el punto de vista funcional, sin acoplar detalles de implementación técnica (por ejemplo, evitar mencionar nombres de botones HTML o sentencias SQL).
@@ -3895,7 +3895,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### Markdown (Documentación del Proyecto)
 
-* **Fuentes oficiales:** [CommonMark Specification](https://commonmark.org/) y [Markdownlint Rules](https://github.com/DavidAnson/markdownlint).
+* **Fuentes oficiales:** [CommonMark Specification](https://commonmark.org/) — https://commonmark.org/ y [Markdownlint Rules](https://github.com/DavidAnson/markdownlint) — https://github.com/DavidAnson/markdownlint.
 * **Reglas de redacción:**
   1. **Jerarquía estricta de encabezados:** Utilizar un único título principal `#` (H1) por documento y respetar la progresión secuencial (`#` -> `##` -> `###` -> `####`) sin omitir niveles intermedios.
   2. **Espaciado y legibilidad:** Incluir siempre una línea en blanco antes y después de encabezados, listas, tablas y bloques de código delimitados.
@@ -3932,7 +3932,7 @@ A continuación se detalla la configuración y el procedimiento de despliegue re
   * Verificación de pruebas unitarias: `npm test` (ejecución automatizada de suites de prueba con Vitest para stores y clientes API).
   * Compilación y empaquetado optimizado: `npm run build:demo` o `npm run build`, lo cual produce los bundles minimizados en el directorio `/dist`.
   * Servidor de desarrollo local: `npm run dev` (iniciando el entorno de recarga rápida con Vite en `http://localhost:5173/`).
-* **Estrategia de despliegue y CI/CD:** Firebase Hosting, proyecto `full-tank-964e2`, con publicación del directorio `dist` y reescritura de rutas SPA (`source: "**"`, `destination: "/index.html"`). El despliegue se encuentra 100% automatizado mediante GitHub Actions (`.github/workflows/ci-cd.yml`), ejecutando instalación determinista (`npm ci`), la suite completa de pruebas unitarias con Vitest (90 pruebas automatizadas), build optimizado (`npm run build:demo`) y publicación automática ante cada push a `develop` y `main`. Acceso público en producción: [FullTank Web Application](https://full-tank-964e2.web.app/iam/login).
+* **Estrategia de despliegue y CI/CD:** Firebase Hosting, proyecto `full-tank-964e2`, con publicación del directorio `dist` y reescritura de rutas SPA (`source: "**"`, `destination: "/index.html"`). El despliegue se encuentra 100% automatizado mediante GitHub Actions (`.github/workflows/ci-cd.yml`), ejecutando instalación determinista (`npm ci`), la suite completa de pruebas unitarias con Vitest (90 pruebas automatizadas), build optimizado (`npm run build:demo`) y publicación automática ante cada push a `develop` y `main`. Acceso público en producción: [FullTank Web Application](https://full-tank-964e2.web.app/iam/login) — https://full-tank-964e2.web.app/iam/login.
 
 #### 3. Web Services / RESTful API (Backend - Configuración Prevista)
 
@@ -4079,7 +4079,7 @@ En esta sección se documenta la ejecución de los ciclos de desarrollo iterativ
 
 #### 5.2.1.3. Sprint Backlog 1
 
-**Tablero de seguimiento:** [FullTank · FuelPoint en Trello](https://trello.com/b/6h5mZ8L6).
+**Tablero de seguimiento:** [FullTank · FuelPoint en Trello](https://trello.com/b/6h5mZ8L6) — https://trello.com/b/6h5mZ8L6.
 
 La captura del tablero incluida en [3.3 Product Backlog](#33-product-backlog) corresponde al escenario hipotético de integración del frontend para TB1. Las historias de Landing Page permanecen en Product Backlog en esa proyección; sus posiciones no actualizan ni verifican los estados históricos del Sprint 1 documentados en la tabla siguiente.
 
@@ -4584,7 +4584,7 @@ Para asegurar una división equitativa del esfuerzo, responsabilidad técnica cl
 
 #### 5.2.2.3. Sprint Backlog 2
 
-**Tablero del Sprint Backlog:** [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6).
+**Tablero del Sprint Backlog:** [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6) — https://trello.com/b/6h5mZ8L6.
 
 La [captura y nota de alcance en 3.3 Product Backlog](#33-product-backlog) muestran un **escenario hipotético de cumplimiento del plan TB1**: 34 historias en Hecho y 17 en Product Backlog. Las tarjetas trasladadas incluyen la nota «HECHO HIPOTÉTICO TB1 · Sprint 2» y consideran mocks/adaptadores demo. La lista «Sprint Backlog · Por hacer» aparece vacía porque las historias seleccionadas se proyectaron a Hecho.
 
@@ -4624,23 +4624,23 @@ A continuación se detalla la desagregación prevista de las Historias de Usuari
 
 #### 5.2.2.4. Development Evidence for Sprint Review
 
-**Repositorio oficial:** [Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend).
+**Repositorio oficial:** [Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend.
 
 Se verificaron los Pull Requests mediante la API pública de GitHub el **9 de octubre de 2026**. La tabla distingue la existencia de una contribución, su estado y su integración; el SHA identifica la cabeza del PR consultado.
 
 | Pull Request | Rama | SHA de cabeza | Cuenta autora | Título publicado | Estado verificado |
 |---|---|---|---|---|---|
-| [#1](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/1) | `feat/frontend-title-i18n` | `7c2c47a` | `BralexCD` | feat: titulo FullTank y docs demo | Cerrado sin integrar |
-| [#2](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/2) | `feat/shared` | `2adc9d1` | `BralexCD` | feat(shared): incorporar base minima de FullTank | Integrado |
-| [#3](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/3) | `feat/iam` | `b856edb` | `BralexCD` | feat(iam): add demo authentication and session management | Integrado |
-| [#4](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/4) | `feat/fulfillment` | `1751254` | `Franz2308` | feat(fulfillment): fleet and driver logistics management | Integrado |
-| [#5](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/5) | `feat/notification` | `e9717cb` | `Franz2308` | feat(notification): alert center, unread counter, and reactive toast triggers | Integrado |
-| [#6](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/6) | `feat/equipment` | `b1f8e9c` | `JoanCS` | feat(equipment): client machinery and fuel tank monitoring | Integrado |
-| [#7](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/7) | `feat/inventory` | `4561913` | `JoanCS` | feat(inventory): supplier fuel tank stock and alert thresholds | Integrado |
-| [#8](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/8) | `feat/catalog` | `a05238f` | `enrique-mantilla` | feat(catalog): product catalog, provider directory and fuel request panel | Integrado |
-| [#9](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/9) | `feat/ordering` | `932360c` | `enrique-mantilla` | feat(ordering): fuel orders, requests lifecycle and dispatch management | Integrado |
-| [#10](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/10) | `feat/payment` | `e6c62b3` | `joanfpp2-ai` | feat(payment): invoice registry, payment verification and voucher upload | Integrado |
-| [#11](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/11) | `feat/reporting` | `375f4be` | `joanfpp2-ai` | feat(reporting): buyer and provider analytics dashboards and KPI metrics | Integrado |
+| [#1](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/1) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/1 | `feat/frontend-title-i18n` | `7c2c47a` | `BralexCD` | feat: titulo FullTank y docs demo | Cerrado sin integrar |
+| [#2](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/2) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/2 | `feat/shared` | `2adc9d1` | `BralexCD` | feat(shared): incorporar base minima de FullTank | Integrado |
+| [#3](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/3) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/3 | `feat/iam` | `b856edb` | `BralexCD` | feat(iam): add demo authentication and session management | Integrado |
+| [#4](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/4) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/4 | `feat/fulfillment` | `1751254` | `Franz2308` | feat(fulfillment): fleet and driver logistics management | Integrado |
+| [#5](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/5) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/5 | `feat/notification` | `e9717cb` | `Franz2308` | feat(notification): alert center, unread counter, and reactive toast triggers | Integrado |
+| [#6](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/6) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/6 | `feat/equipment` | `b1f8e9c` | `JoanCS` | feat(equipment): client machinery and fuel tank monitoring | Integrado |
+| [#7](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/7) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/7 | `feat/inventory` | `4561913` | `JoanCS` | feat(inventory): supplier fuel tank stock and alert thresholds | Integrado |
+| [#8](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/8) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/8 | `feat/catalog` | `a05238f` | `enrique-mantilla` | feat(catalog): product catalog, provider directory and fuel request panel | Integrado |
+| [#9](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/9) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/9 | `feat/ordering` | `932360c` | `enrique-mantilla` | feat(ordering): fuel orders, requests lifecycle and dispatch management | Integrado |
+| [#10](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/10) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/10 | `feat/payment` | `e6c62b3` | `joanfpp2-ai` | feat(payment): invoice registry, payment verification and voucher upload | Integrado |
+| [#11](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/11) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pull/11 | `feat/reporting` | `375f4be` | `joanfpp2-ai` | feat(reporting): buyer and provider analytics dashboards and KPI metrics | Integrado |
 
 Los diez Pull Requests (#2 al #11) correspondientes a la base compartida y a cada uno de los Bounded Contexts asignados en la matriz LACX fueron integrados de forma satisfactoria hacia `develop` y posteriormente liberados en `main` bajo el tag de release `v1.0.0`.
 
@@ -4652,12 +4652,12 @@ Los diez Pull Requests (#2 al #11) correspondientes a la base compartida y a cad
 
 #### 5.2.2.5. Execution Evidence for Sprint Review
 
-La aplicación desplegada en [Firebase Hosting](https://full-tank-964e2.web.app/iam/login) fue recorrida el **9 de octubre de 2026**, con las cuentas demo de comprador y proveedor. Las imágenes siguientes son capturas de la aplicación publicada, sin sustituir pantallas por mockups. Resoluciones: **1440 × 1000 px** en escritorio y **390 × 844 px** en móvil.
+La aplicación desplegada en [Firebase Hosting](https://full-tank-964e2.web.app/iam/login) — https://full-tank-964e2.web.app/iam/login fue recorrida el **9 de octubre de 2026**, con las cuentas demo de comprador y proveedor. Las imágenes siguientes son capturas de la aplicación publicada, sin sustituir pantallas por mockups. Resoluciones: **1440 × 1000 px** en escritorio y **390 × 844 px** en móvil.
 
 **Alcance:** primera versión del frontend con API simulada en memoria. Las empresas, pedidos y valores mostrados son datos demo; sus fechas no representan la fecha de esta verificación. Los pagos son simulados. Las capturas acreditan acceso y visualización de las pantallas descritas; no certifican todas las operaciones CRUD ni una integración con backend productivo.
 
 > **Grabación de Sustentación y Recorrido de la Aplicación Web (TB1):**  
-> [Ver exposición TB1 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBOLr6orh8kSYVocJuNA4awAZE_KVDNpkV2wqSCSsXiDLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7koIIx)
+> [Ver exposición TB1 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBOLr6orh8kSYVocJuNA4awAZE_KVDNpkV2wqSCSsXiDLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7koIIx) — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBOLr6orh8kSYVocJuNA4awAZE_KVDNpkV2wqSCSsXiDLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7koIIx
 > *(Archivo: `upc-pre-202620-1asi0730-16129-fuelpoint-expo-tb1.mp4`. Duración: **21:39**, confirmada en la captura del reproductor proporcionada por el equipo; cumple el máximo de 30 minutos).*
 
 La captura del reproductor confirma el nombre del archivo y la duración de la exposición TB1. El contenido completo y los permisos del evaluador no se verificaron desde el acceso público. Las capturas de la aplicación de esta sección se obtuvieron directamente del despliegue.
@@ -4822,8 +4822,8 @@ Las respuestas, validaciones y casos de error de la simulación se verifican en 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
 - **Alojamiento:** Firebase Hosting, proyecto `full-tank-964e2`.
-- **Acceso público en producción:** [https://full-tank-964e2.web.app/](https://full-tank-964e2.web.app/) ([Iniciar sesión](https://full-tank-964e2.web.app/iam/login)).
-- **Repositorio de contribuciones:** [Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend).
+- **Acceso público en producción:** [https://full-tank-964e2.web.app/](https://full-tank-964e2.web.app/) ([Iniciar sesión](https://full-tank-964e2.web.app/iam/login) — https://full-tank-964e2.web.app/iam/login).
+- **Repositorio de contribuciones:** [Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend.
 - **Verificación:** 9 de octubre de 2026; respuesta HTTP 200, ingreso con ambos roles y consulta de las pantallas documentadas en 5.2.2.5.
 - **Alcance:** frontend SPA con API simulada en memoria y pagos demo. No se presenta este alojamiento como despliegue de backend.
 
@@ -4858,7 +4858,7 @@ Véanse [resultados de verificación](../assets/chapter-5/ejecucion-tb1/VERIFICA
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
 Resumen:
-Durante el Sprint 2, el equipo colaboró activamente en el repositorio oficial de la aplicación web ([Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend)) para la implementación modular de los Bounded Contexts en Vue 3 y PrimeVue, la ejecución de pruebas unitarias con Vitest y el despliegue funcional en Firebase Hosting.
+Durante el Sprint 2, el equipo colaboró activamente en el repositorio oficial de la aplicación web ([Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) para la implementación modular de los Bounded Contexts en Vue 3 y PrimeVue, la ejecución de pruebas unitarias con Vitest y el despliegue funcional en Firebase Hosting.
 
 Evidencia de Colaboración:
 
@@ -4893,7 +4893,7 @@ Se contrastó la planificación de responsabilidades con los Pull Requests integ
 | Payment | Joan Palomino (`joanfpp2-ai`) | PR #10 (`feat/payment`) | Integrado en `develop` y `main`. |
 | Reporting | Joan Palomino (`joanfpp2-ai`) | PR #11 (`feat/reporting`) | Integrado en `develop` y `main`. |
 
-Fuentes: [Pull Requests del frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pulls), [Contributors](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/graphs/contributors), [Network Graph](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/network) y [consulta conservada de la API](../assets/chapter-5/ejecucion-tb1/github-pull-requests.json).
+Fuentes: [Pull Requests del frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pulls) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/pulls, [Contributors](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/graphs/contributors) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/graphs/contributors, [Network Graph](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/network) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend/network y [consulta conservada de la API](../assets/chapter-5/ejecucion-tb1/github-pull-requests.json).
 
 La integración exitosa de los diez Pull Requests demuestra el trabajo coordinado de los cinco integrantes del equipo bajo la estrategia GitFlow. Cada Bounded Context fue desarrollado en su rama temática correspondiente, validado con sus respectivas pruebas unitarias y coordinado a través del bus de eventos transversal (`coordination.service.js`) antes de su consolidación final y despliegue a producción.
 
@@ -4946,8 +4946,8 @@ Estos puntos consolidan las lecciones aprendidas durante la ejecución de TB1 y 
 
 | Entrega | Título del Video | Plataforma | Enlace de Visualización | Duración |
 |---|---|---|---|:---:|
-| **AV1** | Exposición de Avance 1 — Presentación de Proyecto y Landing Page | YouTube | [Ver Video en YouTube](https://youtu.be/slU0pE19KAY) | 21:27 |
-| **TB1** | Exposición de Trabajo Parcial — Sustentación ABET SO5 y Frontend Web Application | Microsoft Stream | [Ver exposición TB1 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBOLr6orh8kSYVocJuNA4awAZE_KVDNpkV2wqSCSsXiDLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7koIIx) | 21:39 |
+| **AV1** | Exposición de Avance 1 — Presentación de Proyecto y Landing Page | YouTube | [Ver Video en YouTube](https://youtu.be/slU0pE19KAY) — https://youtu.be/slU0pE19KAY | 21:27 |
+| **TB1** | Exposición de Trabajo Parcial — Sustentación ABET SO5 y Frontend Web Application | Microsoft Stream | [Ver exposición TB1 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBOLr6orh8kSYVocJuNA4awAZE_KVDNpkV2wqSCSsXiDLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7koIIx) — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBOLr6orh8kSYVocJuNA4awAZE_KVDNpkV2wqSCSsXiDLU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7koIIx | 21:39 |
 
 > *Nota: El video de exposición de AV1 cuenta con acceso público en YouTube, mientras que el enlace de TB1 en Microsoft Stream se encuentra restringido a la organización institucional UPC.*
 
@@ -4955,11 +4955,11 @@ Estos puntos consolidan las lecciones aprendidas durante la ejecución de TB1 y 
 
 | Artefacto / Producto | Propósito | Enlace Oficial |
 |---|---|---|
-| **Project Report Repository** | Repositorio de documentación oficial en Markdown | [Fuel_Point_Document en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document) |
-| **Landing Page Repository** | Código fuente de la página de aterrizaje (HTML5/CSS3/JS) | [Full_Tank_Landing_Page en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Landing_Page) |
-| **Landing Page Deployed** | Despliegue público en producción de la Landing Page | [FullTank Landing Page en GitHub Pages](https://1asi0730-2620-16129-g1-fuelpoint.github.io/Full_Tank_Landing_Page/) |
-| **Web Application Repository** | Código fuente del Frontend SPA (Vue 3, Pinia, PrimeVue) | [Full_Tank_Frontend en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) |
-| **Web Application Deployed** | Frontend publicado en Firebase Hosting; demo académica TB1 | [FullTank Web App en Producción](https://full-tank-964e2.web.app/) |
-| **Tablero del Proyecto (Trello)** | Tableros Kanban de Product Backlog y Sprints | [Tablero Oficial FullTank en Trello](https://trello.com/b/6h5mZ8L6) |
-| **Diseño y Prototipo (Figma)** | Wireframes, Mockups y Prototipo Navegable | [FullTank en Figma](https://www.figma.com/design/ZMHB35H60u2eUhctevkVKc/Fullank-Completo?node-id=0-1) |
-| **Sesión DDD EventStorming (Miro)** | Lienzo de modelado de Bounded Contexts y eventos | [EventStorming FullTank en Miro](https://miro.com/app/board/uXjVGgOzeI4=/) |
+| **Project Report Repository** | Repositorio de documentación oficial en Markdown | [Fuel_Point_Document en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document |
+| **Landing Page Repository** | Código fuente de la página de aterrizaje (HTML5/CSS3/JS) | [Full_Tank_Landing_Page en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Landing_Page) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Landing_Page |
+| **Landing Page Deployed** | Despliegue público en producción de la Landing Page | [FullTank Landing Page en GitHub Pages](https://1asi0730-2620-16129-g1-fuelpoint.github.io/Full_Tank_Landing_Page/) — https://1asi0730-2620-16129-g1-fuelpoint.github.io/Full_Tank_Landing_Page/ |
+| **Web Application Repository** | Código fuente del Frontend SPA (Vue 3, Pinia, PrimeVue) | [Full_Tank_Frontend en GitHub](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend |
+| **Web Application Deployed** | Frontend publicado en Firebase Hosting; demo académica TB1 | [FullTank Web App en Producción](https://full-tank-964e2.web.app/) — https://full-tank-964e2.web.app/ |
+| **Tablero del Proyecto (Trello)** | Tableros Kanban de Product Backlog y Sprints | [Tablero Oficial FullTank en Trello](https://trello.com/b/6h5mZ8L6) — https://trello.com/b/6h5mZ8L6 |
+| **Diseño y Prototipo (Figma)** | Wireframes, Mockups y Prototipo Navegable | [FullTank en Figma](https://www.figma.com/design/ZMHB35H60u2eUhctevkVKc/Fullank-Completo?node-id=0-1) — https://www.figma.com/design/ZMHB35H60u2eUhctevkVKc/Fullank-Completo?node-id=0-1 |
+| **Sesión DDD EventStorming (Miro)** | Lienzo de modelado de Bounded Contexts y eventos | [EventStorming FullTank en Miro](https://miro.com/app/board/uXjVGgOzeI4=/) — https://miro.com/app/board/uXjVGgOzeI4=/ |

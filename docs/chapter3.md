@@ -1016,7 +1016,7 @@ La captura adjunta muestra la proyección histórica del tablero al término del
 
 Las 17 tarjetas ubicadas en Product Backlog en dicha captura correspondían a las 10 historias de la Landing Page (ya completadas en el Sprint 1), recuperación de contraseña (US-16), descarga de reportes PDF (US-35) y cinco endpoints (TS-01 a TS-05). La lista de documentación conservaba ocho tarjetas administrativas fuera de los Story Points del producto.
 
-El tablero de la captura contenía **51 historias**, mientras que la tabla documental siguiente consolida las **73 historias** del proyecto (46 funcionales y 27 técnicas). Posteriormente, durante el Sprint 3 (AV2), las 27 historias técnicas de la API (`TS-01` a `TS-27`) se incorporaron y gestionaron en el tablero específico [FullTank · FuelPoint | Sprint 3 en Trello](https://trello.com/b/CBQSmZA1/sprint-3) (véase sección [5.2.3.3](chapter5.md#5233-sprint-backlog-3)).
+El tablero de la captura contenía **51 historias**, mientras que la tabla documental siguiente consolida las **73 historias** del proyecto (46 funcionales y 27 técnicas). Posteriormente, durante el Sprint 3 (AV2), las 27 historias técnicas de la API (`TS-01` a `TS-27`) se incorporaron y gestionaron en el tablero específico [FullTank · FuelPoint | Sprint 3 en Trello](https://trello.com/b/CBQSmZA1/sprint-3) — https://trello.com/b/CBQSmZA1/sprint-3 (véase sección [5.2.3.3](chapter5.md#5233-sprint-backlog-3)).
 
 ### Tabla de Control del Product Backlog
 
