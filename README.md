@@ -1,31 +1,34 @@
 <div align="center">
   <img src="logo_upc.PNG" alt="Logo UPC" width="180">
-  <p><strong>UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS</strong></p>
-  <p>FACULTAD DE INGENIERÍA</p>
-  <p>CARRERA DE INGENIERÍA DE SOFTWARE</p>
+  <p>Universidad Peruana de Ciencias Aplicadas</p>
+  <p>Carrera de Ingeniería de Software</p>
   <br>
-  <p><strong>1ASI0730 — APLICACIONES WEB</strong></p>
-  <p><strong>SECCIÓN:</strong> 16129</p>
-  <p><strong>DOCENTE:</strong> Sánchez Seña, Alberto Wilmer</p>
+  <p><strong>1ASI0730</strong></p>
+  <p><strong>Aplicaciones Web</strong></p>
+  <p>NRC</p>
+  <p><strong>16129</strong></p>
+  <p><strong>Informe del Trabajo Final</strong></p>
+  <p>Docente</p>
+  <p><strong>Sánchez Seña, Alberto Wilmer</strong></p>
   <br>
-  <h1>INFORME DE AVANCE DEL TRABAJO FINAL (AV2)</h1>
+  <p>Equipo</p>
+  <p><strong>FuelPoint</strong></p>
+  <p>Proyecto</p>
+  <p><strong>FullTank</strong></p>
   <br>
-  <p><strong>STARTUP:</strong> FuelPoint</p>
-  <p><strong>PRODUCTO:</strong> FullTank</p>
-  <br>
-  <p><strong>RELACIÓN DE INTEGRANTES:</strong></p>
+  <p><strong>Integrantes</strong></p>
 
   | Código | Apellidos y Nombres |
   |---|---|
   | U20231A257 | Corvacho Damian, Brayan Alexis |
   | U202319057 | Huingo Tello, Frank Anthony |
   | U202318620 | Payano Puchuri, Joan Fabricio |
-  | U20231B842 | Mantilla Maldonado, Enrique Manuel | 
-  | U202219040 | Carhuayal Suarez, Joan Salvador | 
+  | U20231B842 | Mantilla Maldonado, Enrique Manuel |
+  | U202219040 | Carhuayal Suarez, Joan Salvador |
 
   <br>
-  <p><strong>CICLO ACADÉMICO:</strong> 2026-20</p>
-  <p><strong>FECHA:</strong> Noviembre de 2026</p>
+  <p><strong>Período 202620</strong></p>
+  <p><strong>Noviembre 2026</strong></p>
 </div>
 
 ---
