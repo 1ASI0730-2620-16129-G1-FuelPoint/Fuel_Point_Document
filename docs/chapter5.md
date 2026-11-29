@@ -10,7 +10,7 @@ Para garantizar un flujo de trabajo estructurado, predecible y colaborativo a lo
 
 * **Trello**: Servicio de gestión de proyectos basado en el marco de trabajo ágil Kanban y tableros visuales. Se emplea para estructurar y priorizar el Product Backlog y los Sprint Backlogs de cada iteración, asignar responsables, gestionar el flujo de tarjetas de trabajo (*To Do*, *In Process*, *To Review*, *Done*) y monitorear el avance global de las tareas del equipo.
   * *Ruta oficial:* [https://trello.com](https://trello.com)
-  * *Tablero del proyecto:* [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6)
+  * *Tablero del proyecto:* [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6) — https://trello.com/b/6h5mZ8L6
 * **Google Meet**: Plataforma de comunicación audiovisual y conferencias en tiempo real de Google. Se utiliza para la ejecución de los eventos del marco de trabajo Scrum, tales como el *Sprint Planning*, reuniones de sincronización (*Daily Stand-ups*), *Sprint Review* y *Sprint Retrospective*, promoviendo la alineación continua de los integrantes.
   * *Ruta oficial:* [https://meet.google.com](https://meet.google.com)
 * **WhatsApp**: Aplicación de mensajería instantánea multiplataforma empleada como canal de comunicación operativa directa, rápida y cotidiana entre los integrantes del equipo para resolver consultas puntuales y notificar hitos de integración.
@@ -161,7 +161,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### HTML (HTML5)
 
-* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) y especificación [W3C HTML5 Standard](https://html.spec.whatwg.org/).
+* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) — https://google.github.io/styleguide/htmlcssguide.html y especificación [W3C HTML5 Standard](https://html.spec.whatwg.org/) — https://html.spec.whatwg.org/.
 * **Reglas de codificación:**
   1. **Nomenclatura y minúsculas:** Todas las etiquetas, elementos y nombres de atributos deben escribirse estrictamente en minúsculas (`<section>`, `<input>`, `class="..."`).
   2. **Estructura semántica:** Utilizar etiquetas semánticas de HTML5 (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`) en lugar de contenedores genéricos `<div>` indiscriminados.
@@ -172,7 +172,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### CSS (CSS3)
 
-* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) y especificaciones del [W3C CSS](https://www.w3.org/Style/CSS/).
+* **Fuentes oficiales:** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) — https://google.github.io/styleguide/htmlcssguide.html y especificaciones del [W3C CSS](https://www.w3.org/Style/CSS/) — https://www.w3.org/Style/CSS/.
 * **Reglas de codificación:**
   1. **Convención BEM (Block, Element, Modifier):** La nomenclatura de clases debe estructurarse siguiendo BEM en minúsculas con guiones simples o dobles:
      * Bloque: `.navbar`, `.station-card`
@@ -185,7 +185,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### JavaScript y Vue 3
 
-* **Fuentes oficiales:** [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) y [Vue 3 Official Style Guide](https://vuejs.org/style-guide/).
+* **Fuentes oficiales:** [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) — https://github.com/airbnb/javascript y [Vue 3 Official Style Guide](https://vuejs.org/style-guide/) — https://vuejs.org/style-guide/.
 * **Reglas de codificación:**
   1. **Declaración de variables:** Emplear exclusivamente `const` para referencias inmutables y `let` cuando la variable deba reasignarse dentro de su ámbito léxico. Queda prohibido el uso de `var`.
   2. **Nomenclatura en inglés:**
@@ -198,7 +198,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### C# (ASP.NET Core & Entity Framework Core)
 
-* **Fuentes oficiales:** [Microsoft C# Coding Conventions](https://learn.microsoft.com/dotnet/csharp/fundamentals/coding-style/coding-conventions) y [Framework Design Guidelines](https://learn.microsoft.com/dotnet/standard/design-guidelines/).
+* **Fuentes oficiales:** [Microsoft C# Coding Conventions](https://learn.microsoft.com/dotnet/csharp/fundamentals/coding-style/coding-conventions) — https://learn.microsoft.com/dotnet/csharp/fundamentals/coding-style/coding-conventions y [Framework Design Guidelines](https://learn.microsoft.com/dotnet/standard/design-guidelines/) — https://learn.microsoft.com/dotnet/standard/design-guidelines/.
 * **Reglas de codificación:**
   1. **Convenciones de mayúsculas y minúsculas (Casing):**
      * `PascalCase`: Nombres de clases, registros (*records*), interfaces, métodos, propiedades, eventos y espacios de nombres (ejemplo: `FuelStation`, `CalculateFuelCost()`, `StationAddress`).
@@ -211,7 +211,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### Gherkin (Criterios de Aceptación de Historias de Usuario)
 
-* **Fuentes oficiales:** [Cucumber Gherkin Reference](https://cucumber.io/docs/gherkin/reference/).
+* **Fuentes oficiales:** [Cucumber Gherkin Reference](https://cucumber.io/docs/gherkin/reference/) — https://cucumber.io/docs/gherkin/reference/.
 * **Reglas de redacción:**
   1. **Palabras clave estándar:** Estructurar cada escenario empleando la sintaxis formal: `Scenario`, `Given`, `When`, `Then`, `And`, `But`.
   2. **Enfoque de comportamiento de negocio (BDD):** Los pasos deben describir la intención del usuario y el resultado esperado desde el punto de vista funcional, sin acoplar detalles de implementación técnica (por ejemplo, evitar mencionar nombres de botones HTML o sentencias SQL).
@@ -227,7 +227,7 @@ Para garantizar alta legibilidad, mantenibilidad y robustez técnica, el equipo 
 
 #### Markdown (Documentación del Proyecto)
 
-* **Fuentes oficiales:** [CommonMark Specification](https://commonmark.org/) y [Markdownlint Rules](https://github.com/DavidAnson/markdownlint).
+* **Fuentes oficiales:** [CommonMark Specification](https://commonmark.org/) — https://commonmark.org/ y [Markdownlint Rules](https://github.com/DavidAnson/markdownlint) — https://github.com/DavidAnson/markdownlint.
 * **Reglas de redacción:**
   1. **Jerarquía estricta de encabezados:** Utilizar un único título principal `#` (H1) por documento y respetar la progresión secuencial (`#` -> `##` -> `###` -> `####`) sin omitir niveles intermedios.
   2. **Espaciado y legibilidad:** Incluir siempre una línea en blanco antes y después de encabezados, listas, tablas y bloques de código delimitados.
@@ -411,7 +411,7 @@ En esta sección se documenta la ejecución de los ciclos de desarrollo iterativ
 
 #### 5.2.1.3. Sprint Backlog 1
 
-**Tablero de seguimiento:** [FullTank · FuelPoint en Trello](https://trello.com/b/6h5mZ8L6).
+**Tablero de seguimiento:** [FullTank · FuelPoint en Trello](https://trello.com/b/6h5mZ8L6) — https://trello.com/b/6h5mZ8L6.
 
 La captura del tablero incluida en [3.3 Product Backlog](chapter3.md#33-product-backlog) corresponde al escenario hipotético de integración del frontend para TB1. Las historias de Landing Page permanecen en Product Backlog en esa proyección; sus posiciones no actualizan ni verifican los estados históricos del Sprint 1 documentados en la tabla siguiente.
 
@@ -904,7 +904,7 @@ Para asegurar una división equitativa del esfuerzo, responsabilidad técnica cl
 
 #### 5.2.2.3. Sprint Backlog 2
 
-**Tablero del Sprint Backlog:** [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6).
+**Tablero del Sprint Backlog:** [FullTank · FuelPoint | Product Backlog y Sprints · TB1](https://trello.com/b/6h5mZ8L6) — https://trello.com/b/6h5mZ8L6.
 
 La [captura y nota de alcance en 3.3 Product Backlog](chapter3.md#33-product-backlog) muestran un **escenario hipotético de cumplimiento del plan TB1**: 34 historias en Hecho y 17 en Product Backlog. Las tarjetas trasladadas incluyen la nota «HECHO HIPOTÉTICO TB1 · Sprint 2» y consideran mocks/adaptadores demo. La lista «Sprint Backlog · Por hacer» aparece vacía porque las historias seleccionadas se proyectaron a Hecho.
 
@@ -1152,7 +1152,7 @@ Siguiendo el flujo de trabajo GitFlow estricto, cada integrante trabajó en una 
 Durante la revisión del Sprint 2 se demostró el funcionamiento interactivo de la aplicación web tanto en vista de escritorio como en dispositivos móviles, cubriendo los flujos esenciales de ambos segmentos de usuarios.
 
 > **Grabación de Sustentación y Recorrido de la Aplicación Web (TB1):**  
-> [Ver Video de Sustentación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBpJTQmQ-GCSLqgcJMMXiKDAdbkbObBQoDbAiynOSheS8E?e=mgfoOP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)  
+> [Ver Video de Sustentación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBpJTQmQ-GCSLqgcJMMXiKDAdbkbObBQoDbAiynOSheS8E?e=mgfoOP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a257_upc_edu_pe/IQBpJTQmQ-GCSLqgcJMMXiKDAdbkbObBQoDbAiynOSheS8E?e=mgfoOP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D  
 > *(Video oficial: `2026-10-08 23-55-15.mp4` alojado en SharePoint institucional UPC).*
 
 
