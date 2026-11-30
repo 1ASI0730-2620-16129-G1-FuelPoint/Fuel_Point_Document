@@ -3029,6 +3029,28 @@ Las entrevistas de validación se realizan con **3 a 5 representantes por segmen
 
 Las sesiones de validación guiada con representantes del segmento de empresas proveedoras de combustible han sido programadas para la siguiente iteración (Sprint 4), tras completar la validación inicial con el segmento comprador en producción.
 
+- Entrevista 1:
+
+| Campo | Detalle |
+|---|---|
+| **Nombre entrevistado** | Samuel Roca Rey |
+| **Edad** | 48 |
+| **Distrito** | Chorrillos, Lima |
+| **Cargo y empresa** | Supervisor de logística y operaciones en una empresa proveedora de combustible. |
+| **Fecha** | 30 de noviembre de 2026 |
+| **Modalidad** | Presencial, luego de mostrarle la plataforma |
+| **Aplicación evaluada** | Web Application publicada en Firebase Hosting ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/iam/login) — https://full-tank-964e2.web.app/iam/login), cuenta operativa de proveedor |
+| **Inicio del video** | 00:00 |
+| **Fin del video** | 4:39 |
+| **Link del video** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b842_upc_edu_pe/IQANvN49OKGYTokUUqzcZK4JAYtyPOGRvg_zagq3hdUnm9c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pxgSMd |
+| **Foto entrevista** | <img src="../assets/chapter-5/validacion/entrevista-samuel-roca-rey.png" alt="Captura de la entrevista de validación con Samuel Roca Rey" width="300"/> |
+| **Tareas realizadas** | 1) Iniciar sesión con la cuenta de proveedor. 2) Identificar en el dashboard los pedidos en curso. 3) Revisar el inventario. 4) Agregar nuevos productos llenando los campos solicitados. 5) Revisar las ordenes y los pedidos pendientes. 6) Completar una orden. 7) Revision de vehiculos y conductores. 8) Consultar los reportes y analisis. |
+| **Puntuación de facilidad de uso** | 8 de 10 |
+| **Resumen** | <p>Samuel evaluo la plataforma para revisar como seria trabajar con esta nueva plataforma. Primero, inicio con la revision del dashboard donde tuvo acceso a un resumen de las ordenes activas y lo que se esta vendiendo en mayor porcentaje en este mes. Luego, visualizo el apartado de inventario donde pudo ver los productos de la empresa y tambien se le enseño como podia agregar nuevos productos, y se le mostro las validaciones que se mantiene al agregar un nuevo producto. En el apartado de ordering, se le mostro las ordenes activas y como funciona el flujo hasta completar la orden. En fulfillment se le mostro los conductores y vehiculos encargados de los envios y como añadir alguno nuevo. Ademas, se le mostro el apartado de analiticas, reportes y notificaciones. Finalmente, se le hizo una entrevista para conseguir informacion sobre lo que piensa del aplicativo. Nos menciona que el aplicativo esta correcto, pero que quisa aun necesita tiempo para aprender todas las funciones y que necesita probarlo en su propia empresa para poder hacerle mejores pruebas pero que es optimista con nuestra aplicación.</p> |
+
+
+
+
 **Síntesis de hallazgos**
 
 La tabla se actualiza a medida que se registran nuevas entrevistas. La frecuencia indica cuántos entrevistados mencionaron u ocasionaron el hallazgo; el número entre paréntesis es el minuto del video de la Entrevista 1 del Segmento 1.
@@ -3047,6 +3069,10 @@ La tabla se actualiza a medida que se registran nuevas entrevistas. La frecuenci
 | 10 | En el catálogo con varias distribuidoras, no se destaca visualmente cuál proveedor ofrece la entrega más rápida (E3: 03:51). | Solicitante | 1 | US-05 | Mostrar tiempo estimado de entrega (SLA) y una etiqueta visual de «Entrega más rápida» en las tarjetas del catálogo. |
 | 11 | El detalle del pedido muestra el nombre del chofer y la placa del cisterna, pero carece de un botón con el teléfono directo del conductor para coordinar el ingreso a obra (E3: 04:45). | Solicitante | 1 | US-26, US-45, US-49 | Incluir el número telefónico del conductor asignado con botón de contacto directo en el detalle del despacho. |
 | 12 | Falta una alerta prioritaria diferenciada cuando el proveedor no tiene stock o cancela el pedido, condición crítica para reasignar proveedor sin parar la maquinaria (E3: 07:31). | Solicitante | 1 | US-29, US-12 | Destacar las alertas de rechazo, cancelación o quiebre de stock con alta prioridad y acceso rápido a proveedores alternativos. |
+| 13 | Falta una mayor claridad en el apartado de ordenes, ya que el autocompletado aveces marea (E1: 00:44). | Proveedores | 1 | US-10, US-28 | Rediseñar el apartado de órdenes con etiquetas y filtros claros, y sustituir el autocompletado ambiguo por un buscador con resultados explícitos y selección unívoca. |
+| 14 | Faltan algunas pruebas de rigurosidad para convencer a los proveedores (E1: 01:50). | Proveedores | 1 | US-10, US-11 | Elaborar y documentar un plan de pruebas funcionales, de seguridad y de concurrencia, y publicar las evidencias de resultados para respaldar la confiabilidad ante los proveedores. |
+| 15 | Se necesita una mayor trazabilidad en los pedidos, ya que se menciona que es un apartado no negociable (E1: 03:30). | Proveedores | 1 | US-06, US-12 | Implementar una línea de tiempo de auditoría por pedido con fecha, hora, estado y usuario responsable de cada cambio, visible en el detalle y exportable. |
+
 
 **Aspectos validados positivamente:** las notificaciones en tiempo real (función más valorada para certeza de aprobación y ruta), el monitoreo visual de niveles en Equipment para evitar trabajo en reserva, el filtro del catálogo por compatibilidad y precios unitarios transparentes, el límite de compra según capacidad del tanque, el archivo digital de comprobantes frente al deterioro/pérdida de váuchers físicos, el reporte analítico consultable por supervisores sin correos manuales y la facilidad general de uso (calificación promedio de 8.17/10 entre los tres compradores entrevistados).
 
