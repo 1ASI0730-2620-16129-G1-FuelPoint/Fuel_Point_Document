@@ -1044,7 +1044,7 @@ A continuación se detalla la desagregación de las Historias de Usuario en tare
         <td>Implementar pantalla y validaciones de solicitud de restablecimiento de contraseña desde login.</td>
         <td align="center">4</td>
         <td>Brayan Corvacho</td>
-        <td align="center">To-do</td>
+        <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">US-46</td>
@@ -1204,7 +1204,7 @@ A continuación se detalla la desagregación de las Historias de Usuario en tare
         <td>Implementar servicio de exportación y descarga de resúmenes de operación analítica en formato PDF.</td>
         <td align="center">6</td>
         <td>Joan Payano</td>
-        <td align="center">To-do</td>
+        <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">US-15, US-08</td>
@@ -1766,7 +1766,7 @@ El tercer sprint se orientó a la construcción de los **Web Services RESTful de
     </tr>
     <tr align="center">
         <td><strong>Sprint 2 Review Summary</strong></td>
-        <td>Se integraron los diez Pull Requests de la Web Application (#2 al #11) en <code>develop</code> y <code>main</code>, con 90/90 pruebas unitarias aprobadas en Vitest y despliegue continuo automatizado en Firebase Hosting (<code>v1.0.0</code>). Tras validar las interfaces y adaptadores de servicio en el cliente, se priorizó la implementación de los Web Services RESTful propios con persistencia relacional y el cierre de las funcionalidades pendientes de recuperación de contraseña (US-16) y exportación de reportes en PDF (US-35).</td>
+        <td>Se integraron los diez Pull Requests de la Web Application (#2 al #11) en <code>develop</code> y <code>main</code>, con 90/90 pruebas unitarias aprobadas en Vitest y despliegue continuo automatizado en Firebase Hosting (<code>v1.0.0</code>). Tras validar las interfaces y adaptadores de servicio en el cliente, se priorizó la implementación de los Web Services RESTful propios con persistencia relacional para el backend.</td>
     </tr>
     <tr align="center">
         <td><strong>Sprint 2 Retrospective Summary</strong></td>
@@ -3309,8 +3309,6 @@ Las entrevistas de validación se realizan con **3 a 5 representantes por segmen
 2. **Meta 2 (Trazabilidad y control de entrega):** verificar el estado de los pedidos activos y las notificaciones operativas sin recurrir a llamadas telefónicas ni mensajería externa.
 3. **Meta 3 (Control financiero y auditoría):** completar el pago de una orden, obtener su comprobante digital y consultar el gasto mensual por equipo.
 
-> *Observación metodológica:* en la primera sesión (E1) el entrevistador brindó orientación puntual cuando el participante se bloqueó al elegir la cuenta de acceso y al validar la capacidad restante del equipo; ambos momentos se registraron como hallazgos de usabilidad (#6 y #7) y refuerzan la directriz para el Sprint 4 de presentar únicamente las metas de negocio sin indicaciones específicas de interfaz.
-
 **Segmento 1: Empresas solicitantes de combustible**
 
 - Entrevista 1:
@@ -3450,8 +3448,6 @@ El alcance actual de esta evaluación comprende las tareas verificadas en ambos 
 6. Revisar el dashboard comercial y gestionar el inventario de productos y validaciones de registro (Proveedor).
 7. Revisar solicitudes entrantes, gestionar órdenes activas y completar el despacho con vehículos y conductores en Fulfillment (Proveedor).
 8. Consultar reportes, analíticas y notificaciones operativas (Proveedor).
-
-*Nota de alcance:* la cobertura del flujo Proveedor se basa en la sesión `P-E1` y en las vistas de producción; su profundización continuará tras registrar las sesiones restantes del Segmento 2 en TB2.
 
 **Escala de severidad**
 
