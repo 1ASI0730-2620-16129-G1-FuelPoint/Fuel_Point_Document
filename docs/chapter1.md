@@ -65,27 +65,27 @@ El Problem Statement sintetiza el problema de negocio identificado en el Lean UX
 
 **Plantilla oficial de Lean UX (*Brand new initiative*):**
 
-> *The current state of [the domain we are working in] has focused mainly on [these customer segments, these pain points, these workflows, etc.].*  
-> *What existing products/services fail to address is [this gap or change in the marketplace].*  
-> *Our product/service will address this gap by [this product strategy or approach].*  
-> *Our initial focus will be [this audience segment].*  
-> *We’ll know we are successful when we see [these measurable behaviors in our target audience].*  
+*The current state of [the domain we are working in] has focused mainly on [these customer segments, these pain points, these workflows, etc.].*  
+*What existing products/services fail to address is [this gap or change in the marketplace].*  
+*Our product/service will address this gap by [this product strategy or approach].*  
+*Our initial focus will be [this audience segment].*  
+*We’ll know we are successful when we see [these measurable behaviors in our target audience].*  
 
 **Problem Statement de FullTank (Versión en inglés):**
 
-> **The current state of** commercial and industrial B2B fuel distribution **has focused mainly on** corporate requesters (construction, mining, logistics) and licensed fuel suppliers managing orders through informal, fragmented channels such as phone calls, emails, messaging apps, and disconnected spreadsheets. These manual workflows result in severe operational disorganization, high transcription error rates, delivery delays, and a total lack of real-time supply chain visibility.  
-> **What existing products/services fail to address is** an integrated, collaborative digital B2B platform that structures the entire order-to-delivery lifecycle—including demand specification, inventory availability, multi-step order approvals, payment receipt validation, and fleet dispatch coordination—without requiring expensive specialized proprietary telemetry hardware.  
-> **Our product/service will address this gap by** providing FullTank, a centralized responsive web application featuring real-time order tracking, automated domain event notifications, clear status synchronization, digital voucher verification, and fleet assignment workflows tailored to corporate operations.  
-> **Our initial focus will be** medium and large industrial requesting companies with intensive machinery operations and regional licensed fuel distribution suppliers in the Lima and Callao metropolitan areas.  
-> **We’ll know we are successful when we see** that over 70% of placed fuel orders are fulfilled and closed without requiring post-placement manual corrections, customer follow-up calls decrease by at least 30%, and active suppliers achieve a monthly platform retention rate greater than 80%.
+**The current state of** commercial and industrial B2B fuel distribution **has focused mainly on** corporate requesters (construction, mining, logistics) and licensed fuel suppliers managing orders through informal, fragmented channels such as phone calls, emails, messaging apps, and disconnected spreadsheets. These manual workflows result in severe operational disorganization, high transcription error rates, delivery delays, and a total lack of real-time supply chain visibility.  
+**What existing products/services fail to address is** an integrated, collaborative digital B2B platform that structures the entire order-to-delivery lifecycle—including demand specification, inventory availability, multi-step order approvals, payment receipt validation, and fleet dispatch coordination—without requiring expensive specialized proprietary telemetry hardware.  
+**Our product/service will address this gap by** providing FullTank, a centralized responsive web application featuring real-time order tracking, automated domain event notifications, clear status synchronization, digital voucher verification, and fleet assignment workflows tailored to corporate operations.  
+**Our initial focus will be** medium and large industrial requesting companies with intensive machinery operations and regional licensed fuel distribution suppliers in the Lima and Callao metropolitan areas.  
+**We’ll know we are successful when we see** that over 70% of placed fuel orders are fulfilled and closed without requiring post-placement manual corrections, customer follow-up calls decrease by at least 30%, and active suppliers achieve a monthly platform retention rate greater than 80%.
 
 **Problem Statement de FullTank (Traducción en español):**
 
-> **El estado actual de** la distribución comercial e industrial de combustible B2B **se ha enfocado principalmente en** empresas solicitantes corporativas (construcción, minería, logística) y proveedores de combustible autorizados que gestionan sus pedidos mediante canales informales y fragmentados como llamadas telefónicas, correos electrónicos, mensajería instantánea y hojas de cálculo desconectadas. Estos flujos de trabajo manuales provocan desorganización operativa, altos índices de error al transcribir datos, demoras en el abastecimiento y una falta absoluta de trazabilidad en tiempo real de la cadena de suministro.  
-> **Lo que los productos y servicios existentes no resuelven es** una plataforma web B2B colaborativa e integrada que estructure todo el ciclo de vida del pedido (desde la solicitud de abastecimiento y consulta de inventario, hasta la aprobación de órdenes, validación de comprobantes de pago y asignación de flotas de despacho) sin depender de costosos sistemas de hardware propietario.  
-> **Nuestro producto abordará esta brecha mediante** FullTank, una aplicación web responsive centralizada con seguimiento de pedidos en tiempo real, notificaciones automáticas ante eventos de dominio, sincronización de estados compartidos, validación digital de comprobantes y coordinación logística de cisternas adaptada a operaciones corporativas.  
-> **Nuestro enfoque inicial serán** las empresas solicitantes medianas y grandes con alto consumo de combustible para maquinaria pesada y los distribuidores regionales autorizados de combustible en Lima y Callao.  
-> **Sabremos que tenemos éxito cuando observemos que** más del 70 % de los pedidos de combustible se completan y cierran sin necesidad de correcciones manuales posteriores, las llamadas telefónicas de seguimiento se reduzcan en al menos un 30 %, y los proveedores activos mantengan una retención mensual superior al 80 % dentro de la plataforma.
+**El estado actual de** la distribución comercial e industrial de combustible B2B **se ha enfocado principalmente en** empresas solicitantes corporativas (construcción, minería, logística) y proveedores de combustible autorizados que gestionan sus pedidos mediante canales informales y fragmentados como llamadas telefónicas, correos electrónicos, mensajería instantánea y hojas de cálculo desconectadas. Estos flujos de trabajo manuales provocan desorganización operativa, altos índices de error al transcribir datos, demoras en el abastecimiento y una falta absoluta de trazabilidad en tiempo real de la cadena de suministro.  
+**Lo que los productos y servicios existentes no resuelven es** una plataforma web B2B colaborativa e integrada que estructure todo el ciclo de vida del pedido (desde la solicitud de abastecimiento y consulta de inventario, hasta la aprobación de órdenes, validación de comprobantes de pago y asignación de flotas de despacho) sin depender de costosos sistemas de hardware propietario.  
+**Nuestro producto abordará esta brecha mediante** FullTank, una aplicación web responsive centralizada con seguimiento de pedidos en tiempo real, notificaciones automáticas ante eventos de dominio, sincronización de estados compartidos, validación digital de comprobantes y coordinación logística de cisternas adaptada a operaciones corporativas.  
+**Nuestro enfoque inicial serán** las empresas solicitantes medianas y grandes con alto consumo de combustible para maquinaria pesada y los distribuidores regionales autorizados de combustible en Lima y Callao.  
+**Sabremos que tenemos éxito cuando observemos que** más del 70 % de los pedidos de combustible se completan y cierran sin necesidad de correcciones manuales posteriores, las llamadas telefónicas de seguimiento se reduzcan en al menos un 30 %, y los proveedores activos mantengan una retención mensual superior al 80 % dentro de la plataforma.
 
 #### 1.2.2.2 Lean UX Assumptions
 

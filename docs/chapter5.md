@@ -3372,8 +3372,6 @@ Las entrevistas de validación se realizan con **3 a 5 representantes por segmen
 2. **Meta 2 (Gestión centralizada de pedidos y despacho):** revisar las solicitudes entrantes, dar seguimiento a las órdenes activas y completar el flujo hasta la asignación de vehículos cisterna y conductores en Fulfillment.
 3. **Meta 3 (Trazabilidad, alertas y analítica comercial):** supervisar las notificaciones operativas, los reportes analíticos y el historial auditable de cada pedido sin depender de coordinaciones manuales dispersas.
 
-> *Observación metodológica:* la primera sesión del Segmento 2 (`P-E1`, `04:39`) combinó un recorrido acompañado por los módulos del proveedor con la entrevista posterior en modalidad presencial, y la fotografía registró la conversación presencial sin encuadre directo de la pantalla. Para las sesiones complementarias de este segmento en el cierre TB2 (hasta completar de 3 a 5 entrevistas por segmento) se aplicará el protocolo de exploración no guiada con captura de pantalla activa y registro de marcas horarias por tarea.
-
 - Entrevista 1:
 
 | Campo | Detalle |
