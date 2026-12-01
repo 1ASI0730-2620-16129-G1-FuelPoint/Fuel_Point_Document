@@ -3253,12 +3253,39 @@ Las capacidades de **IAM**, **ACL** y **Eventos de Dominio** operan en producci�
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-En el Sprint 4 se consolidó la separación arquitectónica entre el núcleo de dominio (Sprint 3) y la infraestructura transversal de seguridad, ACL y eventos (Sprint 4), garantizando trazabilidad entre los tableros de Trello ([Sprint 3](https://trello.com/b/CBQSmZA1/sprint-3) — https://trello.com/b/CBQSmZA1/sprint-3 y [Sprint 4](https://trello.com/b/Y0aPdhdW/sprint-4) — https://trello.com/b/Y0aPdhdW/sprint-4), las pruebas automatizadas en xUnit y el despliegue productivo.
+En el Sprint 4 se consolidó la separación arquitectónica entre el núcleo de dominio y la infraestructura transversal de seguridad IAM, fachadas ACL y Eventos de Dominio, garantizando trazabilidad entre los tableros de Trello ([Sprint 3](https://trello.com/b/CBQSmZA1/sprint-3) — https://trello.com/b/CBQSmZA1/sprint-3 y [Sprint 4](https://trello.com/b/Y0aPdhdW/sprint-4) — https://trello.com/b/Y0aPdhdW/sprint-4), la suite de 89 pruebas automatizadas en xUnit y el despliegue productivo en Render.
 
-##### Acciones de mejora y cierre
+##### Insights
 
-- Completar las sesiones de validación restantes con el segmento de empresas proveedoras para el cierre final del producto.
-- Incorporar las mejoras de usabilidad priorizadas en la evaluación heurística ([5.3.3](#533-evaluaciones-según-heurísticas)) para el cierre final del producto.
+El análisis mensual en [Pulse de Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/pulse/monthly) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/pulse/monthly (ventana del **30 de octubre al 30 de noviembre de 2026**) registra **24 commits** directos en `main` (sin contar merges) realizados por **4 autores**, con **446 archivos modificados** (**31,828 adiciones** y **5 eliminaciones**), reflejando la integración del cierre arquitectónico y despliegue productivo hacia el Trabajo Final (TB2).
+
+<div align="center">
+  <img src="../assets/chapter-5/insights-4.png" alt="Actividad mensual del repositorio Full_Tank_Backend en GitHub Pulse (30 de octubre al 30 de noviembre de 2026)." width="850"/>
+  <p><em>Figura 5.2.4.8.1. Actividad mensual del repositorio Full_Tank_Backend en GitHub Pulse (30 de octubre al 30 de noviembre de 2026).</em></p>
+</div>
+
+##### Contributors
+
+El gráfico [Contributors de Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/graphs/contributors) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/graphs/contributors detalla los commits directos por cuenta en `main` (excluyendo merges): `BralexCD` (26 commits), `enrique-mantilla` (19 commits), `Franz2308` (17 commits) y `joanfpp2-ai` (11 commits), manteniendo trazabilidad sobre cada módulo integrado hasta la etapa final.
+
+<div align="center">
+  <img src="../assets/chapter-5/contributors-4.jpg" alt="Gráfico de contribuciones en la rama main del repositorio Full_Tank_Backend." width="850"/>
+  <p><em>Figura 5.2.4.8.2. Gráfico de contribuciones en la rama main del repositorio Full_Tank_Backend.</em></p>
+</div>
+
+##### Network graph
+
+El [Network Graph de Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/network) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/network muestra la convergencia del tramo final de ramas (`test/configuration`, `test/container`, `docs/backend`, `chore/db-tools`, `feat/postgresql` y `release/postgresql`) hacia `develop` y `main`.
+
+<div align="center">
+  <img src="../assets/chapter-5/network-4.png" alt="Tramo final del grafo de ramas y merges del repositorio Full_Tank_Backend en main y develop." width="850"/>
+  <p><em>Figura 5.2.4.8.3. Tramo final del grafo de ramas y merges del repositorio Full_Tank_Backend en main y develop.</em></p>
+</div>
+
+##### Conclusiones de colaboración y cierre del Sprint 4
+
+- Se cerró el seguimiento de tableros e incidencias con el 100% de las historias de usuario y tareas técnicas de los Sprints 1 al 4 en estado **Done**.
+- Se integró la primera sesión de validación presencial con el segmento proveedor (`P-E1` en [5.3.2](#532-registro-de-entrevistas)) y la evaluación heurística ampliada ([5.3.3](#533-evaluaciones-según-heurísticas)) para el cierre documental del Trabajo Final (TB2).
 
 ---
 
