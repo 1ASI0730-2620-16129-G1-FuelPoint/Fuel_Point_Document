@@ -3328,7 +3328,12 @@ Las entrevistas de validación se realizan con **3 a 5 representantes por segmen
 
 **Segmento 2: Empresas proveedoras de combustible**
 
-Las sesiones de validación guiada con representantes del segmento de empresas proveedoras de combustible han sido programadas para la siguiente iteración (Sprint 4), tras completar la validación inicial con el segmento comprador en producción.
+**Protocolo y metas de usuario evaluadas (Segmento 2 — *User Persona* [Andrea López Castillo](chapter2.md#231-user-personas)):**
+1. **Meta 1 (Control de inventario y oferta):** revisar el stock físico y disponible por producto y registrar o actualizar precios y productos con validaciones consistentes.
+2. **Meta 2 (Gestión centralizada de pedidos y despacho):** revisar las solicitudes entrantes, dar seguimiento a las órdenes activas y completar el flujo hasta la asignación de vehículos cisterna y conductores en Fulfillment.
+3. **Meta 3 (Trazabilidad, alertas y analítica comercial):** supervisar las notificaciones operativas, los reportes analíticos y el historial auditable de cada pedido sin depender de coordinaciones manuales dispersas.
+
+> *Observación metodológica:* la primera sesión del Segmento 2 (`P-E1`, `04:39`) combinó un recorrido acompañado por los módulos del proveedor con la entrevista posterior en modalidad presencial, y la fotografía registró la conversación presencial sin encuadre directo de la pantalla. Para las sesiones complementarias de este segmento en el cierre TB2 (hasta completar de 3 a 5 entrevistas por segmento) se aplicará el protocolo de exploración no guiada con captura de pantalla activa y registro de marcas horarias por tarea.
 
 - Entrevista 1:
 
@@ -3339,47 +3344,47 @@ Las sesiones de validación guiada con representantes del segmento de empresas p
 | **Distrito** | Chorrillos, Lima |
 | **Cargo y empresa** | Supervisor de logística y operaciones en una empresa proveedora de combustible. |
 | **Fecha** | 30 de noviembre de 2026 |
-| **Modalidad** | Presencial, luego de mostrarle la plataforma |
+| **Modalidad** | Presencial (recorrido de la plataforma y entrevista posterior) |
 | **Aplicación evaluada** | Web Application publicada en Firebase Hosting ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/iam/login) — https://full-tank-964e2.web.app/iam/login), cuenta operativa de proveedor |
 | **Inicio del video** | 00:00 |
 | **Fin del video** | 4:39 |
 | **Link del video** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b842_upc_edu_pe/IQANvN49OKGYTokUUqzcZK4JAYtyPOGRvg_zagq3hdUnm9c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pxgSMd |
-| **Foto entrevista** | <img src="../assets/chapter-5/validacion/entrevista-samuel-roca-rey.png" alt="Captura de la entrevista de validación con Samuel Roca Rey" width="300"/> |
-| **Tareas realizadas** | 1) Iniciar sesión con la cuenta de proveedor. 2) Identificar en el dashboard los pedidos en curso. 3) Revisar el inventario. 4) Agregar nuevos productos llenando los campos solicitados. 5) Revisar las ordenes y los pedidos pendientes. 6) Completar una orden. 7) Revision de vehiculos y conductores. 8) Consultar los reportes y analisis. |
+| **Foto entrevista** | <img src="../assets/chapter-5/validacion/entrevista-samuel-roca-rey.png" alt="Captura de la entrevista de validación presencial con Samuel Roca Rey" width="300"/> |
+| **Tareas realizadas** | 1) Iniciar sesión con la cuenta de proveedor. 2) Identificar en el dashboard los pedidos en curso y las ventas del mes. 3) Revisar el inventario de productos. 4) Revisar el flujo y las validaciones para agregar nuevos productos. 5) Revisar las órdenes y los pedidos pendientes en Ordering. 6) Completar una orden. 7) Revisar los vehículos y conductores en Fulfillment. 8) Consultar los reportes, analíticas y notificaciones. |
 | **Puntuación de facilidad de uso** | 8 de 10 |
-| **Resumen** | <p>Samuel evaluo la plataforma para revisar como seria trabajar con esta nueva plataforma. Primero, inicio con la revision del dashboard donde tuvo acceso a un resumen de las ordenes activas y lo que se esta vendiendo en mayor porcentaje en este mes. Luego, visualizo el apartado de inventario donde pudo ver los productos de la empresa y tambien se le enseño como podia agregar nuevos productos, y se le mostro las validaciones que se mantiene al agregar un nuevo producto. En el apartado de ordering, se le mostro las ordenes activas y como funciona el flujo hasta completar la orden. En fulfillment se le mostro los conductores y vehiculos encargados de los envios y como añadir alguno nuevo. Ademas, se le mostro el apartado de analiticas, reportes y notificaciones. Finalmente, se le hizo una entrevista para conseguir informacion sobre lo que piensa del aplicativo. Nos menciona que el aplicativo esta correcto, pero que quisa aun necesita tiempo para aprender todas las funciones y que necesita probarlo en su propia empresa para poder hacerle mejores pruebas pero que es optimista con nuestra aplicación.</p> |
+| **Resumen** | <p>Samuel evaluó la plataforma desde la perspectiva de supervisión logística de una empresa proveedora de combustible. Primero revisó el dashboard, donde consultó el resumen de las órdenes activas y los productos con mayor porcentaje de ventas en el mes. Luego exploró el módulo de inventario para visualizar el catálogo de la empresa, conocer el registro de nuevos productos y verificar las validaciones aplicadas al añadir un producto. En el módulo de Ordering examinó las órdenes activas y el flujo operativo hasta completar una orden; asimismo, en Fulfillment revisó la gestión de conductores y vehículos encargados de los envíos, junto con la opción para añadir nuevos registros, además de la vista de analíticas, reportes y notificaciones. Al finalizar respondió la entrevista de validación, donde señaló que la aplicación web cumple adecuadamente con las funciones principales, aunque comentó que necesitaría más tiempo para familiarizarse con todas las herramientas y probarla en la operación real de su empresa; en líneas generales, se mostró optimista frente a la propuesta de la plataforma y señaló como mejoras prioritarias mayor claridad en la vista de órdenes (por un autocompletado que genera confusión), evidencias de rigurosidad técnica para respaldar la adopción por proveedores y trazabilidad auditable no negociable en los pedidos.</p> |
 
 
 
 
 **Síntesis de hallazgos**
 
-La tabla se actualiza a medida que se registran nuevas entrevistas. La frecuencia indica cuántos entrevistados mencionaron u ocasionaron el hallazgo; el número entre paréntesis es el minuto del video de la Entrevista 1 del Segmento 1.
+La tabla se actualiza a medida que se registran nuevas entrevistas. La frecuencia indica cuántos entrevistados mencionaron u ocasionaron el hallazgo; la referencia entre paréntesis indica la entrevista y el minuto del video (`E1`, `E2`, `E3` para el Segmento 1; `P-E1` para el Segmento 2).
 
-| # | Hallazgo | Segmento | Frecuencia | Historia o artefacto afectado | Acción propuesta para el Sprint 4 |
+| # | Hallazgo | Segmento | Frecuencia | Historia o artefacto afectado | Acción propuesta |
 |:---:|---|---|:---:|---|---|
 | 1 | El estado del pedido solo muestra «Pendiente»; no indica si el despacho salió ni cuándo llegará (E1: 06:39; E2: 08:15). Es la condición que haría abandonar la aplicación. | Solicitante | 2 | US-06, US-43, US-12 | Mostrar la línea de tiempo de estados con fecha y hora de cada cambio y la hora estimada de llegada; evaluar el seguimiento de la ubicación del despacho para TB2. |
-| 2 | El pago recién realizado no aparece en el historial de pagos ni su factura (11:17, 13:46). | Solicitante | 1 | US-08, TS-21 | Actualizar el historial con el pago y el comprobante apenas termina el checkout, usando los datos persistidos por la API. |
-| 3 | La factura descargada en PDF ocupa dos hojas (10:41). | Solicitante | 1 | US-08 | Ajustar el formato de impresión del comprobante a una sola hoja. |
+| 2 | El pago recién realizado no aparece en el historial de pagos ni su factura (E1: 11:17, 13:46). | Solicitante | 1 | US-08, TS-21 | Actualizar el historial con el pago y el comprobante apenas termina el checkout, usando los datos persistidos por la API. |
+| 3 | La factura descargada en PDF ocupa dos hojas (E1: 10:41). | Solicitante | 1 | US-08 | Ajustar el formato de impresión del comprobante a una sola hoja. |
 | 4 | El reporte de gasto no se puede imprimir ni exportar; se requiere en físico o en formato Excel/CSV para conciliación contable (E1: 12:45; E2: 15:10). | Solicitante | 2 | US-35, TS-27 | Implementar la exportación del reporte a PDF con sus gráficos y descarga de data tabulada en CSV/Excel. |
 | 5 | Hay textos en inglés cuando la interfaz está en español (E1: 14:12; E2: 06:10). | Solicitante | 2 | US-39 | Completar las traducciones de i18n en las vistas afectadas. |
-| 6 | El mensaje de cantidad mayor a la capacidad restante se entendió solo tras la explicación del entrevistador (05:51). | Solicitante | 1 | US-05 | Mostrar la capacidad restante junto al campo de cantidad y ofrecer completar el tanque con un clic. |
-| 7 | No quedó claro qué cuenta seleccionar ni qué credencial utilizar al iniciar sesión (02:29). | Solicitante | 1 | US-15 | Presentar los perfiles de acceso rápido con botones dedicados por segmento. |
-| 8 | Consultó si es posible guardar el método de pago para compras recurrentes (08:33). | Solicitante | 1 | US-08 | Evaluar almacenamiento seguro de métodos de pago en futuras iteraciones del módulo Payment. |
+| 6 | El mensaje de cantidad mayor a la capacidad restante se entendió solo tras la explicación del entrevistador (E1: 05:51). | Solicitante | 1 | US-05 | Mostrar la capacidad restante junto al campo de cantidad y ofrecer completar el tanque con un clic. |
+| 7 | No quedó claro qué cuenta seleccionar ni qué credencial utilizar al iniciar sesión (E1: 02:29). | Solicitante | 1 | US-15 | Presentar los perfiles de acceso rápido con botones dedicados por segmento. |
+| 8 | Consultó si es posible guardar el método de pago para compras recurrentes (E1: 08:33). | Solicitante | 1 | US-08 | Evaluar almacenamiento seguro de métodos de pago en futuras iteraciones del módulo Payment. |
 | 9 | En flotas extensas de transporte, la selección de equipos requiere filtros por sede operativa o placa vehicular para agilizar la asignación en compras masivas (E2: 04:30). | Solicitante | 1 | US-05, US-23 | Incorporar filtros por placa/sede y buscador predictivo en el selector de equipos y maquinaria. |
 | 10 | En el catálogo con varias distribuidoras, no se destaca visualmente cuál proveedor ofrece la entrega más rápida (E3: 03:51). | Solicitante | 1 | US-05 | Mostrar tiempo estimado de entrega (SLA) y una etiqueta visual de «Entrega más rápida» en las tarjetas del catálogo. |
 | 11 | El detalle del pedido muestra el nombre del chofer y la placa del cisterna, pero carece de un botón con el teléfono directo del conductor para coordinar el ingreso a obra (E3: 04:45). | Solicitante | 1 | US-26, US-45, US-49 | Incluir el número telefónico del conductor asignado con botón de contacto directo en el detalle del despacho. |
 | 12 | Falta una alerta prioritaria diferenciada cuando el proveedor no tiene stock o cancela el pedido, condición crítica para reasignar proveedor sin parar la maquinaria (E3: 07:31). | Solicitante | 1 | US-29, US-12 | Destacar las alertas de rechazo, cancelación o quiebre de stock con alta prioridad y acceso rápido a proveedores alternativos. |
-| 13 | Falta una mayor claridad en el apartado de ordenes, ya que el autocompletado aveces marea (E1: 00:44). | Proveedores | 1 | US-10, US-28 | Rediseñar el apartado de órdenes con etiquetas y filtros claros, y sustituir el autocompletado ambiguo por un buscador con resultados explícitos y selección unívoca. |
-| 14 | Faltan algunas pruebas de rigurosidad para convencer a los proveedores (E1: 01:50). | Proveedores | 1 | US-10, US-11 | Elaborar y documentar un plan de pruebas funcionales, de seguridad y de concurrencia, y publicar las evidencias de resultados para respaldar la confiabilidad ante los proveedores. |
-| 15 | Se necesita una mayor trazabilidad en los pedidos, ya que se menciona que es un apartado no negociable (E1: 03:30). | Proveedores | 1 | US-06, US-12 | Implementar una línea de tiempo de auditoría por pedido con fecha, hora, estado y usuario responsable de cada cambio, visible en el detalle y exportable. |
+| 13 | Falta una mayor claridad en la vista de órdenes del proveedor, ya que el autocompletado a veces resulta confuso (P-E1: 00:44). | Proveedores | 1 | US-10, US-28 | Rediseñar la vista de órdenes con etiquetas y filtros claros, y sustituir el autocompletado ambiguo por un buscador con resultados explícitos y selección unívoca. |
+| 14 | Faltan pruebas y evidencias visibles de rigurosidad técnica y operativa para dar confianza comercial a los proveedores (P-E1: 01:50). | Proveedores | 1 | US-10, US-11 | Elaborar y documentar un plan de pruebas funcionales, de seguridad y de concurrencia, incorporando trazas de verificación visibles que respalden la confiabilidad ante las empresas proveedoras. |
+| 15 | Se necesita una mayor trazabilidad auditable en los pedidos, señalada como requisito no negociable por el segmento proveedor (P-E1: 03:30). | Proveedores | 1 | US-06, US-12 | Implementar una línea de tiempo de auditoría por pedido con fecha, hora, estado y usuario responsable de cada cambio, visible en el detalle y exportable. |
 
 
-**Aspectos validados positivamente:** las notificaciones en tiempo real (función más valorada para certeza de aprobación y ruta), el monitoreo visual de niveles en Equipment para evitar trabajo en reserva, el filtro del catálogo por compatibilidad y precios unitarios transparentes, el límite de compra según capacidad del tanque, el archivo digital de comprobantes frente al deterioro/pérdida de váuchers físicos, el reporte analítico consultable por supervisores sin correos manuales y la facilidad general de uso (calificación promedio de 8.17/10 entre los tres compradores entrevistados).
+**Aspectos validados positivamente:** en el Segmento 1 (`8.17/10` promedio entre los tres compradores), las notificaciones en tiempo real (función más valorada para certeza de aprobación y ruta), el monitoreo visual de niveles en Equipment para evitar trabajo en reserva, el filtro del catálogo por compatibilidad y precios unitarios transparentes, el límite de compra según capacidad del tanque, el archivo digital de comprobantes frente al deterioro o pérdida de váuchers físicos y el reporte analítico consultable por supervisores sin correos manuales; en el Segmento 2 (`8.0/10` en `P-E1`), la vista consolidada de órdenes activas y ventas mensuales en el dashboard, las validaciones en el registro de inventario, la secuencia integral desde la gestión de órdenes hasta Fulfillment y la disponibilidad de analíticas, reportes y notificaciones (calificación global promedio de **8.13/10** entre los cuatro participantes entrevistados hasta la fecha).
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-La evaluación de experiencia de usuario se ejecutó aplicando las **10 heurísticas de usabilidad de Jakob Nielsen**, principios de **Diseño Inclusivo** y criterios de **Arquitectura de Información** sobre los recorridos de la Web Application ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/) — https://full-tank-964e2.web.app/) con base en las sesiones de validación del Segmento 1 (`Daniel Angelo Siqueiros Cruz`, `Carlos Gutierrez` y `Alessandro Gonzales`).
+La evaluación de experiencia de usuario se ejecutó aplicando las **10 heurísticas de usabilidad de Jakob Nielsen**, principios de **Diseño Inclusivo** y criterios de **Arquitectura de Información** sobre los recorridos de la Web Application ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/) — https://full-tank-964e2.web.app/) con base en las tres sesiones de validación del Segmento 1 (`Daniel Angelo Siqueiros Cruz`, `Carlos Gutierrez` y `Alessandro Gonzales`) y la primera sesión del Segmento 2 (`Samuel Roca Rey`, `P-E1`). Las sesiones complementarias del segmento Proveedor (hasta completar de 3 a 5 entrevistas por segmento en TB2) ampliarán esta auditoría en el cierre final.
 
 | Campo | Detalle |
 |---|---|
@@ -3388,23 +3393,23 @@ La evaluación de experiencia de usuario se ejecutó aplicando las **10 heuríst
 | **Sección** | 16129 |
 | **Profesor** | Sánchez Seña, Alberto Wilmer |
 | **Auditor** | Equipo FuelPoint — Frank Anthony Huingo Tello, Brayan Alexis Corvacho Damian, Enrique Manuel Mantilla Maldonado y Joan Fabricio Payano Puchuri |
-| **Cliente(s)** | Daniel Angelo Siqueiros Cruz, Carlos Gutierrez y Alessandro Gonzales |
+| **Cliente(s)** | Segmento 1 (Solicitantes): Daniel Angelo Siqueiros Cruz, Carlos Gutierrez y Alessandro Gonzales; Segmento 2 (Proveedores): Samuel Roca Rey |
 | **Site o App a evaluar** | FullTank Web Application ([https://full-tank-964e2.web.app/](https://full-tank-964e2.web.app/)) |
 
 **Tareas a evaluar**
 
-El alcance de esta evaluación comprende la revisión de las siguientes tareas:
+El alcance actual de esta evaluación comprende las tareas verificadas en ambos segmentos:
 
 1. Iniciar sesión y registrar una empresa (Solicitante).
 2. Registrar una solicitud de combustible para un equipo (Solicitante).
 3. Consultar el estado y el detalle de un pedido (Solicitante).
 4. Confirmar la recepción y pagar un pedido en línea (Solicitante).
 5. Revisar notificaciones y reportes analíticos (Solicitante).
+6. Revisar el dashboard comercial y gestionar el inventario de productos y validaciones de registro (Proveedor).
+7. Revisar solicitudes entrantes, gestionar órdenes activas y completar el despacho con vehículos y conductores en Fulfillment (Proveedor).
+8. Consultar reportes, analíticas y notificaciones operativas (Proveedor).
 
-Las siguientes tareas correspondientes al flujo del segmento Proveedor completarán el alcance de la evaluación heurística tras el registro de sus sesiones de validación:
-
-1. Actualizar inventario y precios (Proveedor).
-2. Aprobar una solicitud y asignar vehículo cisterna y conductor (Proveedor).
+*Nota de alcance:* la cobertura del flujo Proveedor se basa en la sesión `P-E1` y en las vistas de producción; su profundización continuará tras registrar las sesiones restantes del Segmento 2 en TB2.
 
 **Escala de severidad**
 
@@ -3422,29 +3427,31 @@ Los hallazgos se califican de acuerdo con la escala de severidad de Jakob Nielse
 
 | # | Problema | Escala de severidad | Heurística / Principio violado |
 |:---:|---|:---:|---|
-| 1 | Ausencia de línea de tiempo de despacho, ETA y botón de contacto directo con el conductor en pedidos activos | 3 | Usability: Visibilidad del estado del sistema (H1) |
+| 1 | Ausencia de línea de tiempo de auditoría y despacho, ETA y botón de contacto directo con el conductor en pedidos activos | 3 | Usability: Visibilidad del estado del sistema (H1) |
 | 2 | Reportes analíticos sin exportación a PDF/Excel ni impresión directa, y comprobante de pago dividido en dos páginas | 3 | Usability: Flexibilidad y eficiencia de uso (H7) |
 | 3 | Falta de alerta prioritaria ante quiebre de stock/cancelación y retardo en reflejar pagos recién confirmados en el historial | 3 | Usability: Visibilidad del estado del sistema (H1) / Ayudar a reconocer y recuperarse de errores (H9) |
-| 4 | Mezcla de etiquetas en inglés dentro de la interfaz en español y marca residual «PrimeFuel» en el inicio de sesión | 2 | Usability: Consistencia y estándares (H4) |
+| 4 | Mezcla de etiquetas en inglés dentro de la interfaz en español en vistas de ambos segmentos y marca residual «PrimeFuel» en el inicio de sesión | 2 | Usability: Consistencia y estándares (H4) |
 | 5 | Validación reactiva de capacidad restante del equipo y falta de filtros por placa o sede en el selector | 2 | Usability: Prevención de errores (H5) / Information Architecture |
 | 6 | Credenciales de acceso presentadas en texto plano sin botones de selección rápida | 2 | Usability: Flexibilidad y eficiencia de uso (H7) |
 | 7 | Presencia de registros incompletos y ausencia de indicador de menor tiempo de entrega en el catálogo | 2 | Usability: Diseño estético y minimalista (H8) / Coincidencia con el mundo real (H2) |
+| 8 | Falta de claridad en la vista de órdenes del proveedor por autocompletado ambiguo y ausencia de filtros explícitos | 2 | Usability: Prevención de errores (H5) / Reconocimiento antes que recuerdo (H6) |
+| 9 | Falta de historial auditable de movimientos e indicadores visibles de rigor operativo en la gestión del proveedor | 2 | Usability: Visibilidad del estado del sistema (H1) / Coincidencia con el mundo real (H2) |
 
 **Descripción de problemas**
 
-#### Problema 1 — Ausencia de línea de tiempo, ETA y contacto directo con el conductor en pedidos activos
+#### Problema 1 — Ausencia de línea de tiempo de auditoría, ETA y contacto directo con el conductor en pedidos activos
 - **Heurística violada:** H1 — Visibilidad del estado del sistema.
 - **Severidad:** `3` (Problema mayor).
-- **Evidencia en entrevistas:** E1 (`06:39`), E2 (`08:15`), E3 (`04:45`).
-- **Descripción:** En el listado y detalle de órdenes (`My Fuel Requests`), la interfaz solo expone un estado genérico («Pendiente» / aprobado) y los datos básicos del conductor y placa sin mostrar la evolución temporal (aprobación, salida de planta, en ruta), el tiempo estimado de arribo (ETA) ni un acceso rápido al teléfono del chofer. Esto obliga a los compradores a recurrir nuevamente a llamadas o WhatsApp para confirmar si la cisterna llegará a obra y coordinar el ingreso, además de presentar recorte horizontal en columnas derechas de la tabla.
+- **Evidencia en entrevistas:** E1 (`06:39`), E2 (`08:15`), E3 (`04:45`), P-E1 (`03:30`).
+- **Descripción:** En el listado y detalle de órdenes (`My Fuel Requests` para comprador y gestión de órdenes en `Ordering` para proveedor), la interfaz expone un estado genérico («Pendiente» / aprobado) y datos básicos del conductor y placa, pero carece de una línea de tiempo auditable con fecha, hora y usuario responsable de cada transición (aprobación, salida de planta, en ruta, entrega), tiempo estimado de arribo (ETA) y acceso directo al teléfono del conductor. En el Segmento 1 esto obliga a volver a llamadas o WhatsApp, mientras que en el Segmento 2 (`P-E1`) la trazabilidad completa de los pedidos fue señalada como un requisito no negociable; además, la tabla del comprador presenta recorte horizontal en las columnas derechas.
 - **Captura de pantalla:**
 
 <div align="center">
   <img src="../assets/chapter-5/ejecucion-tb1/solicitudes-desktop.png" alt="Vista de solicitudes y pedidos del comprador sin línea de tiempo ni contacto directo del conductor" width="750"/>
-  <p><em>Figura 5.3.3.1: Listado de solicitudes en Ordering sin línea de tiempo de despacho, ETA ni enlace directo al conductor asignado.</em></p>
+  <p><em>Figura 5.3.3.1: Listado de solicitudes en Ordering sin línea de tiempo auditable de despacho, ETA ni enlace directo al conductor asignado.</em></p>
 </div>
 
-- **Recomendación:** Incorporar en el detalle del pedido una línea de tiempo cronológica con marca horaria por hito, mostrar el ETA calculado y añadir junto al nombre del conductor asignado su número telefónico con acción directa de llamada/WhatsApp, ajustando además el ancho responsivo de la tabla.
+- **Recomendación:** Incorporar en el detalle del pedido una línea de tiempo de auditoría visible y exportable (con fecha, hora, estado y usuario responsable de cada cambio), mostrar el ETA calculado y añadir junto al nombre del conductor asignado su número telefónico con acción directa de llamada/WhatsApp, ajustando además el ancho responsivo de la tabla.
 
 #### Problema 2 — Reportes sin exportación PDF/Excel ni impresión y factura PDF extendida en dos hojas
 - **Heurística violada:** H7 — Flexibilidad y eficiencia de uso (y H8 — Diseño estético y minimalista en formato de impresión).
@@ -3474,11 +3481,11 @@ Los hallazgos se califican de acuerdo con la escala de severidad de Jakob Nielse
 
 - **Recomendación:** Rehidratar el store y la vista de *Payment History* automáticamente al confirmar el pago desde la API, e introducir severidades visuales (alerta crítica en rojo/ámbar) en **Notifications** cuando un pedido sea rechazado o cancelado, incluyendo un enlace directo hacia proveedores alternativos compatibles.
 
-#### Problema 4 — Mezcla de idioma inglés/español en la interfaz y referencia residual «PrimeFuel»
+#### Problema 4 — Mezcla de idioma inglés/español en la interfaz en ambos segmentos y referencia residual «PrimeFuel»
 - **Heurística violada:** H4 — Consistencia y estándares.
 - **Severidad:** `2` (Problema menor).
-- **Evidencia en entrevistas:** E1 (`14:12`), E2 (`06:10`), y observación directa en las capturas de validación (E3).
-- **Descripción:** Pese a contar con el conmutador `EN | ES`, múltiples encabezados de navegación, botones de acción (`Switch segment`, `Request Refill`, `Pay now`), mensajes de advertencia y descripciones mantienen literales en inglés cuando el usuario navega con perfil hispanohablante, y la pantalla de inicio de sesión todavía muestra la leyenda «B2B Fuel Distribution Platform by PrimeFuel» en lugar de la identidad vigente **FuelPoint**.
+- **Evidencia en entrevistas:** E1 (`14:12`), E2 (`06:10`), y observación directa en las vistas de ambos segmentos en producción (E3, P-E1).
+- **Descripción:** Pese a contar con el conmutador `EN | ES`, múltiples encabezados de navegación, botones de acción (`Switch segment`, `Request Refill`, `Pay now`, `Accept`, `Reject`), nombres de submenús de proveedor (`Pending Requests`, `Orders`, `Collections`, `Fulfillment`) y descripciones mantienen literales en inglés cuando el usuario navega con perfil hispanohablante; además, la pantalla de inicio de sesión todavía muestra la leyenda «B2B Fuel Distribution Platform by PrimeFuel» en lugar de la identidad vigente **FuelPoint**.
 - **Captura de pantalla:**
 
 <div align="center">
@@ -3522,6 +3529,34 @@ Los hallazgos se califican de acuerdo con la escala de severidad de Jakob Nielse
 </div>
 
 - **Recomendación:** Filtrar de los entornos productivos los proveedores sin productos activos (`0 PRODUCTS`) y añadir un indicador visible de tiempo estimado de entrega (SLA) con una insignia destacada para el proveedor de despacho más rápido.
+
+#### Problema 8 — Falta de claridad en la vista de órdenes del proveedor por autocompletado ambiguo y ausencia de filtros explícitos
+- **Heurística violada:** Usability: Prevención de errores (H5) y Reconocimiento antes que recuerdo (H6).
+- **Severidad:** `2` (Problema menor).
+- **Evidencia en entrevistas:** P-E1 (`00:44`).
+- **Descripción:** En la vista de gestión de solicitudes y órdenes del proveedor (`Ordering -> Pending Requests / Orders / Collections`), la presentación carece de etiquetas operativas en español y de filtros explícitos por cliente, estado o fecha, y el participante del segmento proveedor señaló que el comportamiento de autocompletado resulta confuso al momento de localizar o completar datos de una orden. Al no presentar criterios de búsqueda deterministas ni resultados diferenciados, el operador queda expuesto a seleccionar un registro incorrecto durante la atención simultánea de despachos.
+- **Captura de pantalla:**
+
+<div align="center">
+  <img src="../assets/chapter-5/ejecucion-sprint-3/solicitud-proveedor.png" alt="Vista Pending Fuel Requests del módulo Ordering para proveedor sin filtros explícitos de búsqueda" width="750"/>
+  <p><em>Figura 5.3.3.7: Vista Ordering del proveedor con solicitudes pendientes y navegación hacia Orders y Collections sin barra de filtros ni selector unívoco.</em></p>
+</div>
+
+- **Recomendación:** Incorporar filtros explícitos (por código de orden, empresa solicitante, combustible, estado y fecha), etiquetas claras en el idioma activo y reemplazar el autocompletado ambiguo por un buscador con resultados estructurados y selección unívoca.
+
+#### Problema 9 — Falta de historial auditable de movimientos e indicadores visibles de rigor operativo para la adopción del proveedor
+- **Heurística violada:** Usability: Visibilidad del estado del sistema (H1) y Coincidencia entre el sistema y el mundo real (H2).
+- **Severidad:** `2` (Problema menor).
+- **Evidencia en entrevistas:** P-E1 (`01:50`).
+- **Descripción:** Aunque las tarjetas de `Product Inventory` muestran el stock físico, reservado y disponible por tanque junto con las validaciones del formulario de creación, ni el módulo de inventario ni el de órdenes exhiben una bitácora auditable de movimientos (ajustes manuales, descuentos por reserva y responsable del cambio), confirmaciones reforzadas ante operaciones de alto volumen ni constancias de validación funcional, de seguridad y de concurrencia. El participante del segmento proveedor indicó que demostrar rigor técnico y trazabilidad verificable es determinante para confiar despachos reales a la plataforma.
+- **Captura de pantalla:**
+
+<div align="center">
+  <img src="../assets/chapter-5/ejecucion-tb1/inventario-desktop.png" alt="Módulo Product Inventory del proveedor mostrando tarjetas de tanques sin historial auditable ni bitácora de movimientos" width="750"/>
+  <p><em>Figura 5.3.3.8: Vista Product Inventory del proveedor con stock físico, reservado y disponible, sin registro histórico auditable de movimientos ni trazas de verificación operativa.</em></p>
+</div>
+
+- **Recomendación:** Añadir un registro de auditoría consultable para cambios de inventario y transiciones de órdenes, reforzar las confirmaciones de acciones críticas con resumen del impacto en stock/reserva y documentar los resultados de pruebas funcionales, de seguridad y de concurrencia como respaldo para las empresas distribuidoras.
 
 ## 5.4. Video About-the-Product
 
