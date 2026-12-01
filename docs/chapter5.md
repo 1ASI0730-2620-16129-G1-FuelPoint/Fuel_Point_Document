@@ -3172,6 +3172,11 @@ Se verificó la ejecución integrada de autenticación JWT, control de acceso mu
   <p><em>Figura 5.2.4.5.1. Pantalla de inicio de sesión de FullTank integrada con autenticación JWT (IAM).</em></p>
 </div>
 
+<div align="center">
+  <img src="../assets/chapter-5/ejecucion-sprint-4/swagger-signin-jwt-200.png" alt="Respuesta HTTP 200 de POST /api/v1/authentication/sign-in en producción con token JWT emitido" width="850"/>
+  <p><em>Figura 5.2.4.5.2. Ejecución en vivo de <code>POST /api/v1/authentication/sign-in</code> sobre la API en producción (Render) devolviendo código <code>200</code> y el token JWT firmado para el rol <code>BUYER</code>.</em></p>
+</div>
+
 ---
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
