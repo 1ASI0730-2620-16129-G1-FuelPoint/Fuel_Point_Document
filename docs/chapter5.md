@@ -2614,6 +2614,21 @@ A continuación, se presentan las evidencias visuales de la interfaz Swagger UI 
   <p><em>Figura 5.2.3.6.3: Documentación Swagger UI en producción — Endpoints de notificaciones y ciclo de vida de órdenes (Ordering), con protección del dominio ante creación directa.</em></p>
 </div>
 
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-deliveries-drivers.png" alt="Documentación Swagger UI en Render - Bounded Context Fulfillment (Deliveries y Drivers)" width="850"/>
+  <p><em>Figura 5.2.3.6.4: Documentación Swagger UI en producción — Endpoints de entregas (Deliveries) y conductores (Drivers) del Bounded Context Fulfillment.</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-vehicles.png" alt="Documentación Swagger UI en Render - Bounded Context Fulfillment (Vehicles)" width="850"/>
+  <p><em>Figura 5.2.3.6.5: Documentación Swagger UI en producción — Endpoints de gestión y disponibilidad de vehículos cisterna (Vehicles) en Fulfillment.</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-payment-checkout-payments.png" alt="Documentación Swagger UI en Render - Bounded Context Payment (PaymentCheckout y Payments)" width="850"/>
+  <p><em>Figura 5.2.3.6.6: Documentación Swagger UI en producción — Endpoints de checkout atómico (<code>POST /api/v1/payment-checkout</code>) y consulta/protección de pagos (Payments).</em></p>
+</div>
+
 Las rutas siguientes corresponden a los endpoints RESTful del núcleo operativo implementados en la API; todas son relativas a `/api/v1` y utilizan la convención *kebab-case*:
 
 | Contexto | Método | Ruta | Segmento | Operación |
