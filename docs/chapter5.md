@@ -3161,6 +3161,9 @@ Los commits correspondientes a **Eventos de Dominio**, **contratos ACL**, **Boun
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
+> **Grabación de Sustentación y Recorrido del Sprint 4 (TB2):**
+> [Ver exposición TB2 en YouTube](https://youtu.be/3ZHlZ--Qb80) — https://youtu.be/3ZHlZ--Qb80 — *(Duración: **05:48**)*.
+
 Se verificó la ejecución integrada de autenticación JWT, control de acceso multiempresa, aislamiento mediante fachadas ACL y reacción mediante eventos de dominio (`89/89` pruebas totales aprobadas en `dotnet test full-tank-platform.sln`):
 
 1. **Autenticación JWT y registro corporativo (IAM):** emisión y validación de tokens Bearer JWT mediante `POST /api/v1/authentication/sign-in` y alta de usuarios vinculada a empresa mediante `registrationToken`.
