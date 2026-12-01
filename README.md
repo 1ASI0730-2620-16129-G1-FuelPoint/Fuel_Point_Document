@@ -154,10 +154,28 @@ El cierre del Sprint 4 consolidó la trazabilidad completa de requerimientos, ar
 
 ### Evidencias de Colaboración del Repositorio del Informe (`Fuel_Point_Document`)
 
-La participación en la rama principal del repositorio documental se audita directamente en las métricas oficiales de GitHub:
+La participación en la rama principal del repositorio documental se audita directamente en las métricas oficiales de GitHub al cierre del Trabajo Final (TB2):
+
+- **Pulso Semanal (`Insights -> Pulse`):** [GitHub Pulse - Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/pulse) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/pulse *(23 al 30 de noviembre de 2026: 24 commits en `main` y 30 commits en todas las ramas, con 24 archivos modificados).*
+
+<div align="center">
+  <img src="assets/doc-pulse.png" alt="Pulso semanal del repositorio Fuel_Point_Document entre el 23 y el 30 de noviembre de 2026." width="850"/>
+  <p><em>Pulso semanal de cierre del repositorio <code>Fuel_Point_Document</code> (23–30 de noviembre de 2026).</em></p>
+</div>
 
 - **Gráfico de Contribuciones (`Insights -> Contributors`):** [GitHub Contributors Graph - Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/graphs/contributors) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/graphs/contributors
+
+<div align="center">
+  <img src="assets/doc-contributors.jpg" alt="Gráfico de contribuciones por colaborador en la rama main de Fuel_Point_Document." width="850"/>
+  <p><em>Contribuciones acumuladas en <code>main</code> del repositorio <code>Fuel_Point_Document</code>.</em></p>
+</div>
+
 - **Historial de Ramas y Pull Requests (`Network Graph`):** [GitHub Network Graph - Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/network) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/network
+
+<div align="center">
+  <img src="assets/doc-network.png" alt="Grafo de ramas y merges de Fuel_Point_Document mostrando feat/chapter5, develop y main." width="850"/>
+  <p><em>Grafo de red mostrando la integración de <code>feat/chapter5</code> y <code>develop</code> en <code>main</code>.</em></p>
+</div>
 
 ---
 
