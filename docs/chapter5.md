@@ -3177,6 +3177,11 @@ Se verificó la ejecución integrada de autenticación JWT, control de acceso mu
   <p><em>Figura 5.2.4.5.2. Ejecución en vivo de <code>POST /api/v1/authentication/sign-in</code> sobre la API en producción (Render) devolviendo código <code>200</code> y el token JWT firmado para el rol <code>BUYER</code>.</em></p>
 </div>
 
+<div align="center">
+  <img src="../assets/chapter-5/ejecucion-sprint-4/dotnet-test-89.png" alt="Resumen de ejecución de pruebas automatizadas dotnet test full-tank-platform.sln mostrando 89 pruebas aprobadas y 0 errores" width="750"/>
+  <p><em>Figura 5.2.4.5.3. Resultado de ejecución de la suite completa en <code>dotnet test full-tank-platform.sln</code> (<code>total: 89; con errores: 0; correcto: 89; omitido: 0</code>), validando IAM, aislamiento multiempresa, fachadas ACL y eventos de dominio.</em></p>
+</div>
+
 ---
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
@@ -3247,7 +3252,7 @@ En el Sprint 4 se consolidó la separación arquitectónica entre el núcleo de 
 
 ##### Acciones de mejora y cierre
 
-- Completar las sesiones de validación restantes con el segmento de empresas proveedoras y, de requerirse para el cierre final, adjuntar captura de ejecución xUnit (`dotnet test`) y del panel de Render.
+- Completar las sesiones de validación restantes con el segmento de empresas proveedoras y, de requerirse para el cierre final, adjuntar captura del panel de Render.
 - Incorporar las mejoras de usabilidad priorizadas en la evaluación heurística ([5.3.3](#533-evaluaciones-según-heurísticas)) para el cierre final del producto.
 
 ---
