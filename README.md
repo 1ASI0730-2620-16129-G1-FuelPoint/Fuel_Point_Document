@@ -51,42 +51,113 @@
 
 ## Project Report Collaboration Insights
 
-**Repositorio del informe:** [https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document)
+- **URL del repositorio para el reporte del proyecto:** [https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document)
+- **URL del repositorio para la Landing Page:** [https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Landing_Page](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Landing_Page)
+- **URL del repositorio para la Web Application (Frontend Vue 3):** [https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Frontend)
+- **URL del repositorio para la Web Platform (Backend ASP.NET Core):** [https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend)
 
-El informe de proyecto de FullTank se gestiona de manera colaborativa bajo el formato Markdown en GitHub, aplicando el flujo de trabajo **GitFlow**, **Conventional Commits** y **Semantic Versioning 2.0.0**. La elaboración de la documentación se distribuye entre los miembros del equipo garantizando trazabilidad, revisión por pares (*Pull Requests*) y consistencia con las directivas del enunciado del curso.
+El informe de proyecto de FullTank se gestiona de manera colaborativa bajo el formato Markdown en GitHub, aplicando el flujo de trabajo **GitFlow**, **Conventional Commits** y **Semantic Versioning 2.0.0**, con trazabilidad mediante ramas de características (`feat/chapter*`) e integración continua hacia `develop` y `main`.
 
-### Dinámica de Trabajo y Distribución de Responsabilidades Documentales
+---
 
-Durante el desarrollo del proyecto, el equipo actual asumió la autoría, continuidad e integración de los capítulos correspondientes mediante ramas de característica específicas (`feat/chapter*`):
+### AV1 (Sprint 1 - Conceptualización, Landing Page y Documentación Inicial)
 
-1. **Corvacho Damian, Brayan Alexis:**
-   - Creación y configuración inicial del repositorio documental `Fuel_Point_Document`.
-   - Redacción del Capítulo I: perfil de la startup FuelPoint, perfiles de integrantes, antecedentes del problema (5W2H) y Lean UX Process (Canvas, Problem Statement e hipótesis).
-   - Liderazgo técnico en la arquitectura base del Frontend (`feat/shared`), coordinación general de entregas y consolidación del `README.md` raíz.
-   - AV2 (Sprint 3): base compartida del backend, configuración de producción en Render e integración de los Web Services del núcleo operativo en `main` (`daee12a`).
-   - TB2 / Trabajo Final (Sprint 4): Bounded Context IAM (JWT/BCrypt), fachadas ACL, aislamiento multiempresa y cierre de evidencias en producción.
-2. **Huingo Tello, Frank Anthony:**
-   - Redacción del Capítulo II (Requirements Elicitation & Analysis): diseño de entrevistas a empresas solicitantes y proveedoras, registro de videos en Microsoft Stream, análisis de entrevistas y arquetipos User Persona.
-   - Colaboración en el Capítulo V (Sprint 1: Landing Page; Sprint 2: módulos de Fulfillment y Notification; Sprints 3–4: Web Services, validación de usuarios, evaluación heurística y cierre documental).
-   - AV2 (Sprint 3): Web Services de Equipment, Fulfillment y Notification, y guías de Validation Interviews (5.3.1).
-   - TB2 / Trabajo Final (Sprint 4): Eventos de Dominio (`Cortex.Mediator` / `IEventBus`), validación de usabilidad y actualización integral de la evaluación heurística (5.3.3) y documentación de cierre.
-3. **Mantilla Maldonado, Enrique Manuel:**
-   - Redacción del Capítulo III (Requirements Specification): formulación de Epics y User Stories con criterios de aceptación en sintaxis Gherkin, Technical Stories para la API, Impact Mapping y estructuración del Product Backlog en Trello.
-   - Colaboración en el Capítulo V (Sprint 2: módulos de Catalog y Ordering; entrevistas de validación con proveedores).
-   - AV2 (Sprint 3): Web Services de Catalog, Inventory y Ordering, persistencia con EF Core (esquema inicial MySQL y migración a PostgreSQL 18) y configuración inicial del Blueprint de Render.
-   - TB2 / Trabajo Final (Sprint 4): fachadas ACL, manejadores de Eventos de Dominio, pruebas de orquestación y primera entrevista de validación con empresas proveedoras (5.3.2).
+Para el desarrollo del informe y los artefactos correspondientes a la entrega AV1, la implementación se distribuyó de la siguiente manera entre los integrantes del equipo:
 
-### Evidencias de Colaboración en GitHub (Analytics & Commits)
+<div align="center">
 
-A continuación se presentan las evidencias de participación del equipo en la evolución de este repositorio:
+| Integrante | Tareas Asignadas |
+| :--- | :--- |
+| Corvacho Damian, Brayan Alexis | Configuración inicial del repositorio documental `Fuel_Point_Document`, desarrollo del Capítulo I (perfil de la startup FuelPoint, antecedentes 5W2H y Lean UX Process) y coordinación de la entrega. |
+| Huingo Tello, Frank Anthony | Desarrollo del Capítulo II (diseño y registro de entrevistas a compradores y proveedores, análisis de hallazgos y User Personas), diseño de interfaz de la Landing Page y despliegue del Sprint 1. |
+| Mantilla Maldonado, Enrique Manuel | Desarrollo del Capítulo III en formato Markdown (Epics, User Stories con criterios Gherkin, Impact Mapping y Product Backlog inicial en Trello). |
 
-#### Gráfico de Contribuciones y Commits por Integrante (`Insights -> Contributors`)
-El flujo de trabajo colaborativo y la participación equitativa de los integrantes del equipo se audita directamente en las métricas del repositorio oficial:
-- **Enlace a métricas de colaboradores en GitHub:** [GitHub Contributors Graph - Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/graphs/contributors) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/graphs/contributors
+</div>
 
-#### Historial de Ramas y Pull Requests (`Network Graph`)
-La trazabilidad del modelo GitFlow mediante ramas de características independientes (`feat/*`), integración continua en `develop` y lanzamientos de versión se audita en el grafo de red oficial:
-- **Enlace al grafo de red de GitHub:** [GitHub Network Graph - Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/network) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/network
+El trabajo se desarrolló mediante commits continuos en el repositorio de la organización, asegurando trazabilidad y colaboración activa del equipo.
+
+*Report Insights AV1*
+<div align="center">
+  <img src="assets-chapter-5/insights.png" alt="Report Insights AV1" width="850"/>
+</div>
+
+---
+
+### TB1 (Sprint 2 - Frontend Web Application, Arquitectura DDD y Diseño de Software)
+
+Para el informe y la entrega parcial TB1, se distribuyeron las secciones correspondientes a arquitectura DDD, modelado de datos e implementación de la aplicación web en Vue 3 y PrimeVue:
+
+<div align="center">
+
+| Integrante | Tareas Asignadas |
+| :--- | :--- |
+| Corvacho Damian, Brayan Alexis | Liderazgo técnico de la base común del Frontend (`feat/shared`), módulo IAM, consolidación de la terminología y esquema de datos de `Equipment` en el Capítulo IV y coordinación de Pull Requests hacia `main`. |
+| Huingo Tello, Frank Anthony | Documentación del diseño UI y wireframes del Capítulo IV, esquema de datos de `Inventory`, desarrollo e integración de los módulos `Fulfillment` y `Notification` y actualización de Student Outcome TB1. |
+| Mantilla Maldonado, Enrique Manuel | Refinamiento del Product Backlog y Technical Stories en el Capítulo III, e implementación y pruebas unitarias de los módulos `Catalog` y `Ordering` en la Web Application. |
+
+</div>
+
+El progreso del Sprint 2 se integró mediante ramas temáticas en `Full_Tank_Frontend` hasta su despliegue automático en Firebase Hosting.
+
+*Report Insights TB1*
+<div align="center">
+  <img src="assets/chapter-5/insights-2.png" alt="Report Insights TB1" width="850"/>
+</div>
+
+---
+
+### AV2 (Sprint 3 - Backend RESTful, Base de Datos PostgreSQL y Validación Inicial)
+
+Para el avance AV2 correspondiente al Sprint 3, la elaboración técnica y documental se enfocó en los Web Services RESTful en ASP.NET Core (.NET 10), la persistencia relacional y las guías de validación con usuarios:
+
+<div align="center">
+
+| Integrante | Tareas Asignadas |
+| :--- | :--- |
+| Corvacho Damian, Brayan Alexis | Base compartida del backend (`Full_Tank_Backend`), configuración de hosting y producción en Render, migración a PostgreSQL 18 e integración de los Bounded Contexts operativos en `main` (`daee12a`). |
+| Huingo Tello, Frank Anthony | Desarrollo de los Web Services de `Equipment`, `Fulfillment` y `Notification`, contenedorización Docker, diseño de guías de Validation Interviews (5.3.1), entrevistas a compradores y videos multimedia. |
+| Mantilla Maldonado, Enrique Manuel | Desarrollo de los Web Services de `Catalog`, `Inventory` y `Ordering`, configuración inicial del esquema Entity Framework Core / PostgreSQL y Blueprint inicial en Render. |
+
+</div>
+
+La colaboración de esta etapa consolidó los ocho Bounded Contexts del núcleo operativo en el backend y su conexión con el frontend productivo.
+
+*Report Insights AV2*
+<div align="center">
+  <img src="assets/chapter-5/insights-3.png" alt="Report Insights AV2" width="850"/>
+</div>
+
+---
+
+### TB2 (Sprint 4 - Seguridad IAM, Fachadas ACL, Eventos de Dominio y Cierre Final)
+
+Para la consolidación del Trabajo Final (TB2), la distribución de responsabilidades cubrió la capa transversal de seguridad y desacoplamiento del backend, la validación con proveedores y el cierre integral del reporte:
+
+<div align="center">
+
+| Integrante | Tareas Asignadas |
+| :--- | :--- |
+| Corvacho Damian, Brayan Alexis | Consolidación del Bounded Context `IAM` (BCrypt, JWT y registro corporativo con `registrationToken`), desarrollo de fachadas ACL, pruebas de aislamiento (`403 Forbidden`), verificación en Render y consolidación del `README.md` y ABET SO5. |
+| Huingo Tello, Frank Anthony | Integración de Eventos de Dominio (`Cortex.Mediator` e `IEventBus`), verificación de `89/89` pruebas automatizadas xUnit, actualización de tableros Trello, evaluación heurística ampliada (`5.3.3`), Keynote TB2 y cierre documental. |
+| Mantilla Maldonado, Enrique Manuel | Co-desarrollo de fachadas ACL y manejadores de Eventos de Dominio (`OrderWorkflowEventHandler` y `PaymentCompletedEventHandler`), pruebas transaccionales y ejecución de la validación presencial con el segmento proveedor (`P-E1` en `5.3.2`). |
+
+</div>
+
+El cierre del Sprint 4 consolidó la trazabilidad completa de requerimientos, arquitectura, pruebas automatizadas, despliegue productivo y validación en campo.
+
+*Report Insights TB2 (Sprint 4 — Backend)*
+<div align="center">
+  <img src="assets/chapter-5/insights-4.png" alt="Report Insights TB2" width="850"/>
+</div>
+
+---
+
+### Evidencias de Colaboración del Repositorio del Informe (`Fuel_Point_Document`)
+
+La participación en la rama principal del repositorio documental se audita directamente en las métricas oficiales de GitHub:
+
+- **Gráfico de Contribuciones (`Insights -> Contributors`):** [GitHub Contributors Graph - Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/graphs/contributors) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/graphs/contributors
+- **Historial de Ramas y Pull Requests (`Network Graph`):** [GitHub Network Graph - Fuel_Point_Document](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/network) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Fuel_Point_Document/network
 
 ---
 
