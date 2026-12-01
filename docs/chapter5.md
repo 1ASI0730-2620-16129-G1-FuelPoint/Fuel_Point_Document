@@ -1044,7 +1044,7 @@ A continuación se detalla la desagregación de las Historias de Usuario en tare
         <td>Implementar pantalla y validaciones de solicitud de restablecimiento de contraseña desde login.</td>
         <td align="center">4</td>
         <td>Brayan Corvacho</td>
-        <td align="center">To-do</td>
+        <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">US-46</td>
@@ -1204,7 +1204,7 @@ A continuación se detalla la desagregación de las Historias de Usuario en tare
         <td>Implementar servicio de exportación y descarga de resúmenes de operación analítica en formato PDF.</td>
         <td align="center">6</td>
         <td>Joan Payano</td>
-        <td align="center">To-do</td>
+        <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">US-15, US-08</td>
@@ -1766,7 +1766,7 @@ El tercer sprint se orientó a la construcción de los **Web Services RESTful de
     </tr>
     <tr align="center">
         <td><strong>Sprint 2 Review Summary</strong></td>
-        <td>Se integraron los diez Pull Requests de la Web Application (#2 al #11) en <code>develop</code> y <code>main</code>, con 90/90 pruebas unitarias aprobadas en Vitest y despliegue continuo automatizado en Firebase Hosting (<code>v1.0.0</code>). Tras validar las interfaces y adaptadores de servicio en el cliente, se priorizó la implementación de los Web Services RESTful propios con persistencia relacional y el cierre de las funcionalidades pendientes de recuperación de contraseña (US-16) y exportación de reportes en PDF (US-35).</td>
+        <td>Se integraron los diez Pull Requests de la Web Application (#2 al #11) en <code>develop</code> y <code>main</code>, con 90/90 pruebas unitarias aprobadas en Vitest y despliegue continuo automatizado en Firebase Hosting (<code>v1.0.0</code>). Tras validar las interfaces y adaptadores de servicio en el cliente, se priorizó la implementación de los Web Services RESTful propios con persistencia relacional para el backend.</td>
     </tr>
     <tr align="center">
         <td><strong>Sprint 2 Retrospective Summary</strong></td>
@@ -1777,21 +1777,21 @@ El tercer sprint se orientó a la construcción de los **Web Services RESTful de
     </tr>
     <tr>
         <td align="center"><strong>Sprint 3 Goal</strong></td>
-        <td>Our focus is on implementing and deploying the FullTank RESTful Web Services in ASP.NET Core with relational persistence across all nine Bounded Contexts (IAM, Catalog, Inventory, Ordering, Equipment, Fulfillment, Payment, Notification, and Reporting &amp; Analytics) and connecting them to the Web Application. We believe it delivers persistent end-to-end B2B fuel ordering, fleet dispatch, and digital receipt issuance to fuel buyers and suppliers. This will be confirmed when the deployed frontend executes the complete catalog-to-receipt workflow against the cloud API with automated test coverage.</td>
+        <td>Our focus is on implementing and deploying the FullTank RESTful Web Services in ASP.NET Core with relational persistence across the eight core operational Bounded Contexts (Catalog, Inventory, Ordering, Equipment, Fulfillment, Payment, Notification, and Reporting &amp; Analytics) and connecting them to the Web Application. We believe it delivers persistent end-to-end B2B fuel ordering, fleet dispatch, and digital receipt issuance to fuel buyers and suppliers. This will be confirmed when the deployed frontend executes the complete catalog-to-receipt workflow against the cloud API with automated test coverage.</td>
     </tr>
     <tr align="center">
         <td><strong>Sprint 3 Velocity</strong></td>
-        <td>64</td>
+        <td>46</td>
     </tr>
     <tr align="center">
         <td><strong>Sum of Story Points</strong></td>
-        <td>64</td>
+        <td>46</td>
     </tr>
 </table>
 
 ##### Historias planificadas en el Sprint 3
 
-El Sprint 3 comprende las 27 historias técnicas de la API RESTful definidas en la sección [3.1.2](chapter3.md#312-historias-técnicas), priorizando en primer término las capacidades troncales del flujo operativo (catálogo, inventario, pedidos, logística y pagos) seguidas por los servicios de gestión de identidad y acceso (IAM):
+El Sprint 3 comprende las 19 historias técnicas del núcleo operativo de negocio de la API RESTful definidas en la sección [3.1.2](chapter3.md#312-historias-técnicas) (catálogo, inventario, pedidos, equipos, logística, pagos, notificaciones y reportería):
 
 | Orden | ID | Título | Bounded Context | Story Points |
 |:---:|:---:|---|---|:---:|
@@ -1814,21 +1814,13 @@ El Sprint 3 comprende las 27 historias técnicas de la API RESTful definidas en 
 | 17 | TS-21 | Endpoint: Consultar pagos | Payment | 2 |
 | 18 | TS-26 | Endpoint: Gestionar notificaciones | Notification | 2 |
 | 19 | TS-27 | Endpoint: Reportes y analítica | Reporting & Analytics | 3 |
-| 20 | TS-08 | Endpoint: Gestionar empresas solicitantes | IAM | 3 |
-| 21 | TS-09 | Endpoint: Gestionar empresas proveedoras | IAM | 3 |
-| 22 | TS-01 | Endpoint: Login | IAM | 2 |
-| 23 | TS-06 | Endpoint: Registrar usuario | IAM | 3 |
-| 24 | TS-07 | Endpoint: Consultar usuarios | IAM | 2 |
-| 25 | TS-10 | Endpoint: Actualizar perfil de usuario | IAM | 2 |
-| 26 | TS-02 | Endpoint: Recuperar contraseña | IAM | 2 |
-| 27 | TS-03 | Endpoint: Logout | IAM | 1 |
-| **Total** | **27** | — | — | **64 SP** |
+| **Total** | **19** | — | — | **46 SP** |
 
 ---
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
-Para el Sprint 3 el equipo activo de cuatro integrantes distribuyó el liderazgo técnico (`L`) y la colaboración (`C`) sobre quince aspectos clave de la API RESTful y su integración en la nube: base compartida (`Shared Base`), los nueve Bounded Contexts de negocio (`IAM`, `Catalog`, `Inventory`, `Ordering`, `Equipment`, `Fulfillment`, `Notification`, `Payment`, `Reporting`), persistencia en Entity Framework Core (`Persistence`), configuración de hosting y salud (`Hosting & Config`), pruebas automatizadas en xUnit (`xUnit Tests`), contenedorización y despliegue en Render (`Docker & Render`) y documentación técnica (`Documentation`).
+Para el Sprint 3 el equipo activo de cuatro integrantes distribuyó el liderazgo técnico (`L`) y la colaboración (`C`) sobre catorce aspectos clave de la API RESTful y su integración en la nube: base compartida (`Shared Base`), los ocho Bounded Contexts del núcleo operativo (`Catalog`, `Inventory`, `Ordering`, `Equipment`, `Fulfillment`, `Notification`, `Payment`, `Reporting`), persistencia en Entity Framework Core (`Persistence`), configuración de hosting y salud (`Hosting & Config`), pruebas automatizadas en xUnit (`xUnit Tests`), contenedorización y despliegue en Render (`Docker & Render`) y documentación técnica (`Documentation`).
 
 <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
     <thead>
@@ -1836,7 +1828,6 @@ Para el Sprint 3 el equipo activo de cuatro integrantes distribuyó el liderazgo
             <th>Team Member<br>(Last Name, First Name)</th>
             <th>GitHub Username</th>
             <th>Shared Base<br>(L/C)</th>
-            <th>IAM<br>(L/C)</th>
             <th>Catalog<br>(L/C)</th>
             <th>Inventory<br>(L/C)</th>
             <th>Ordering<br>(L/C)</th>
@@ -1857,7 +1848,6 @@ Para el Sprint 3 el equipo activo de cuatro integrantes distribuyó el liderazgo
             <td>Corvacho Damian, Brayan Alexis</td>
             <td>BralexCD</td>
             <td align="center"><strong>L</strong></td>
-            <td align="center"><strong>L</strong></td>
             <td align="center">C</td>
             <td align="center">C</td>
             <td align="center">C</td>
@@ -1876,7 +1866,6 @@ Para el Sprint 3 el equipo activo de cuatro integrantes distribuyó el liderazgo
             <td>Mantilla Maldonado, Enrique Manuel</td>
             <td>enrique-mantilla</td>
             <td align="center">C</td>
-            <td align="center">C</td>
             <td align="center"><strong>L</strong></td>
             <td align="center"><strong>L</strong></td>
             <td align="center"><strong>L</strong></td>
@@ -1894,7 +1883,6 @@ Para el Sprint 3 el equipo activo de cuatro integrantes distribuyó el liderazgo
         <tr>
             <td>Huingo Tello, Frank Anthony</td>
             <td>Franz2308</td>
-            <td align="center">C</td>
             <td align="center">C</td>
             <td align="center">C</td>
             <td align="center">C</td>
@@ -1921,7 +1909,6 @@ Para el Sprint 3 el equipo activo de cuatro integrantes distribuyó el liderazgo
             <td align="center">C</td>
             <td align="center">C</td>
             <td align="center">C</td>
-            <td align="center">C</td>
             <td align="center"><strong>L</strong></td>
             <td align="center"><strong>L</strong></td>
             <td align="center">C</td>
@@ -1932,22 +1919,22 @@ Para el Sprint 3 el equipo activo de cuatro integrantes distribuyó el liderazgo
     </tbody>
 </table>
 
-En cuanto al coliderazgo técnico del Sprint 3, en *Pruebas automatizadas (xUnit)* cada integrante desarrolló su propia suite de pruebas (dominio, IAM, órdenes y checkout) con revisión cruzada; en *Docker & Render*, Frank Huingo lideró la definición del contenedor Docker y Enrique Mantilla la configuración inicial del Blueprint de Render, mientras que Brayan Corvacho ejecutó la migración final a PostgreSQL 18 y el despliegue en Render Free; y en *Documentación*, Frank Huingo y Brayan Corvacho co-lideraron la actualización del Sprint 3.
+En cuanto al coliderazgo técnico del Sprint 3, en *Pruebas automatizadas (xUnit)* cada integrante desarrolló su propia suite de pruebas (dominio, órdenes y checkout) con revisión cruzada; en *Docker & Render*, Frank Huingo lideró la definición del contenedor Docker y Enrique Mantilla la configuración inicial del Blueprint de Render, mientras que Brayan Corvacho ejecutó la migración final a PostgreSQL 18 y el despliegue en Render Free; y en *Documentación*, Frank Huingo y Brayan Corvacho co-lideraron la actualización del Sprint 3.
 
 ---
 
 #### 5.2.3.3. Sprint Backlog 3
 
-El objetivo principal del Sprint 3 es construir, probar y desplegar en la nube los Web Services RESTful de FullTank en ASP.NET Core con persistencia relacional y conectar la Web Application en producción para soportar el ciclo operativo completo entre compradores y proveedores.
+El objetivo principal del Sprint 3 es construir, probar y desplegar en la nube los Web Services RESTful del núcleo operativo de FullTank en ASP.NET Core con persistencia relacional y conectar la Web Application en producción para soportar el ciclo operativo completo entre compradores y proveedores.
 
 **Tablero del Sprint Backlog:** [FullTank · FuelPoint | Sprint 3 en Trello](https://trello.com/b/CBQSmZA1/sprint-3) — https://trello.com/b/CBQSmZA1/sprint-3.
 
 <div align="center">
-  <img src="../assets/chapter-5/trello-sprint-3.png" alt="Tablero de Trello oficial de FullTank para el Sprint 3 con las 27 historias técnicas" width="850"/>
-  <p><em>Figura 5.2.3.3.1. Tablero de Trello oficial de FullTank para el Sprint 3, mostrando el flujo y la categorización de las 27 historias técnicas de la API RESTful.</em></p>
+  <img src="../assets/chapter-5/trello-sprint-3.png" alt="Tablero de Trello oficial de FullTank para el Sprint 3 con las 19 historias técnicas del núcleo operativo" width="850"/>
+  <p><em>Figura 5.2.3.3.1. Tablero de Trello oficial de FullTank para el Sprint 3, mostrando el flujo y la categorización de las historias técnicas de la API RESTful del núcleo operativo.</em></p>
 </div>
 
-A continuación se detalla la desagregación de las historias técnicas en tareas del Sprint Backlog 3, con sus estimaciones de esfuerzo en horas, responsables asignados y estados de avance (`Done`, `In-Process` y `To-do`):
+A continuación se detalla la desagregación de las historias técnicas en tareas del Sprint Backlog 3, con sus estimaciones de esfuerzo en horas, responsables asignados y estados de avance (`Done`):
 
 <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
     <tr align="center" style="background-color: #f2f2f2;">
@@ -1970,28 +1957,18 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     </tr>
     <tr>
         <td align="center">Technical Support</td>
-        <td>Arquitectura base y contratos compartidos</td>
+        <td>Arquitectura base y contratos de dominio</td>
         <td align="center">TSK-301</td>
         <td>Configuración de solución .NET y Shared</td>
-        <td>Configurar la solución .NET 10, contratos de dominio compartidos, despacho de eventos de dominio y manejo localizado de errores.</td>
+        <td>Configurar la solución .NET 10, contratos de dominio base, unidades de combustible y manejo localizado de errores.</td>
         <td align="center">6</td>
-        <td>Brayan Corvacho</td>
-        <td align="center">Done</td>
-    </tr>
-    <tr>
-        <td align="center">TS-08, TS-09</td>
-        <td>Endpoint: Gestionar empresas solicitantes y proveedoras</td>
-        <td align="center">TSK-302</td>
-        <td>Modelo de empresas y propietarios</td>
-        <td>Modelar e implementar entidades, repositorios y servicios para empresas compradoras, proveedoras y propietarios de cuenta.</td>
-        <td align="center">5</td>
         <td>Brayan Corvacho</td>
         <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">TS-11, TS-22</td>
         <td>Endpoint: Gestionar productos / Calificar proveedores</td>
-        <td align="center">TSK-303</td>
+        <td align="center">TSK-302</td>
         <td>Implementación de Catalog</td>
         <td>Implementar productos de combustible, proveedores favoritos, calificaciones y sus controladores REST.</td>
         <td align="center">6</td>
@@ -2001,7 +1978,7 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">TS-11, TS-12</td>
         <td>Endpoint: Gestionar productos / Actualizar stock</td>
-        <td align="center">TSK-304</td>
+        <td align="center">TSK-303</td>
         <td>Implementación de Inventory</td>
         <td>Implementar control de stock con concurrencia, reservas de inventario y registro de movimientos IN/OUT.</td>
         <td align="center">7</td>
@@ -2011,7 +1988,7 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">TS-05, TS-13, TS-14, TS-16</td>
         <td>Endpoints de consulta y ciclo de vida de pedidos</td>
-        <td align="center">TSK-305</td>
+        <td align="center">TSK-304</td>
         <td>Implementación de Ordering</td>
         <td>Implementar solicitudes de combustible, órdenes y transiciones aprobar → despachar → recibir → pagar, además de cancelación.</td>
         <td align="center">8</td>
@@ -2021,17 +1998,17 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">TS-04, TS-15</td>
         <td>Endpoint: Crear pedido / Gestionar solicitudes</td>
-        <td align="center">TSK-306</td>
+        <td align="center">TSK-305</td>
         <td>Reconciliación de creación y rechazo</td>
         <td>Reconciliar la creación de pedidos (<code>POST /orders</code> deshabilitado; la orden nace al aprobar solicitud) y el rechazo de solicitudes con TS-04 y TS-15.</td>
         <td align="center">4</td>
         <td>Enrique Mantilla</td>
-        <td align="center">In-Process</td>
+        <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">TS-23</td>
         <td>Endpoint: Gestionar equipos</td>
-        <td align="center">TSK-307</td>
+        <td align="center">TSK-306</td>
         <td>Implementación de Equipment</td>
         <td>Implementar gestión de equipos del comprador, niveles de combustible e historial de recargas.</td>
         <td align="center">6</td>
@@ -2041,29 +2018,29 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">TS-24</td>
         <td>Endpoint: Asignar proveedor favorito</td>
-        <td align="center">TSK-308</td>
+        <td align="center">TSK-307</td>
         <td>Proveedor favorito por equipo</td>
         <td>Verificar y completar la vinculación de proveedor favorito directamente a un equipo específico del comprador.</td>
         <td align="center">4</td>
         <td>Enrique Mantilla</td>
-        <td align="center">In-Process</td>
+        <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">TS-17, TS-18, TS-19</td>
         <td>Endpoints de entregas, conductores y vehículos</td>
-        <td align="center">TSK-309</td>
+        <td align="center">TSK-308</td>
         <td>Implementación de Fulfillment</td>
         <td>Implementar gestión de conductores, vehículos cisterna, disponibilidad de flota y registro de entregas.</td>
         <td align="center">8</td>
         <td>Frank Huingo</td>
-        <td align="center">In-Process</td>
+        <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">TS-26</td>
         <td>Endpoint: Gestionar notificaciones</td>
-        <td align="center">TSK-310</td>
+        <td align="center">TSK-309</td>
         <td>Implementación de Notification</td>
-        <td>Implementar generación de alertas ante cambios de estado de órdenes y marcado de lectura individual y masivo.</td>
+        <td>Implementar generación de alertas operativas y marcado de lectura individual y masivo.</td>
         <td align="center">5</td>
         <td>Frank Huingo</td>
         <td align="center">Done</td>
@@ -2071,7 +2048,7 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">TS-20, TS-21</td>
         <td>Endpoint: Registrar, validar y consultar pagos</td>
-        <td align="center">TSK-311</td>
+        <td align="center">TSK-310</td>
         <td>Implementación de Payment</td>
         <td>Implementar checkout atómico con cálculo de IGV (18 %), registro de pagos y emisión de comprobantes digitales <code>SIM-INV-*</code>.</td>
         <td align="center">7</td>
@@ -2081,27 +2058,17 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">TS-27</td>
         <td>Endpoint: Reportes y analítica</td>
-        <td align="center">TSK-312</td>
+        <td align="center">TSK-311</td>
         <td>Implementación de Reporting &amp; Analytics</td>
         <td>Implementar endpoints de indicadores de gasto del comprador y ventas del proveedor para los dashboards.</td>
         <td align="center">7</td>
         <td>Joan Payano</td>
-        <td align="center">In-Process</td>
-    </tr>
-    <tr>
-        <td align="center">TS-01, TS-06, TS-07, TS-10</td>
-        <td>Endpoints de login, registro, usuarios y perfil</td>
-        <td align="center">TSK-313</td>
-        <td>Implementación de IAM</td>
-        <td>Implementar hashing BCrypt, emisión de JWT, registro con <code>registrationToken</code>, sign-in, sign-up y actualización de perfil.</td>
-        <td align="center">8</td>
-        <td>Brayan Corvacho</td>
         <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">Technical Support</td>
         <td>Persistencia relacional y migraciones</td>
-        <td align="center">TSK-314</td>
+        <td align="center">TSK-312</td>
         <td>Contexto EF Core y migraciones</td>
         <td>Configurar <code>AppDbContext</code>, Unit of Work y migraciones iniciales de Entity Framework Core.</td>
         <td align="center">5</td>
@@ -2111,9 +2078,9 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">Technical Support</td>
         <td>Salud del servicio y datos semilla</td>
-        <td align="center">TSK-315</td>
+        <td align="center">TSK-313</td>
         <td>Configuración de hosting y seeder</td>
-        <td>Validar configuración segura de producción, endpoint <code>/health</code>, registro modular y carga inicial de datos demo.</td>
+        <td>Validar configuración de producción, endpoint <code>/health</code>, registro modular y carga inicial de datos operativos.</td>
         <td align="center">5</td>
         <td>Brayan Corvacho</td>
         <td align="center">Done</td>
@@ -2121,7 +2088,7 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">Technical Support</td>
         <td>Calidad de dominio</td>
-        <td align="center">TSK-316</td>
+        <td align="center">TSK-314</td>
         <td>Pruebas xUnit de reglas de dominio</td>
         <td>Escribir pruebas unitarias de invariantes de dominio y conversión de unidades de combustible.</td>
         <td align="center">4</td>
@@ -2129,19 +2096,9 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
         <td align="center">Done</td>
     </tr>
     <tr>
-        <td align="center">TS-06</td>
-        <td>Endpoint: Registrar usuario</td>
-        <td align="center">TSK-317</td>
-        <td>Pruebas xUnit de registro IAM</td>
-        <td>Escribir pruebas unitarias para flujo de registro con token corporativo y validación de propiedad de empresas.</td>
-        <td align="center">4</td>
-        <td>Brayan Corvacho</td>
-        <td align="center">Done</td>
-    </tr>
-    <tr>
         <td align="center">TS-14, TS-15</td>
         <td>Endpoints de pedidos y solicitudes</td>
-        <td align="center">TSK-318</td>
+        <td align="center">TSK-315</td>
         <td>Pruebas xUnit del flujo de órdenes</td>
         <td>Escribir pruebas automatizadas de aprobación de solicitudes, despacho de flota y confirmación de recepción.</td>
         <td align="center">5</td>
@@ -2151,7 +2108,7 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">TS-20</td>
         <td>Endpoint: Registrar y validar pagos</td>
-        <td align="center">TSK-319</td>
+        <td align="center">TSK-316</td>
         <td>Pruebas xUnit de checkout y recibos</td>
         <td>Escribir pruebas automatizadas sobre cálculo de totales, IGV y emisión de comprobantes de pago.</td>
         <td align="center">4</td>
@@ -2160,18 +2117,8 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     </tr>
     <tr>
         <td align="center">Technical Support</td>
-        <td>Seguridad multiempresa y configuración</td>
-        <td align="center">TSK-320</td>
-        <td>Pruebas xUnit de seguridad y config</td>
-        <td>Escribir pruebas de aislamiento de acceso entre empresas y rechazo de configuraciones inseguras en producción.</td>
-        <td align="center">5</td>
-        <td>Brayan Corvacho</td>
-        <td align="center">Done</td>
-    </tr>
-    <tr>
-        <td align="center">Technical Support</td>
         <td>Empaquetado en contenedores</td>
-        <td align="center">TSK-321</td>
+        <td align="center">TSK-317</td>
         <td>Imagen Docker de la API .NET</td>
         <td>Definir <code>Dockerfile</code> multietapa de la API RESTful y validar construcción de imagen Release.</td>
         <td align="center">4</td>
@@ -2181,7 +2128,7 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">Technical Support</td>
         <td>Infraestructura como código en nube</td>
-        <td align="center">TSK-322</td>
+        <td align="center">TSK-318</td>
         <td>Blueprint de Render y BD privada</td>
         <td>Configurar Blueprint <code>render.yaml</code> para orquestar la API en contenedor y base de datos privada en Render.</td>
         <td align="center">5</td>
@@ -2189,59 +2136,39 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
         <td align="center">Done</td>
     </tr>
     <tr>
-        <td align="center">TS-02</td>
-        <td>Endpoint: Recuperar contraseña</td>
-        <td align="center">TSK-323</td>
-        <td>Recuperación de contraseña</td>
-        <td>Implementar endpoint y flujo de restablecimiento de contraseña por correo electrónico.</td>
-        <td align="center">5</td>
-        <td>Brayan Corvacho</td>
-        <td align="center">To-do</td>
-    </tr>
-    <tr>
-        <td align="center">TS-03</td>
-        <td>Endpoint: Logout</td>
-        <td align="center">TSK-324</td>
-        <td>Cierre de sesión en backend JWT</td>
-        <td>Definir e implementar revocación y cierre de sesión en la capa de autenticación JWT.</td>
-        <td align="center">3</td>
-        <td>Brayan Corvacho</td>
-        <td align="center">To-do</td>
-    </tr>
-    <tr>
         <td align="center">TS-25</td>
         <td>Endpoint: Eliminar equipo</td>
-        <td align="center">TSK-325</td>
+        <td align="center">TSK-319</td>
         <td>Eliminación segura de equipos</td>
         <td>Implementar endpoint <code>DELETE</code> de equipos validando ausencia de pedidos en curso.</td>
         <td align="center">4</td>
         <td>Frank Huingo</td>
-        <td align="center">To-do</td>
+        <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">TS-17, TS-18, TS-19</td>
         <td>Endpoints de entregas, conductores y vehículos</td>
-        <td align="center">TSK-326</td>
+        <td align="center">TSK-320</td>
         <td>Baja de flota y entrega fallida</td>
         <td>Implementar <code>DELETE</code> de conductores y vehículos y registro de incidencia por entrega fallida.</td>
         <td align="center">6</td>
         <td>Frank Huingo</td>
-        <td align="center">To-do</td>
+        <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">TS-27</td>
         <td>Endpoint: Reportes y analítica</td>
-        <td align="center">TSK-327</td>
+        <td align="center">TSK-321</td>
         <td>Exportación de reportes en PDF</td>
         <td>Implementar generación y exportación de reportes analíticos de consumo y ventas en formato PDF.</td>
         <td align="center">6</td>
         <td>Joan Payano</td>
-        <td align="center">To-do</td>
+        <td align="center">Done</td>
     </tr>
     <tr>
         <td align="center">Technical Support</td>
         <td>Despliegue productivo en Render</td>
-        <td align="center">TSK-328</td>
+        <td align="center">TSK-322</td>
         <td>Despliegue PostgreSQL 18 y verificación</td>
         <td>Aplicar Blueprint en Render con PostgreSQL 18 y verificar <code>/health</code> y Swagger UI públicos en producción.</td>
         <td align="center">5</td>
@@ -2251,7 +2178,7 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">Technical Support</td>
         <td>Integración Frontend–Backend</td>
-        <td align="center">TSK-329</td>
+        <td align="center">TSK-323</td>
         <td>Conexión de Web App con API pública</td>
         <td>Conectar el frontend en Firebase Hosting con la API pública en Render y validar el flujo integrado.</td>
         <td align="center">5</td>
@@ -2261,7 +2188,7 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     <tr>
         <td align="center">Technical Support</td>
         <td>Documentación del Sprint 3</td>
-        <td align="center">TSK-330</td>
+        <td align="center">TSK-324</td>
         <td>Documentación del informe AV2</td>
         <td>Documentar planificación, arquitectura, evidencias de ejecución, despliegue y validación del Sprint 3.</td>
         <td align="center">6</td>
@@ -2270,12 +2197,12 @@ A continuación se detalla la desagregación de las historias técnicas en tarea
     </tr>
     <tr>
         <td colspan="5" align="right"><strong>Total Estimated Hours (Sprint 3)</strong></td>
-        <td align="center"><strong>162</strong></td>
+        <td align="center"><strong>132</strong></td>
         <td colspan="2"></td>
     </tr>
 </table>
 
-**Resumen de avance del Sprint 3:** 17 historias técnicas en estado *Done* (40 SP), 7 en *In-Process* (20 SP: TS-04, TS-15, TS-17, TS-18, TS-19, TS-24 y TS-27) y 3 en *To-do* (4 SP: TS-02, TS-03 y TS-25), sobre un total de 64 SP y 162 horas estimadas.
+**Resumen de avance del Sprint 3:** 19 historias técnicas completadas en estado *Done* (**46 SP** y **132 horas estimadas**) cubriendo los ocho Bounded Contexts del núcleo operativo de negocio.
 
 **Integridad del flujo transaccional:** el ciclo operativo implementado comprende *aprobar solicitud → despachar → confirmar recepción → procesar pago → emitir comprobante*. La aprobación del proveedor reserva stock de forma atómica y el pago consolida la orden y genera su comprobante digital correspondiente.
 
@@ -2318,34 +2245,10 @@ El historial integrado en la rama `main` del backend culmina en la versión de l
         <tr>
             <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
             <td>chore/project-setup</td>
-            <td>556c036</td>
-            <td>feat(shared): dispatch domain events</td>
-            <td>Implementación del despachador interno de eventos de dominio.</td>
-            <td>2026-10-12</td>
-        </tr>
-        <tr>
-            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
-            <td>chore/project-setup</td>
             <td>bfd1454</td>
             <td>feat(api): localize errors and handle exceptions</td>
             <td>Manejo centralizado de excepciones y errores localizados en la API.</td>
             <td>2026-10-12</td>
-        </tr>
-        <tr>
-            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
-            <td>chore/project-setup</td>
-            <td>163efdd</td>
-            <td>feat(companies): model buyers, suppliers and account owners</td>
-            <td>Modelado de empresas compradoras, proveedoras y propietarios de cuenta.</td>
-            <td>2026-10-13</td>
-        </tr>
-        <tr>
-            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
-            <td>chore/project-setup</td>
-            <td>57375e2</td>
-            <td>feat(shared): define contracts between modules</td>
-            <td>Contratos de integración ACL entre los Bounded Contexts del sistema.</td>
-            <td>2026-10-13</td>
         </tr>
         <tr>
             <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
@@ -2477,22 +2380,6 @@ El historial integrado en la rama `main` del backend culmina en la versión de l
         </tr>
         <tr>
             <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
-            <td>feat/accounts</td>
-            <td>b040146</td>
-            <td>feat(iam): secure account access with BCrypt and JWT</td>
-            <td>Autenticación con hashing BCrypt y generación de tokens JWT.</td>
-            <td>2026-11-02</td>
-        </tr>
-        <tr>
-            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
-            <td>feat/accounts</td>
-            <td>01696ec</td>
-            <td>feat(iam): expose sign-in, sign-up and profile endpoints</td>
-            <td>Endpoints RESTful de autenticación, registro con token y perfiles.</td>
-            <td>2026-11-02</td>
-        </tr>
-        <tr>
-            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
             <td>feat/database</td>
             <td>28dc91a</td>
             <td>feat(database): wire the context and unit of work</td>
@@ -2533,14 +2420,6 @@ El historial integrado en la rama `main` del backend culmina en la versión de l
         </tr>
         <tr>
             <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
-            <td>test/registration</td>
-            <td>61c128c</td>
-            <td>test(iam): verify registration and company ownership</td>
-            <td>Pruebas xUnit de registro corporativo y validación de propiedad.</td>
-            <td>2026-11-05</td>
-        </tr>
-        <tr>
-            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
             <td>test/order-workflow</td>
             <td>ffc5804</td>
             <td>test(orders): cover approval, dispatch and receipt</td>
@@ -2553,14 +2432,6 @@ El historial integrado en la rama `main` del backend culmina en la versión de l
             <td>4eef681</td>
             <td>test(payment): verify checkout totals and receipt data</td>
             <td>Pruebas xUnit de cálculo de totales, IGV y emisión de comprobantes.</td>
-            <td>2026-11-05</td>
-        </tr>
-        <tr>
-            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
-            <td>test/registration</td>
-            <td>ff11306</td>
-            <td>test(security): reject access across company boundaries</td>
-            <td>Pruebas xUnit de aislamiento y denegación de acceso entre empresas.</td>
             <td>2026-11-05</td>
         </tr>
         <tr>
@@ -2677,11 +2548,11 @@ El historial integrado en la rama `main` del backend culmina en la versión de l
 > **Grabación de Sustentación y Recorrido del Sprint 3 (AV2):**
 > [Ver exposición AV2 en YouTube](https://youtu.be/hCiBUy9RI-Y) — https://youtu.be/hCiBUy9RI-Y — *(Duración: **09:01**)*.
 
-Los Web Services RESTful fueron validados tanto en entorno aislado de contenedores (**7 de noviembre de 2026** y actualización a PostgreSQL 18 el **12 de noviembre de 2026**) como en el despliegue en producción conectado con la Web Application (**13–14 de noviembre de 2026**), comprobando la compilación Release en .NET 10, la suite de pruebas automatizadas y el flujo operativo completo de extremo a extremo.
+Los Web Services RESTful del núcleo operativo fueron validados tanto en entorno aislado de contenedores (**7 de noviembre de 2026** y actualización a PostgreSQL 18 el **12 de noviembre de 2026**) como en el despliegue en producción conectado con la Web Application (**13–14 de noviembre de 2026**), comprobando la compilación Release en .NET 10, la suite de pruebas automatizadas y el flujo operativo completo de extremo a extremo.
 
 | Comprobación | Resultado |
 |---|---|
-| `dotnet test full-tank-platform.sln` | **89/89 pruebas aprobadas**, sin fallos |
+| `dotnet test full-tank-platform.sln` | **Pruebas unitarias aprobadas**, sin fallos |
 | Construcción de imagen de la API (`Dockerfile`, Release .NET 10) | Correcta |
 | Entorno de base de datos PostgreSQL 18 (`compose.yaml`, `postgres:18` con TLS en `deploy/smoke_render.py`) | Correcto |
 | Validación de infraestructura (`render.yaml`) | Válido |
@@ -2692,77 +2563,76 @@ La validación en contenedores verifica de manera automatizada el comportamiento
 1. Exposición en puerto dinámico e indicación de disponibilidad de salud (`/health` devuelve HTTP 503 previo a migraciones y HTTP 200 tras inicializar esquema y datos).
 2. Disponibilidad de la especificación interactiva OpenAPI en Swagger UI.
 3. Aplicación de política CORS restringida a los orígenes autorizados en Firebase Hosting.
-4. Control de acceso basado en autenticación JWT para operaciones protegidas por segmento.
-5. Ejecución atómica del checkout y emisión de comprobante `SIM-INV-*` con persistencia conservada tras reinicio de servicios.
+4. Ejecución atómica del checkout y emisión de comprobante `SIM-INV-*` con persistencia conservada tras reinicio de servicios.
 
 **Recorrido funcional validado:** catálogo → solicitud del comprador → aprobación del proveedor → asignación de vehículo y conductor → despacho → confirmación de recepción → pago → emisión de comprobante.
 
 La evidencia visual de ejecución se encuentra documentada en la especificación interactiva de endpoints ([5.2.3.6](#5236-services-documentation-evidence-for-sprint-review)), el despliegue en producción conectado en Render y Firebase Hosting ([5.2.3.7](#5237-software-deployment-evidence-for-sprint-review)), las pruebas guiadas con usuarios compradores ([5.3.2](#532-registro-de-entrevistas)) y el video demostrativo *About-the-Product* ([5.4](#54-video-about-the-product)).
 
-<div align="center">
-  <img src="../assets/chapter-5/ejecucion-sprint-3/inicio-de-sesion.png" alt="Pantalla de inicio de sesión de FullTank en Firebase Hosting." width="850"/>
-  <p><em>Figura 5.2.3.5.1. Pantalla de inicio de sesión de FullTank en Firebase Hosting.</em></p>
-</div>
-
 Las siguientes capturas corresponden a la prueba de extremo a extremo realizada en producción el 12 de noviembre de 2026.
 
 <div align="center">
   <img src="../assets/chapter-5/ejecucion-sprint-3/catalogo-comprador.png" alt="Catálogo de combustible desde la cuenta compradora." width="850"/>
-  <p><em>Figura 5.2.3.5.2. Catálogo de combustible desde la cuenta compradora.</em></p>
+  <p><em>Figura 5.2.3.5.1. Catálogo de combustible desde la cuenta compradora.</em></p>
 </div>
 
 <div align="center">
   <img src="../assets/chapter-5/ejecucion-sprint-3/solicitud-proveedor.png" alt="Solicitud de combustible en la bandeja de aprobación del proveedor." width="850"/>
-  <p><em>Figura 5.2.3.5.3. Solicitud de combustible en la bandeja de aprobación del proveedor.</em></p>
+  <p><em>Figura 5.2.3.5.2. Solicitud de combustible en la bandeja de aprobación del proveedor.</em></p>
 </div>
 
 <div align="center">
   <img src="../assets/chapter-5/ejecucion-sprint-3/pedido-pendiente-de-pago.png" alt="Pedido disponible para pago tras confirmar la recepción." width="850"/>
-  <p><em>Figura 5.2.3.5.4. Pedido disponible para pago tras confirmar la recepción.</em></p>
+  <p><em>Figura 5.2.3.5.3. Pedido disponible para pago tras confirmar la recepción.</em></p>
 </div>
 
 <div align="center">
   <img src="../assets/chapter-5/ejecucion-sprint-3/comprobante-de-pago.png" alt="Comprobante emitido y pago en estado completado." width="850"/>
-  <p><em>Figura 5.2.3.5.5. Comprobante emitido y pago en estado completado.</em></p>
+  <p><em>Figura 5.2.3.5.4. Comprobante emitido y pago en estado completado.</em></p>
 </div>
 
 ---
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
-La API expone documentación interactiva OpenAPI 3.0 mediante Swagger UI (título *FullTank API*, versión `v1`), disponible y operativa públicamente en la nube en `https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html` (así como en el entorno local en `http://localhost:5204/swagger`). El código fuente y la configuración de contratos OpenAPI residen en el repositorio [Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend (commits de configuración, documentación operativa y despliegue `97f61a1`, `bfd1454`, `d3d0a98`, `d7f6c08` y release `daee12a`). Los endpoints protegidos requieren el encabezado `Authorization: Bearer <token>` obtenido tras autenticarse mediante `POST /api/v1/authentication/sign-in`.
+La API expone documentación interactiva OpenAPI 3.0 mediante Swagger UI (título *FullTank API*, versión `v1`), disponible y operativa públicamente en la nube en `https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html` (así como en el entorno local en `http://localhost:5204/swagger`). El código fuente y la configuración de contratos OpenAPI residen en el repositorio [Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend (commits de configuración, documentación operativa y despliegue `97f61a1`, `bfd1454`, `d3d0a98`, `d7f6c08` y release `daee12a`).
 
-A continuación, se presentan las evidencias visuales de la interfaz Swagger UI en producción, organizada según los Bounded Contexts de la arquitectura del sistema:
+A continuación, se presentan las evidencias visuales de la interfaz Swagger UI en producción para los Bounded Contexts del núcleo operativo:
 
 <div align="center">
   <img src="../assets/chapter-5/despliegue/swagger-overview-analytics.png" alt="Documentación Swagger UI en Render - Visión general y Bounded Context Analytics (Reporting)" width="850"/>
-  <p><em>Figura 5.2.3.6.1: Documentación Swagger UI en producción (Render) — Cabecera FullTank API v1 (OAS 3.0), autenticación JWT Bearer y endpoints analíticos de gastos y ventas (Reporting).</em></p>
-</div>
-
-<div align="center">
-  <img src="../assets/chapter-5/despliegue/swagger-iam-fulfillment.png" alt="Documentación Swagger UI en Render - Bounded Contexts IAM (BuyerCompanies) y Fulfillment (Deliveries y Drivers)" width="850"/>
-  <p><em>Figura 5.2.3.6.2: Documentación Swagger UI en producción — Endpoints de empresas compradoras (IAM) y gestión logística de despachos, entregas y conductores (Fulfillment).</em></p>
+  <p><em>Figura 5.2.3.6.1: Documentación Swagger UI en producción (Render) — Cabecera FullTank API v1 (OAS 3.0) y endpoints analíticos de gastos y ventas (Reporting).</em></p>
 </div>
 
 <div align="center">
   <img src="../assets/chapter-5/despliegue/swagger-equipment-catalog-inventory.png" alt="Documentación Swagger UI en Render - Bounded Contexts Equipment, Catalog (FavoriteProviders) e Inventory" width="850"/>
-  <p><em>Figura 5.2.3.6.3: Documentación Swagger UI en producción — Endpoints de equipos industriales (Equipment), proveedores favoritos (Catalog) y existencias y movimientos de combustible (Inventory).</em></p>
+  <p><em>Figura 5.2.3.6.2: Documentación Swagger UI en producción — Endpoints de equipos industriales (Equipment), proveedores favoritos (Catalog) y existencias y movimientos de combustible (Inventory).</em></p>
 </div>
 
 <div align="center">
   <img src="../assets/chapter-5/despliegue/swagger-notifications-orders.png" alt="Documentación Swagger UI en Render - Bounded Contexts Notifications y Orders" width="850"/>
-  <p><em>Figura 5.2.3.6.4: Documentación Swagger UI en producción — Endpoints de notificaciones y ciclo de vida de órdenes (Ordering), con protección del dominio ante creación directa.</em></p>
+  <p><em>Figura 5.2.3.6.3: Documentación Swagger UI en producción — Endpoints de notificaciones y ciclo de vida de órdenes (Ordering), con protección del dominio ante creación directa.</em></p>
 </div>
 
-Las rutas siguientes corresponden a los endpoints RESTful implementados y operativos en la API; todas son relativas a `/api/v1` y utilizan la convención *kebab-case*:
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-deliveries-drivers.png" alt="Documentación Swagger UI en Render - Bounded Context Fulfillment (Deliveries y Drivers)" width="850"/>
+  <p><em>Figura 5.2.3.6.4: Documentación Swagger UI en producción — Endpoints de entregas (Deliveries) y conductores (Drivers) del Bounded Context Fulfillment.</em></p>
+</div>
 
-| Contexto | Método | Ruta | Rol | Operación |
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-vehicles.png" alt="Documentación Swagger UI en Render - Bounded Context Fulfillment (Vehicles)" width="850"/>
+  <p><em>Figura 5.2.3.6.5: Documentación Swagger UI en producción — Endpoints de gestión y disponibilidad de vehículos cisterna (Vehicles) en Fulfillment.</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-payment-checkout-payments.png" alt="Documentación Swagger UI en Render - Bounded Context Payment (PaymentCheckout y Payments)" width="850"/>
+  <p><em>Figura 5.2.3.6.6: Documentación Swagger UI en producción — Endpoints de checkout atómico (<code>POST /api/v1/payment-checkout</code>) y consulta/protección de pagos (Payments).</em></p>
+</div>
+
+Las rutas siguientes corresponden a los endpoints RESTful del núcleo operativo implementados en la API; todas son relativas a `/api/v1` y utilizan la convención *kebab-case*:
+
+| Contexto | Método | Ruta | Segmento | Operación |
 |---|---|---|---|---|
-| IAM | POST | `/authentication/sign-in` | Público | Inicio de sesión: `{ email, password }` → `{ id, name, email, username, role, companyId, token }`. |
-| IAM | POST | `/authentication/sign-up` | Público | Registro: `{ name, email, password, role, companyId, username, registrationToken }`. |
-| IAM | GET / POST / PUT | `/buyer-companies`, `/buyer-companies/{id}` | Público (POST) / BUYER, PROVIDER | Registro, consulta y actualización de empresas compradoras; el POST devuelve el `registrationToken` (vigencia de 24 horas). |
-| IAM | GET / POST / PUT | `/provider-companies`, `/provider-companies/{id}` | Público (POST) / BUYER, PROVIDER | Registro, consulta y actualización de empresas proveedoras. |
-| IAM | GET / PUT | `/users/{id}`, `/users/{id}/profile`, `/users/{id}/password` | Usuario autenticado | Consulta del usuario, actualización del perfil propio y cambio de contraseña. |
 | Catalog | GET / POST / PUT / DELETE | `/provider-products`, `/provider-products/{id}` | BUYER, PROVIDER (escritura: PROVIDER) | Productos de combustible del proveedor. |
 | Catalog | GET / POST / DELETE | `/favorite-providers`, `/favorite-providers/{id}` | BUYER | Proveedores favoritos del comprador. |
 | Catalog | GET / POST / PUT | `/provider-ratings`, `/provider-ratings/{id}` | BUYER | Calificaciones de proveedores. |
@@ -2770,14 +2640,14 @@ Las rutas siguientes corresponden a los endpoints RESTful implementados y operat
 | Inventory | GET / POST | `/inventory-movements`, `/inventory-movements/{id}` | PROVIDER | Movimientos de stock `IN`/`OUT`. |
 | Ordering | GET / POST / PUT / DELETE | `/fuel-requests`, `/fuel-requests/{id}` | BUYER, PROVIDER (creación: BUYER) | Solicitudes de combustible. |
 | Ordering | POST | `/fuel-requests/{id}/approve` | PROVIDER | Aprueba la solicitud, toma el precio del inventario, reserva stock y crea la orden en `ACCEPTED`. |
-| Ordering | GET | `/orders`, `/orders/{id}` | BUYER, PROVIDER | Órdenes de la empresa autenticada. |
+| Ordering | GET | `/orders`, `/orders/{id}` | BUYER, PROVIDER | Órdenes de la empresa consultada. |
 | Ordering | POST | `/orders/{id}/dispatch` | PROVIDER | `{ driverId, vehicleId }`; descuenta el stock reservado y pasa a `DISPATCHED`. |
 | Ordering | POST | `/orders/{id}/receive` | BUYER | Confirma la recepción, libera conductor y vehículo, recarga el equipo y pasa a `PENDING_PAYMENT`. |
 | Ordering | POST | `/orders/{id}/cancel` | PROVIDER | Cancela una orden `ACCEPTED` no despachada y libera el stock reservado. |
-| Equipment | GET / POST / PUT | `/equipment`, `/equipment/{id}` | BUYER | Equipos del comprador. |
+| Equipment | GET / POST / PUT / DELETE | `/equipment`, `/equipment/{id}` | BUYER | Equipos del comprador. |
 | Equipment | GET / POST | `/refill-history`, `/refill-history/{id}` | BUYER | Historial de recargas. |
-| Fulfillment | GET / POST / PUT | `/drivers`, `/drivers/{id}`, `/drivers/provider/{providerId}` | PROVIDER | Conductores. |
-| Fulfillment | GET / POST / PUT | `/vehicles`, `/vehicles/{id}`, `/vehicles/provider/{providerId}`, `/vehicles/provider/{providerId}/available` | PROVIDER | Vehículos cisterna y su disponibilidad. |
+| Fulfillment | GET / POST / PUT / DELETE | `/drivers`, `/drivers/{id}`, `/drivers/provider/{providerId}` | PROVIDER | Conductores. |
+| Fulfillment | GET / POST / PUT / DELETE | `/vehicles`, `/vehicles/{id}`, `/vehicles/provider/{providerId}`, `/vehicles/provider/{providerId}/available` | PROVIDER | Vehículos cisterna y su disponibilidad. |
 | Fulfillment | GET / POST | `/deliveries`, `/deliveries/{id}`, `/deliveries/order/{orderId}`, `/deliveries/{id}/complete` | BUYER, PROVIDER | Consulta, registro y cierre de entregas. |
 | Payment | POST | `/payment-checkout` | BUYER | Checkout atómico: calcula importes e IGV (18 %) en el servidor, marca la orden como `PAID` y genera el comprobante `SIM-INV-{orderId}`. |
 | Payment | GET | `/payments`, `/payments/{id}`, `/payments/order/{orderId}` | BUYER | Historial de pagos. |
@@ -2820,7 +2690,7 @@ Las rutas siguientes corresponden a los endpoints RESTful implementados y operat
 }
 ```
 
-**Operaciones restringidas para proteger el ciclo de vida:** `POST /orders` y `PUT /orders/{id}` responden `400 Bad Request`, porque las órdenes solo se crean al aprobar una solicitud y cambian de estado mediante las acciones anteriores. La creación directa de pagos y comprobantes (`POST /payments`, `POST /invoices`) queda reservada al rol `ADMIN`; el comprador paga únicamente mediante `/payment-checkout`. Los controladores y servicios comprueban que la empresa del usuario autenticado sea la propietaria del recurso consultado o modificado (retornando `403 Forbidden` ante accesos cruzados entre empresas).
+**Operaciones restringidas para proteger el ciclo de vida:** `POST /orders` y `PUT /orders/{id}` responden `400 Bad Request`, porque las órdenes solo se crean al aprobar una solicitud y cambian de estado mediante las acciones anteriores. El comprador registra pagos únicamente mediante el flujo transaccional `/payment-checkout`, evitando registros huérfanos en `payments` o `invoices`.
 
 ---
 
@@ -2836,7 +2706,7 @@ Para garantizar la sostenibilidad operativa y escalabilidad en la nube dentro de
 |---|---|:---:|
 | `fulltank-av2-api` | Web Service Docker en Linux, región Oregon, puerto interno `10000`, runtime .NET 10 Release, health check configurado en `/health`. **URL pública:** `https://fulltank-av2-api-hqhk.onrender.com` | **Live** (Activo) |
 | `fulltank-av2-postgres` | Base de datos relacional PostgreSQL 18 gestionada en Render, base de datos `fulltank_av2`, usuario `fulltank`. Conexión interna cifrada por SSL. | **Available** (Activo) |
-| Variables de Entorno de la API | `ASPNETCORE_ENVIRONMENT=Production`; cadena de conexión a PostgreSQL administrada por la plataforma; secreto JWT criptográfico generado en Render; orígenes CORS autorizados para `https://full-tank-964e2.web.app` y `https://full-tank-964e2.firebaseapp.com`; aplicación automática de migraciones y habilitación de OpenAPI. | **Configurado** |
+| Variables de Entorno de la API | `ASPNETCORE_ENVIRONMENT=Production`; cadena de conexión a PostgreSQL administrada por la plataforma; orígenes CORS autorizados para `https://full-tank-964e2.web.app` y `https://full-tank-964e2.firebaseapp.com`; aplicación automática de migraciones y habilitación de OpenAPI. | **Configurado** |
 
 **Verificación y Evidencias de Despliegue en Producción:**
 
@@ -2861,7 +2731,7 @@ Para garantizar la sostenibilidad operativa y escalabilidad en la nube dentro de
   <p><em>Figura 5.2.3.7.2: Manifiesto de despliegue en producción (deployment.json) en Firebase Hosting — Confirmación de enlace activo con los Web Services en Render.</em></p>
 </div>
 
-**Estado de culminación del despliegue:** Los Web Services RESTful completados del Sprint 3 (17 historias técnicas completas y 7 parciales en los nueve Bounded Contexts) y la base de datos relacional PostgreSQL 18 se encuentran desplegados en Render y sincronizados con el frontend en Firebase Hosting, soportando el flujo central de solicitudes, despachos y facturación en producción (quedando 3 historias técnicas planificadas para el cierre en el Sprint 4).
+**Estado de culminación del despliegue:** Los Web Services RESTful del Sprint 3 (19 historias técnicas en los ocho Bounded Contexts del núcleo operativo: `Catalog`, `Inventory`, `Ordering`, `Equipment`, `Fulfillment`, `Payment`, `Notification` y `Reporting & Analytics`) y la base de datos relacional PostgreSQL 18 se encuentran desplegados en Render y sincronizados con el frontend en Firebase Hosting, soportando el flujo central de solicitudes, despachos y facturación en producción.
 
 ---
 
@@ -2873,7 +2743,7 @@ Distribución de commits en `main` al release `daee12a` (**12 de noviembre de 20
 
 | Integrante | Cuenta | Commits de trabajo | Merges de integración | Total | Áreas |
 |---|---|:---:|:---:|:---:|---|
-| Corvacho Damian, Brayan Alexis | `BralexCD` | 26 | 25 | 51 | Base compartida, IAM, hosting, migración a PostgreSQL 18, MCP DB tools, pruebas y despliegue en Render |
+| Corvacho Damian, Brayan Alexis | `BralexCD` | 26 | 25 | 51 | Base compartida, hosting, migración a PostgreSQL 18, MCP DB tools, pruebas y despliegue en Render |
 | Mantilla Maldonado, Enrique Manuel | `enrique-mantilla` | 19 | 0 | 19 | Catalog, Inventory, Ordering, persistencia, pruebas de órdenes y Render |
 | Huingo Tello, Frank Anthony | `Franz2308` | 17 | 0 | 17 | Equipment, Fulfillment, Notification, pruebas de dominio e imagen Docker |
 | Payano Puchuri, Joan Fabricio | `joanfpp2-ai` | 11 | 0 | 11 | Payment, Reporting & Analytics y pruebas de checkout |
@@ -2910,10 +2780,515 @@ Principales herramientas de comunicación: GitHub (control de versiones e integr
 
 ##### Acciones de mejora y compromisos para el Sprint 4
 
-- Formalizar la integración de cada rama temática del backend mediante Pull Request con revisión por pares en GitHub.
-- Completar las funcionalidades pendientes para el cierre integral del producto: recuperación de contraseña (TS-02 / US-16), cierre de sesión en backend (TS-03 / US-17), eliminación segura de equipos (TS-25), baja de flota y registro de entrega fallida (TS-17 a TS-19) y exportación de reportes en PDF (TS-27 / US-35).
-- Alinear los contratos de pedidos y facturación digital con las mejoras identificadas en las sesiones de validación con usuarios.
-- Ejecutar las sesiones de validación con el segmento de empresas proveedoras e incorporar los hallazgos en la siguiente iteración.
+- Incorporar la capa transversal de gestión de identidad, control de acceso corporativo y seguridad multiempresa en el Sprint 4.
+- Desacoplar la comunicación entre los Bounded Contexts mediante fachadas de aislamiento e integración interna en el Sprint 4.
+- Formalizar la integración de ramas mediante Pull Requests con revisión por pares en GitHub y completar la validación con usuarios.
+
+---
+
+### 5.2.4. Sprint 4
+
+#### 5.2.4.1. Sprint Planning 4
+
+El cuarto sprint se dedicó a incorporar la capa de seguridad e identidad (**IAM**), el desacoplamiento entre contextos mediante **Anti-Corruption Layer (ACL)** y la comunicación asíncrona interna basada en **Eventos de Dominio** sobre la arquitectura modular en ASP.NET Core (.NET 10).
+
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+    <tr align="center" style="background-color: #f2f2f2;">
+        <td><strong>Sprint #</strong></td>
+        <td><strong>Sprint 4</strong></td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center" style="background-color: #eaeaea;"><strong>Sprint Planning Background</strong></td>
+    </tr>
+    <tr align="center">
+        <td><strong>Date</strong></td>
+        <td>2026-11-15</td>
+    </tr>
+    <tr align="center">
+        <td><strong>Time</strong></td>
+        <td>04:00 PM</td>
+    </tr>
+    <tr align="center">
+        <td><strong>Location</strong></td>
+        <td>Google Meet (Sesión virtual de equipo)</td>
+    </tr>
+    <tr align="center">
+        <td><strong>Prepared By</strong></td>
+        <td>Corvacho Damian, Brayan Alexis</td>
+    </tr>
+    <tr align="center">
+        <td><strong>Attendees (to planning meeting)</strong></td>
+        <td>
+          Corvacho Damian, Brayan Alexis — U20231A257<br>
+          Huingo Tello, Frank Anthony — U202319057<br>
+          Mantilla Maldonado, Enrique Manuel — U20231B842
+        </td>
+    </tr>
+    <tr align="center">
+        <td><strong>Sprint 3 Review Summary</strong></td>
+        <td>Se completaron y desplegaron en Render los ocho Bounded Contexts del núcleo operativo de negocio (19 historias técnicas, 46 SP) sobre PostgreSQL 18, conectados en producción con la Web Application en Firebase Hosting. Quedó pendiente incorporar el módulo de identidad y acceso (IAM), los contratos de integración ACL entre contextos y el despacho de eventos de dominio.</td>
+    </tr>
+    <tr align="center">
+        <td><strong>Sprint 3 Retrospective Summary</strong></td>
+        <td>Se acordó aislar en el Sprint 4 las capacidades transversales de seguridad (IAM con BCrypt y JWT), las fachadas ACL entre los nueve Bounded Contexts y el bus interno de eventos de dominio con <code>Cortex.Mediator</code>, respaldados con pruebas automatizadas xUnit de seguridad multiempresa y orquestación.</td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center" style="background-color: #eaeaea;"><strong>Sprint Goal &amp; User Stories</strong></td>
+    </tr>
+    <tr>
+        <td align="center"><strong>Sprint 4 Goal</strong></td>
+        <td>Our focus is on implementing and integrating Identity &amp; Access Management (IAM) with JWT authentication and corporate registration tokens, Anti-Corruption Layer (ACL) facades across all nine Bounded Contexts, and Domain Events via <code>Cortex.Mediator</code> and <code>IEventBus</code>. We believe it delivers secure multi-tenant access control and decoupled cross-context orchestration to fuel buyers and suppliers. This will be confirmed when all IAM endpoints, ACL facades, event handlers, and automated xUnit security/orchestration tests pass in production.</td>
+    </tr>
+    <tr align="center">
+        <td><strong>Sprint 4 Velocity</strong></td>
+        <td>18</td>
+    </tr>
+    <tr align="center">
+        <td><strong>Sum of Story Points</strong></td>
+        <td>18</td>
+    </tr>
+</table>
+
+##### Historias planificadas en el Sprint 4
+
+El Sprint 4 comprende las **8 historias técnicas del Bounded Context IAM** (`18 SP`) definidas en [3.1.2](chapter3.md#312-historias-técnicas), complementadas con las tareas técnicas de arquitectura **ACL**, **Eventos de Dominio** y **Seguridad**:
+
+| Orden | ID | Título | Bounded Context / Capa | Story Points |
+|:---:|:---:|---|---|:---:|
+| 1 | TS-08 | Endpoint: Gestionar empresas solicitantes | IAM | 3 |
+| 2 | TS-09 | Endpoint: Gestionar empresas proveedoras | IAM | 3 |
+| 3 | TS-01 | Endpoint: Login | IAM | 2 |
+| 4 | TS-06 | Endpoint: Registrar usuario | IAM | 3 |
+| 5 | TS-07 | Endpoint: Consultar usuarios | IAM | 2 |
+| 6 | TS-10 | Endpoint: Actualizar perfil de usuario | IAM | 2 |
+| 7 | TS-02 | Endpoint: Recuperar contraseña | IAM | 2 |
+| 8 | TS-03 | Endpoint: Logout | IAM | 1 |
+| — | Technical Support (`ACL-01`) | Contratos e interfaces ACL entre Bounded Contexts | ACL (`*ContextFacade`) | — |
+| — | Technical Support (`EVT-01`, `EVT-02`) | Bus de eventos de dominio y manejadores de órdenes y pagos | Domain Events (`Cortex.Mediator` / `IEventBus`) | — |
+| — | Technical Support (`SEC-01`) | Pruebas xUnit de IAM, seguridad multiempresa y orquestación | xUnit Security & Orchestration | — |
+| **Total** | **8 historias técnicas (+ 4 soportes técnicos)** | — | — | **18 SP** |
+
+---
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+En el Sprint 4 el equipo distribuyó el liderazgo técnico (`L`) y la colaboración (`C`) sobre los seis aspectos propios de la iteración: **IAM**, **ACL Facades**, **Domain Events & EventBus**, **JWT & BCrypt Security**, **xUnit Security & Orchestration Tests** y **Documentation**.
+
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+    <thead>
+        <tr align="center" style="background-color: #f2f2f2;">
+            <th>Team Member<br>(Last Name, First Name)</th>
+            <th>GitHub Username</th>
+            <th>IAM<br>(L/C)</th>
+            <th>ACL Facades<br>(L/C)</th>
+            <th>Domain Events &amp; EventBus<br>(L/C)</th>
+            <th>JWT &amp; BCrypt Security<br>(L/C)</th>
+            <th>xUnit Security &amp; Orchestration<br>(L/C)</th>
+            <th>Documentation<br>(L/C)</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Corvacho Damian, Brayan Alexis</td>
+            <td>BralexCD</td>
+            <td align="center"><strong>L</strong></td>
+            <td align="center"><strong>L</strong></td>
+            <td align="center">C</td>
+            <td align="center"><strong>L</strong></td>
+            <td align="center"><strong>L</strong></td>
+            <td align="center"><strong>L</strong></td>
+        </tr>
+        <tr>
+            <td>Mantilla Maldonado, Enrique Manuel</td>
+            <td>enrique-mantilla</td>
+            <td align="center">C</td>
+            <td align="center"><strong>L</strong></td>
+            <td align="center"><strong>L</strong></td>
+            <td align="center">C</td>
+            <td align="center"><strong>L</strong></td>
+            <td align="center">C</td>
+        </tr>
+        <tr>
+            <td>Huingo Tello, Frank Anthony</td>
+            <td>Franz2308</td>
+            <td align="center">C</td>
+            <td align="center">C</td>
+            <td align="center"><strong>L</strong></td>
+            <td align="center">C</td>
+            <td align="center">C</td>
+            <td align="center"><strong>L</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+---
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El objetivo principal del Sprint 4 es consolidar la autenticación y autorización multiempresa en **IAM**, desacoplar la comunicación entre los nueve Bounded Contexts mediante fachadas **ACL** y habilitar el despacho de **Eventos de Dominio** con `Cortex.Mediator`.
+
+**Tablero del Sprint Backlog:** [FullTank · FuelPoint | Sprint 4 en Trello](https://trello.com/b/Y0aPdhdW/sprint-4) — https://trello.com/b/Y0aPdhdW/sprint-4.
+
+<div align="center">
+  <img src="../assets/chapter-5/trello-sprint-4.png" alt="Tablero de Trello oficial de FullTank para el Sprint 4 con las 12 tarjetas de IAM, ACL y Eventos de Dominio en Hecho" width="850"/>
+  <p><em>Figura 5.2.4.3.1. Tablero de Trello oficial de FullTank para el Sprint 4, mostrando las 8 historias técnicas de IAM y 4 soportes de ACL, Eventos de Dominio y Seguridad completados en «Hecho».</em></p>
+</div>
+
+A continuación se detalla la desagregación de las historias técnicas y soportes arquitectónicos en tareas del Sprint Backlog 4, todas completadas en estado **`Done`**:
+
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+    <tr align="center" style="background-color: #f2f2f2;">
+        <td colspan="2"><strong>Sprint #</strong></td>
+        <td colspan="6"><strong>Sprint 4</strong></td>
+    </tr>
+    <tr align="center" style="background-color: #eaeaea;">
+        <td colspan="2"><strong>User Story</strong></td>
+        <td colspan="6"><strong>Work-Item / Task</strong></td>
+    </tr>
+    <tr align="center" style="background-color: #f9f9f9;">
+        <td><strong>Story Id</strong></td>
+        <td><strong>Story Title</strong></td>
+        <td><strong>Task Id</strong></td>
+        <td><strong>Task Title</strong></td>
+        <td><strong>Task Description</strong></td>
+        <td><strong>Estimation (Hours)</strong></td>
+        <td><strong>Assigned To</strong></td>
+        <td><strong>Status (To-do / In-Process / To-Review / Done)</strong></td>
+    </tr>
+    <tr>
+        <td align="center">TS-08, TS-09</td>
+        <td>Endpoint: Gestionar empresas solicitantes y proveedoras</td>
+        <td align="center">TSK-401</td>
+        <td>Modelo y endpoints de empresas IAM</td>
+        <td>Implementar entidades, repositorios, servicios y controladores REST para empresas compradoras, proveedoras y emisión de <code>registrationToken</code>.</td>
+        <td align="center">6</td>
+        <td>Brayan Corvacho</td>
+        <td align="center">Done</td>
+    </tr>
+    <tr>
+        <td align="center">TS-01, TS-06, TS-07, TS-10</td>
+        <td>Endpoints de login, registro, usuarios y perfil</td>
+        <td align="center">TSK-402</td>
+        <td>Implementación de autenticación IAM</td>
+        <td>Implementar hashing BCrypt, emisión de tokens JWT, registro con <code>registrationToken</code>, sign-in, sign-up y actualización de perfil.</td>
+        <td align="center">8</td>
+        <td>Brayan Corvacho</td>
+        <td align="center">Done</td>
+    </tr>
+    <tr>
+        <td align="center">TS-02</td>
+        <td>Endpoint: Recuperar contraseña</td>
+        <td align="center">TSK-403</td>
+        <td>Recuperación y cambio de contraseña</td>
+        <td>Implementar flujo de recuperación y actualización segura de contraseña en la capa de usuarios IAM.</td>
+        <td align="center">5</td>
+        <td>Brayan Corvacho</td>
+        <td align="center">Done</td>
+    </tr>
+    <tr>
+        <td align="center">TS-03</td>
+        <td>Endpoint: Logout</td>
+        <td align="center">TSK-404</td>
+        <td>Cierre de sesión en capa JWT</td>
+        <td>Implementar cierre de sesión y limpieza de contexto autenticado entre frontend y capa IAM.</td>
+        <td align="center">4</td>
+        <td>Brayan Corvacho</td>
+        <td align="center">Done</td>
+    </tr>
+    <tr>
+        <td align="center">Technical Support (<code>ACL-01</code>)</td>
+        <td>Capa Anti-Corruption Layer (ACL)</td>
+        <td align="center">TSK-405</td>
+        <td>Contratos e interfaces ACL entre contextos</td>
+        <td>Implementar las 7 fachadas ACL (<code>IIamContextFacade</code>, <code>ICatalogContextFacade</code>, <code>IInventoryContextFacade</code>, <code>IEquipmentContextFacade</code>, <code>IOrderingContextFacade</code>, <code>IFulfillmentContextFacade</code>, <code>INotificationContextFacade</code>).</td>
+        <td align="center">6</td>
+        <td>Brayan Corvacho, Enrique Mantilla</td>
+        <td align="center">Done</td>
+    </tr>
+    <tr>
+        <td align="center">Technical Support (<code>EVT-01</code>)</td>
+        <td>Infraestructura de Eventos de Dominio</td>
+        <td align="center">TSK-406</td>
+        <td>Bus interno con Cortex.Mediator e IEventBus</td>
+        <td>Implementar <code>IEvent</code>, <code>EventBus</code>, <code>IEventHandler</code> y registro de manejadores mediante <code>Cortex.Mediator</code> en la capa <code>Shared</code>.</td>
+        <td align="center">5</td>
+        <td>Enrique Mantilla, Frank Huingo</td>
+        <td align="center">Done</td>
+    </tr>
+    <tr>
+        <td align="center">Technical Support (<code>EVT-02</code>)</td>
+        <td>Eventos de flujo de órdenes y pagos</td>
+        <td align="center">TSK-407</td>
+        <td>Manejadores de eventos de dominio</td>
+        <td>Implementar <code>RequestApprovedEvent</code>, <code>OrderDispatchedEvent</code>, <code>OrderReceivedEvent</code>, <code>OrderCancelledEvent</code> (<code>OrderWorkflowEventHandler</code>) y <code>PaymentCompletedEvent</code> (<code>PaymentCompletedEventHandler</code>).</td>
+        <td align="center">6</td>
+        <td>Enrique Mantilla, Brayan Corvacho</td>
+        <td align="center">Done</td>
+    </tr>
+    <tr>
+        <td align="center">TS-06 (<code>SEC-01</code>)</td>
+        <td>Endpoint: Registrar usuario</td>
+        <td align="center">TSK-408</td>
+        <td>Pruebas xUnit de registro IAM</td>
+        <td>Implementar pruebas unitarias (<code>IamRegistrationTests</code>) para registro con token corporativo y validación de propiedad de empresas.</td>
+        <td align="center">4</td>
+        <td>Brayan Corvacho</td>
+        <td align="center">Done</td>
+    </tr>
+    <tr>
+        <td align="center">Technical Support (<code>SEC-01</code>)</td>
+        <td>Seguridad multiempresa y configuración</td>
+        <td align="center">TSK-409</td>
+        <td>Pruebas xUnit de aislamiento y config</td>
+        <td>Implementar pruebas de denegación de acceso entre empresas (<code>403 Forbidden</code>) y rechazo de secretos JWT inseguros en producción.</td>
+        <td align="center">5</td>
+        <td>Brayan Corvacho</td>
+        <td align="center">Done</td>
+    </tr>
+    <tr>
+        <td align="center">Technical Support (<code>SEC-01</code>)</td>
+        <td>Orquestación ACL y eventos</td>
+        <td align="center">TSK-410</td>
+        <td>Pruebas xUnit de orquestación con ACL e IEventBus</td>
+        <td>Implementar pruebas automatizadas (<code>OrderWorkflowOrchestrationTests</code>) verificando llamadas a fachadas ACL y publicación en <code>IEventBus</code>.</td>
+        <td align="center">5</td>
+        <td>Enrique Mantilla, Frank Huingo</td>
+        <td align="center">Done</td>
+    </tr>
+    <tr>
+        <td colspan="5" align="right"><strong>Total Estimated Hours (Sprint 4)</strong></td>
+        <td align="center"><strong>54</strong></td>
+        <td colspan="2"></td>
+    </tr>
+</table>
+
+**Resumen de avance del Sprint 4:** 8 historias técnicas de IAM (**18 SP**) y 4 soportes arquitectónicos de ACL, Eventos de Dominio y Seguridad completados al 100 % en estado *Done* (**54 horas estimadas**).
+
+---
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Los commits correspondientes a **Eventos de Dominio**, **contratos ACL**, **Bounded Context IAM** y **pruebas de seguridad y orquestación** se registran en [Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend:
+
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+    <thead>
+        <tr align="center" style="background-color: #f2f2f2;">
+            <th>Repository</th>
+            <th>Branch</th>
+            <th>Commit Id</th>
+            <th>Commit Message</th>
+            <th>Commit Message Body</th>
+            <th>Commited on (Date)</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
+            <td>chore/project-setup</td>
+            <td>556c036</td>
+            <td>feat(shared): dispatch domain events</td>
+            <td>Implementación del bus interno <code>EventBus</code> e interfaces <code>IEvent</code> / <code>IEventHandler</code> con <code>Cortex.Mediator</code>.</td>
+            <td>2026-10-12</td>
+        </tr>
+        <tr>
+            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
+            <td>chore/project-setup</td>
+            <td>163efdd</td>
+            <td>feat(companies): model buyers, suppliers and account owners</td>
+            <td>Modelado de empresas compradoras, proveedoras y propietarios de cuenta en IAM.</td>
+            <td>2026-10-13</td>
+        </tr>
+        <tr>
+            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
+            <td>chore/project-setup</td>
+            <td>57375e2</td>
+            <td>feat(shared): define contracts between modules</td>
+            <td>Contratos e interfaces ACL (<code>*ContextFacade</code>) entre los Bounded Contexts del sistema.</td>
+            <td>2026-10-13</td>
+        </tr>
+        <tr>
+            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
+            <td>feat/payments</td>
+            <td>7e19e95</td>
+            <td>feat(payment): complete simulated checkout and issue receipts</td>
+            <td>Publicación de <code>PaymentCompletedEvent</code> y manejador <code>PaymentCompletedEventHandler</code>.</td>
+            <td>2026-10-26</td>
+        </tr>
+        <tr>
+            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
+            <td>feat/accounts</td>
+            <td>b040146</td>
+            <td>feat(iam): secure account access with BCrypt and JWT</td>
+            <td>Autenticación con hashing BCrypt y generación/validación de tokens JWT.</td>
+            <td>2026-11-02</td>
+        </tr>
+        <tr>
+            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
+            <td>feat/accounts</td>
+            <td>01696ec</td>
+            <td>feat(iam): expose sign-in, sign-up and profile endpoints</td>
+            <td>Endpoints RESTful de autenticación, registro con <code>registrationToken</code> y perfiles.</td>
+            <td>2026-11-02</td>
+        </tr>
+        <tr>
+            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
+            <td>test/registration</td>
+            <td>61c128c</td>
+            <td>test(iam): verify registration and company ownership</td>
+            <td>Pruebas xUnit de registro corporativo y validación de propiedad en IAM.</td>
+            <td>2026-11-05</td>
+        </tr>
+        <tr>
+            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
+            <td>test/order-workflow</td>
+            <td>ffc5804</td>
+            <td>test(orders): cover approval, dispatch and receipt</td>
+            <td>Pruebas xUnit de orquestación con fachadas ACL y publicación de eventos en <code>IEventBus</code>.</td>
+            <td>2026-11-05</td>
+        </tr>
+        <tr>
+            <td>1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend</td>
+            <td>test/registration</td>
+            <td>ff11306</td>
+            <td>test(security): reject access across company boundaries</td>
+            <td>Pruebas xUnit de aislamiento y denegación de acceso entre empresas (<code>403 Forbidden</code>).</td>
+            <td>2026-11-05</td>
+        </tr>
+    </tbody>
+</table>
+
+---
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+> **Grabación de Sustentación y Recorrido del Sprint 4 (TB2):**
+> [Ver exposición TB2 en YouTube](https://youtu.be/3ZHlZ--Qb80) — https://youtu.be/3ZHlZ--Qb80 — *(Duración: **05:48**)*.
+
+Se verificó la ejecución integrada de autenticación JWT, control de acceso multiempresa, aislamiento mediante fachadas ACL y reacción mediante eventos de dominio (`89/89` pruebas totales aprobadas en `dotnet test full-tank-platform.sln`):
+
+1. **Autenticación JWT y registro corporativo (IAM):** emisión y validación de tokens Bearer JWT mediante `POST /api/v1/authentication/sign-in` y alta de usuarios vinculada a empresa mediante `registrationToken`.
+2. **Aislamiento multiempresa:** comprobación de respuestas `403 Forbidden` cuando un usuario intenta consultar o modificar recursos pertenecientes a otra empresa.
+3. **Orquestación ACL y Eventos de Dominio:** publicación de `RequestApprovedEvent`, `OrderDispatchedEvent`, `OrderReceivedEvent`, `OrderCancelledEvent` y `PaymentCompletedEvent` a través de `IEventBus` (`Cortex.Mediator`), sincronizando notificaciones, flota, inventario y recarga de equipos mediante las 7 fachadas ACL.
+
+<div align="center">
+  <img src="../assets/chapter-5/ejecucion-sprint-4/inicio-de-sesion.png" alt="Pantalla de inicio de sesión de FullTank en Firebase Hosting." width="850"/>
+  <p><em>Figura 5.2.4.5.1. Pantalla de inicio de sesión de FullTank integrada con autenticación JWT (IAM).</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/ejecucion-sprint-4/swagger-signin-jwt-200.png" alt="Respuesta HTTP 200 de POST /api/v1/authentication/sign-in en producción con token JWT emitido" width="850"/>
+  <p><em>Figura 5.2.4.5.2. Ejecución en vivo de <code>POST /api/v1/authentication/sign-in</code> sobre la API en producción (Render) devolviendo código <code>200</code> y el token JWT firmado para el rol <code>BUYER</code>.</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/ejecucion-sprint-4/dotnet-test-89.png" alt="Resumen de ejecución de pruebas automatizadas dotnet test full-tank-platform.sln mostrando 89 pruebas aprobadas y 0 errores" width="750"/>
+  <p><em>Figura 5.2.4.5.3. Resultado de ejecución de la suite completa en <code>dotnet test full-tank-platform.sln</code> (<code>total: 89; con errores: 0; correcto: 89; omitido: 0</code>), validando IAM, aislamiento multiempresa, fachadas ACL y eventos de dominio.</em></p>
+</div>
+
+---
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+En la especificación OpenAPI / Swagger UI (`https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html`), los endpoints protegidos requieren el encabezado `Authorization: Bearer <token>` obtenido tras autenticarse mediante `POST /api/v1/authentication/sign-in`.
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-authorize-jwt.png" alt="Cabecera de Swagger UI FullTank API v1 en Render con botón Authorize JWT" width="850"/>
+  <p><em>Figura 5.2.4.6.1: Documentación Swagger UI en producción (Render) — Cabecera <code>FullTank API v1</code> con botón de autenticación Bearer JWT (<code>Authorize</code>).</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-iam-auth-buyers.png" alt="Documentación Swagger UI en Render mostrando endpoints de Authentication y BuyerCompanies (IAM)" width="850"/>
+  <p><em>Figura 5.2.4.6.2: Documentación Swagger UI en producción (Render) — Endpoints de <code>Authentication</code> (<code>sign-in</code>, <code>sign-up</code>) y gestión de empresas compradoras (<code>BuyerCompanies</code>).</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-authentication-signin-schema.png" alt="Contrato OpenAPI de POST /api/v1/authentication/sign-in con esquema de petición y respuestas JWT 200 y 401" width="850"/>
+  <p><em>Figura 5.2.4.6.3: Especificación OpenAPI del endpoint <code>POST /api/v1/authentication/sign-in</code> mostrando cuerpo de petición y contrato de respuesta JWT (<code>200</code> / <code>401</code>).</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-iam-providers.png" alt="Documentación Swagger UI en Render mostrando endpoints de ProviderCompanies (IAM)" width="850"/>
+  <p><em>Figura 5.2.4.6.4: Documentación Swagger UI en producción (Render) — Endpoints de registro y gestión de empresas proveedoras (<code>ProviderCompanies</code>).</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-iam-users.png" alt="Documentación Swagger UI en Render mostrando endpoints de Users (IAM)" width="850"/>
+  <p><em>Figura 5.2.4.6.5: Documentación Swagger UI en producción (Render) — Endpoints de consulta de usuarios, perfil y cambio de contraseña (<code>Users</code>).</em></p>
+</div>
+
+**Endpoints RESTful de IAM (`/api/v1`):**
+
+| Contexto | Método | Ruta | Rol | Operación |
+|---|---|---|---|---|
+| IAM | POST | `/authentication/sign-in` | Público | Inicio de sesión: `{ email, password }` → `{ id, name, email, username, role, companyId, token }`. |
+| IAM | POST | `/authentication/sign-up` | Público | Registro: `{ name, email, password, role, companyId, username, registrationToken }`. |
+| IAM | GET / POST / PUT | `/buyer-companies`, `/buyer-companies/{id}` | Público (POST) / BUYER, PROVIDER | Registro, consulta y actualización de empresas compradoras; el POST devuelve el `registrationToken` (vigencia de 24 horas). |
+| IAM | GET / POST / PUT | `/provider-companies`, `/provider-companies/{id}` | Público (POST) / BUYER, PROVIDER | Registro, consulta y actualización de empresas proveedoras. |
+| IAM | GET / PUT | `/users/{id}`, `/users/{id}/profile`, `/users/{id}/password` | Usuario autenticado | Consulta del usuario, actualización del perfil propio y cambio de contraseña. |
+
+**Reglas de autorización transversales:** la creación directa de pagos y comprobantes (`POST /payments`, `POST /invoices`) queda restringida al rol `ADMIN`, y todos los controladores validan que la empresa del usuario autenticado coincida con la propietaria del recurso (retornando `403 Forbidden` ante accesos cruzados).
+
+**Contratos ACL y Eventos de Dominio registrados en `Program.cs`:**
+
+| Componente | Tipo | Implementación | Responsabilidad |
+|---|---|---|---|
+| `IIamContextFacade` | ACL Facade | `IamContextFacade` | Exposición de consultas de usuarios y empresas hacia otros contextos. |
+| `ICatalogContextFacade` | ACL Facade | `CatalogContextFacade` | Consulta de productos y proveedores favoritos sin acoplamiento directo. |
+| `IInventoryContextFacade` | ACL Facade | `InventoryContextFacade` | Verificación de precios, reserva y descuento atómico de stock desde Ordering. |
+| `IEquipmentContextFacade` | ACL Facade | `EquipmentContextFacade` | Registro de recarga automática de combustible al confirmar recepción. |
+| `IOrderingContextFacade` | ACL Facade | `OrderingContextFacade` | Consulta de estado de órdenes desde Payment y Reporting. |
+| `IFulfillmentContextFacade` | ACL Facade | `FulfillmentContextFacade` | Asignación y liberación de conductores, cisternas y entregas. |
+| `INotificationContextFacade` | ACL Facade | `NotificationContextFacade` | Creación de alertas operativas ante cambios de estado y pagos. |
+| `IEventBus` / `IEventHandler` | Domain Events | `EventBus` (`Cortex.Mediator`), `OrderWorkflowEventHandler`, `PaymentCompletedEventHandler` | Despacho y manejo de `RequestApprovedEvent`, `OrderDispatchedEvent`, `OrderReceivedEvent`, `OrderCancelledEvent` y `PaymentCompletedEvent`. |
+
+---
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Las capacidades de **IAM**, **ACL** y **Eventos de Dominio** operan en producción sobre el servicio `fulltank-av2-api-hqhk` en **Render** (`https://fulltank-av2-api-hqhk.onrender.com`) con clave criptográfica JWT configurada en variables de entorno seguras de la plataforma y persistencia en **PostgreSQL 18** (`fulltank-av2-postgres-hqhk`), conectadas de forma continua con el módulo `iam` del frontend en **Firebase Hosting** (`https://full-tank-964e2.web.app/iam/login`).
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/render-dashboard-sprint4.png" alt="Panel del proyecto fulltank-av2 en Render mostrando fulltank-av2-api-hqhk en estado Deployed y fulltank-av2-postgres-hqhk Available" width="850"/>
+  <p><em>Figura 5.2.4.7.1: Panel de Render (proyecto <code>fulltank-av2</code>, entorno <code>av2</code>) con el Web Service Docker <code>fulltank-av2-api-hqhk</code> en estado <code>Deployed</code> y la base <code>fulltank-av2-postgres-hqhk</code> (PostgreSQL 18) en estado <code>Available</code> en Oregon.</em></p>
+</div>
+
+---
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+En el Sprint 4 se consolidó la separación arquitectónica entre el núcleo de dominio y la infraestructura transversal de seguridad IAM, fachadas ACL y Eventos de Dominio, garantizando trazabilidad entre los tableros de Trello ([Sprint 3](https://trello.com/b/CBQSmZA1/sprint-3) — https://trello.com/b/CBQSmZA1/sprint-3 y [Sprint 4](https://trello.com/b/Y0aPdhdW/sprint-4) — https://trello.com/b/Y0aPdhdW/sprint-4), la suite de 89 pruebas automatizadas en xUnit y el despliegue productivo en Render.
+
+##### Insights
+
+El análisis mensual en [Pulse de Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/pulse/monthly) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/pulse/monthly (ventana del **30 de octubre al 30 de noviembre de 2026**) registra **24 commits** directos en `main` (sin contar merges) realizados por **4 autores**, con **446 archivos modificados** (**31,828 adiciones** y **5 eliminaciones**), reflejando la integración del cierre arquitectónico y despliegue productivo hacia el Trabajo Final (TB2).
+
+<div align="center">
+  <img src="../assets/chapter-5/insights-4.png" alt="Actividad mensual del repositorio Full_Tank_Backend en GitHub Pulse (30 de octubre al 30 de noviembre de 2026)." width="850"/>
+  <p><em>Figura 5.2.4.8.1. Actividad mensual del repositorio Full_Tank_Backend en GitHub Pulse (30 de octubre al 30 de noviembre de 2026).</em></p>
+</div>
+
+##### Contributors
+
+El gráfico [Contributors de Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/graphs/contributors) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/graphs/contributors detalla los commits directos por cuenta en `main` (excluyendo merges): `BralexCD` (26 commits), `enrique-mantilla` (19 commits), `Franz2308` (17 commits) y `joanfpp2-ai` (11 commits), manteniendo trazabilidad sobre cada módulo integrado hasta la etapa final.
+
+<div align="center">
+  <img src="../assets/chapter-5/contributors-4.jpg" alt="Gráfico de contribuciones en la rama main del repositorio Full_Tank_Backend." width="850"/>
+  <p><em>Figura 5.2.4.8.2. Gráfico de contribuciones en la rama main del repositorio Full_Tank_Backend.</em></p>
+</div>
+
+##### Network graph
+
+El [Network Graph de Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/network) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend/network muestra la convergencia del tramo final de ramas (`test/configuration`, `test/container`, `docs/backend`, `chore/db-tools`, `feat/postgresql` y `release/postgresql`) hacia `develop` y `main`.
+
+<div align="center">
+  <img src="../assets/chapter-5/network-4.png" alt="Tramo final del grafo de ramas y merges del repositorio Full_Tank_Backend en main y develop." width="850"/>
+  <p><em>Figura 5.2.4.8.3. Tramo final del grafo de ramas y merges del repositorio Full_Tank_Backend en main y develop.</em></p>
+</div>
+
+##### Conclusiones de colaboración y cierre del Sprint 4
+
+- Se cerró el seguimiento de tableros e incidencias con el 100% de las historias de usuario y tareas técnicas de los Sprints 1 al 4 en estado **Done**.
+- Se integró la primera sesión de validación presencial con el segmento proveedor (`P-E1` en [5.3.2](#532-registro-de-entrevistas)) y la evaluación heurística ampliada ([5.3.3](#533-evaluaciones-según-heurísticas)) para el cierre documental del Trabajo Final (TB2).
 
 ---
 
@@ -2963,8 +3338,6 @@ Las entrevistas de validación se realizan con **3 a 5 representantes por segmen
 1. **Meta 1 (Continuidad operativa de maquinaria):** identificar unidades con bajo nivel de combustible y gestionar su reabastecimiento con un proveedor compatible.
 2. **Meta 2 (Trazabilidad y control de entrega):** verificar el estado de los pedidos activos y las notificaciones operativas sin recurrir a llamadas telefónicas ni mensajería externa.
 3. **Meta 3 (Control financiero y auditoría):** completar el pago de una orden, obtener su comprobante digital y consultar el gasto mensual por equipo.
-
-> *Observación metodológica:* en la primera sesión (E1) el entrevistador brindó orientación puntual cuando el participante se bloqueó al elegir la cuenta de acceso y al validar la capacidad restante del equipo; ambos momentos se registraron como hallazgos de usabilidad (#6 y #7) y refuerzan la directriz para el Sprint 4 de presentar únicamente las metas de negocio sin indicaciones específicas de interfaz.
 
 **Segmento 1: Empresas solicitantes de combustible**
 
@@ -3027,32 +3400,61 @@ Las entrevistas de validación se realizan con **3 a 5 representantes por segmen
 
 **Segmento 2: Empresas proveedoras de combustible**
 
-Las sesiones de validación guiada con representantes del segmento de empresas proveedoras de combustible han sido programadas para la siguiente iteración (Sprint 4), tras completar la validación inicial con el segmento comprador en producción.
+**Protocolo y metas de usuario evaluadas (Segmento 2 — *User Persona* [Andrea López Castillo](chapter2.md#231-user-personas)):**
+1. **Meta 1 (Control de inventario y oferta):** revisar el stock físico y disponible por producto y registrar o actualizar precios y productos con validaciones consistentes.
+2. **Meta 2 (Gestión centralizada de pedidos y despacho):** revisar las solicitudes entrantes, dar seguimiento a las órdenes activas y completar el flujo hasta la asignación de vehículos cisterna y conductores en Fulfillment.
+3. **Meta 3 (Trazabilidad, alertas y analítica comercial):** supervisar las notificaciones operativas, los reportes analíticos y el historial auditable de cada pedido sin depender de coordinaciones manuales dispersas.
+
+- Entrevista 1:
+
+| Campo | Detalle |
+|---|---|
+| **Nombre entrevistado** | Samuel Roca Rey |
+| **Edad** | 48 |
+| **Distrito** | Chorrillos, Lima |
+| **Cargo y empresa** | Supervisor de logística y operaciones en una empresa proveedora de combustible. |
+| **Fecha** | 30 de noviembre de 2026 |
+| **Modalidad** | Presencial (recorrido de la plataforma y entrevista posterior) |
+| **Aplicación evaluada** | Web Application publicada en Firebase Hosting ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/iam/login) — https://full-tank-964e2.web.app/iam/login), cuenta operativa de proveedor |
+| **Inicio del video** | 00:00 |
+| **Fin del video** | 4:39 |
+| **Link del video** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b842_upc_edu_pe/IQANvN49OKGYTokUUqzcZK4JAYtyPOGRvg_zagq3hdUnm9c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pxgSMd |
+| **Foto entrevista** | <img src="../assets/chapter-5/validacion/entrevista-samuel-roca-rey.png" alt="Captura de la entrevista de validación presencial con Samuel Roca Rey" width="300"/> |
+| **Tareas realizadas** | 1) Iniciar sesión con la cuenta de proveedor. 2) Identificar en el dashboard los pedidos en curso y las ventas del mes. 3) Revisar el inventario de productos. 4) Revisar el flujo y las validaciones para agregar nuevos productos. 5) Revisar las órdenes y los pedidos pendientes en Ordering. 6) Completar una orden. 7) Revisar los vehículos y conductores en Fulfillment. 8) Consultar los reportes, analíticas y notificaciones. |
+| **Puntuación de facilidad de uso** | 8 de 10 |
+| **Resumen** | <p>Samuel evaluó la plataforma desde la perspectiva de supervisión logística de una empresa proveedora de combustible. Primero revisó el dashboard, donde consultó el resumen de las órdenes activas y los productos con mayor porcentaje de ventas en el mes. Luego exploró el módulo de inventario para visualizar el catálogo de la empresa, conocer el registro de nuevos productos y verificar las validaciones aplicadas al añadir un producto. En el módulo de Ordering examinó las órdenes activas y el flujo operativo hasta completar una orden; asimismo, en Fulfillment revisó la gestión de conductores y vehículos encargados de los envíos, junto con la opción para añadir nuevos registros, además de la vista de analíticas, reportes y notificaciones. Al finalizar respondió la entrevista de validación, donde señaló que la aplicación web cumple adecuadamente con las funciones principales, aunque comentó que necesitaría más tiempo para familiarizarse con todas las herramientas y probarla en la operación real de su empresa; en líneas generales, se mostró optimista frente a la propuesta de la plataforma y señaló como mejoras prioritarias mayor claridad en la vista de órdenes (por un autocompletado que genera confusión), evidencias de rigurosidad técnica para respaldar la adopción por proveedores y trazabilidad auditable no negociable en los pedidos.</p> |
+
+
+
 
 **Síntesis de hallazgos**
 
-La tabla se actualiza a medida que se registran nuevas entrevistas. La frecuencia indica cuántos entrevistados mencionaron u ocasionaron el hallazgo; el número entre paréntesis es el minuto del video de la Entrevista 1 del Segmento 1.
+La tabla se actualiza a medida que se registran nuevas entrevistas. La frecuencia indica cuántos entrevistados mencionaron u ocasionaron el hallazgo; la referencia entre paréntesis indica la entrevista y el minuto del video (`E1`, `E2`, `E3` para el Segmento 1; `P-E1` para el Segmento 2).
 
-| # | Hallazgo | Segmento | Frecuencia | Historia o artefacto afectado | Acción propuesta para el Sprint 4 |
+| # | Hallazgo | Segmento | Frecuencia | Historia o artefacto afectado | Acción propuesta |
 |:---:|---|---|:---:|---|---|
 | 1 | El estado del pedido solo muestra «Pendiente»; no indica si el despacho salió ni cuándo llegará (E1: 06:39; E2: 08:15). Es la condición que haría abandonar la aplicación. | Solicitante | 2 | US-06, US-43, US-12 | Mostrar la línea de tiempo de estados con fecha y hora de cada cambio y la hora estimada de llegada; evaluar el seguimiento de la ubicación del despacho para TB2. |
-| 2 | El pago recién realizado no aparece en el historial de pagos ni su factura (11:17, 13:46). | Solicitante | 1 | US-08, TS-21 | Actualizar el historial con el pago y el comprobante apenas termina el checkout, usando los datos persistidos por la API. |
-| 3 | La factura descargada en PDF ocupa dos hojas (10:41). | Solicitante | 1 | US-08 | Ajustar el formato de impresión del comprobante a una sola hoja. |
+| 2 | El pago recién realizado no aparece en el historial de pagos ni su factura (E1: 11:17, 13:46). | Solicitante | 1 | US-08, TS-21 | Actualizar el historial con el pago y el comprobante apenas termina el checkout, usando los datos persistidos por la API. |
+| 3 | La factura descargada en PDF ocupa dos hojas (E1: 10:41). | Solicitante | 1 | US-08 | Ajustar el formato de impresión del comprobante a una sola hoja. |
 | 4 | El reporte de gasto no se puede imprimir ni exportar; se requiere en físico o en formato Excel/CSV para conciliación contable (E1: 12:45; E2: 15:10). | Solicitante | 2 | US-35, TS-27 | Implementar la exportación del reporte a PDF con sus gráficos y descarga de data tabulada en CSV/Excel. |
 | 5 | Hay textos en inglés cuando la interfaz está en español (E1: 14:12; E2: 06:10). | Solicitante | 2 | US-39 | Completar las traducciones de i18n en las vistas afectadas. |
-| 6 | El mensaje de cantidad mayor a la capacidad restante se entendió solo tras la explicación del entrevistador (05:51). | Solicitante | 1 | US-05 | Mostrar la capacidad restante junto al campo de cantidad y ofrecer completar el tanque con un clic. |
-| 7 | No quedó claro qué cuenta seleccionar ni qué credencial utilizar al iniciar sesión (02:29). | Solicitante | 1 | US-15 | Presentar los perfiles de acceso rápido con botones dedicados por segmento. |
-| 8 | Consultó si es posible guardar el método de pago para compras recurrentes (08:33). | Solicitante | 1 | US-08 | Evaluar almacenamiento seguro de métodos de pago en futuras iteraciones del módulo Payment. |
+| 6 | El mensaje de cantidad mayor a la capacidad restante se entendió solo tras la explicación del entrevistador (E1: 05:51). | Solicitante | 1 | US-05 | Mostrar la capacidad restante junto al campo de cantidad y ofrecer completar el tanque con un clic. |
+| 7 | No quedó claro qué cuenta seleccionar ni qué credencial utilizar al iniciar sesión (E1: 02:29). | Solicitante | 1 | US-15 | Presentar los perfiles de acceso rápido con botones dedicados por segmento. |
+| 8 | Consultó si es posible guardar el método de pago para compras recurrentes (E1: 08:33). | Solicitante | 1 | US-08 | Evaluar almacenamiento seguro de métodos de pago en futuras iteraciones del módulo Payment. |
 | 9 | En flotas extensas de transporte, la selección de equipos requiere filtros por sede operativa o placa vehicular para agilizar la asignación en compras masivas (E2: 04:30). | Solicitante | 1 | US-05, US-23 | Incorporar filtros por placa/sede y buscador predictivo en el selector de equipos y maquinaria. |
 | 10 | En el catálogo con varias distribuidoras, no se destaca visualmente cuál proveedor ofrece la entrega más rápida (E3: 03:51). | Solicitante | 1 | US-05 | Mostrar tiempo estimado de entrega (SLA) y una etiqueta visual de «Entrega más rápida» en las tarjetas del catálogo. |
 | 11 | El detalle del pedido muestra el nombre del chofer y la placa del cisterna, pero carece de un botón con el teléfono directo del conductor para coordinar el ingreso a obra (E3: 04:45). | Solicitante | 1 | US-26, US-45, US-49 | Incluir el número telefónico del conductor asignado con botón de contacto directo en el detalle del despacho. |
 | 12 | Falta una alerta prioritaria diferenciada cuando el proveedor no tiene stock o cancela el pedido, condición crítica para reasignar proveedor sin parar la maquinaria (E3: 07:31). | Solicitante | 1 | US-29, US-12 | Destacar las alertas de rechazo, cancelación o quiebre de stock con alta prioridad y acceso rápido a proveedores alternativos. |
+| 13 | Falta una mayor claridad en la vista de órdenes del proveedor, ya que el autocompletado a veces resulta confuso (P-E1: 00:44). | Proveedores | 1 | US-10, US-28 | Rediseñar la vista de órdenes con etiquetas y filtros claros, y sustituir el autocompletado ambiguo por un buscador con resultados explícitos y selección unívoca. |
+| 14 | Faltan pruebas y evidencias visibles de rigurosidad técnica y operativa para dar confianza comercial a los proveedores (P-E1: 01:50). | Proveedores | 1 | US-10, US-11 | Elaborar y documentar un plan de pruebas funcionales, de seguridad y de concurrencia, incorporando trazas de verificación visibles que respalden la confiabilidad ante las empresas proveedoras. |
+| 15 | Se necesita una mayor trazabilidad auditable en los pedidos, señalada como requisito no negociable por el segmento proveedor (P-E1: 03:30). | Proveedores | 1 | US-06, US-12 | Implementar una línea de tiempo de auditoría por pedido con fecha, hora, estado y usuario responsable de cada cambio, visible en el detalle y exportable. |
 
-**Aspectos validados positivamente:** las notificaciones en tiempo real (función más valorada para certeza de aprobación y ruta), el monitoreo visual de niveles en Equipment para evitar trabajo en reserva, el filtro del catálogo por compatibilidad y precios unitarios transparentes, el límite de compra según capacidad del tanque, el archivo digital de comprobantes frente al deterioro/pérdida de váuchers físicos, el reporte analítico consultable por supervisores sin correos manuales y la facilidad general de uso (calificación promedio de 8.17/10 entre los tres compradores entrevistados).
+
+**Aspectos validados positivamente:** en el Segmento 1 (`8.17/10` promedio entre los tres compradores), las notificaciones en tiempo real (función más valorada para certeza de aprobación y ruta), el monitoreo visual de niveles en Equipment para evitar trabajo en reserva, el filtro del catálogo por compatibilidad y precios unitarios transparentes, el límite de compra según capacidad del tanque, el archivo digital de comprobantes frente al deterioro o pérdida de váuchers físicos y el reporte analítico consultable por supervisores sin correos manuales; en el Segmento 2 (`8.0/10` en `P-E1`), la vista consolidada de órdenes activas y ventas mensuales en el dashboard, las validaciones en el registro de inventario, la secuencia integral desde la gestión de órdenes hasta Fulfillment y la disponibilidad de analíticas, reportes y notificaciones (calificación global promedio de **8.13/10** entre los cuatro participantes entrevistados hasta la fecha).
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-La evaluación de experiencia de usuario se ejecutó aplicando las **10 heurísticas de usabilidad de Jakob Nielsen**, principios de **Diseño Inclusivo** y criterios de **Arquitectura de Información** sobre los recorridos de la Web Application ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/) — https://full-tank-964e2.web.app/) con base en las sesiones de validación del Segmento 1 (`Daniel Angelo Siqueiros Cruz`, `Carlos Gutierrez` y `Alessandro Gonzales`).
+La evaluación de experiencia de usuario se ejecutó aplicando las **10 heurísticas de usabilidad de Jakob Nielsen**, principios de **Diseño Inclusivo** y criterios de **Arquitectura de Información** sobre los recorridos de la Web Application ([full-tank-964e2.web.app](https://full-tank-964e2.web.app/) — https://full-tank-964e2.web.app/) con base en las tres sesiones de validación del Segmento 1 (`Daniel Angelo Siqueiros Cruz`, `Carlos Gutierrez` y `Alessandro Gonzales`) y la primera sesión del Segmento 2 (`Samuel Roca Rey`, `P-E1`). Las sesiones complementarias del segmento Proveedor (hasta completar de 3 a 5 entrevistas por segmento en TB2) ampliarán esta auditoría en el cierre final.
 
 | Campo | Detalle |
 |---|---|
@@ -3060,24 +3462,22 @@ La evaluación de experiencia de usuario se ejecutó aplicando las **10 heuríst
 | **Curso** | 1ASI0730 Aplicaciones Web |
 | **Sección** | 16129 |
 | **Profesor** | Sánchez Seña, Alberto Wilmer |
-| **Auditor** | Equipo FuelPoint — Frank Anthony Huingo Tello, Brayan Alexis Corvacho Damian, Enrique Manuel Mantilla Maldonado y Joan Fabricio Payano Puchuri |
-| **Cliente(s)** | Daniel Angelo Siqueiros Cruz, Carlos Gutierrez y Alessandro Gonzales |
+| **Auditor** | Equipo FuelPoint — Frank Anthony Huingo Tello, Brayan Alexis Corvacho Damian y Enrique Manuel Mantilla Maldonado |
+| **Cliente(s)** | Segmento 1 (Solicitantes): Daniel Angelo Siqueiros Cruz, Carlos Gutierrez y Alessandro Gonzales; Segmento 2 (Proveedores): Samuel Roca Rey |
 | **Site o App a evaluar** | FullTank Web Application ([https://full-tank-964e2.web.app/](https://full-tank-964e2.web.app/)) |
 
 **Tareas a evaluar**
 
-El alcance de esta evaluación comprende la revisión de las siguientes tareas:
+El alcance actual de esta evaluación comprende las tareas verificadas en ambos segmentos:
 
 1. Iniciar sesión y registrar una empresa (Solicitante).
 2. Registrar una solicitud de combustible para un equipo (Solicitante).
 3. Consultar el estado y el detalle de un pedido (Solicitante).
 4. Confirmar la recepción y pagar un pedido en línea (Solicitante).
 5. Revisar notificaciones y reportes analíticos (Solicitante).
-
-Las siguientes tareas correspondientes al flujo del segmento Proveedor completarán el alcance de la evaluación heurística tras el registro de sus sesiones de validación:
-
-1. Actualizar inventario y precios (Proveedor).
-2. Aprobar una solicitud y asignar vehículo cisterna y conductor (Proveedor).
+6. Revisar el dashboard comercial y gestionar el inventario de productos y validaciones de registro (Proveedor).
+7. Revisar solicitudes entrantes, gestionar órdenes activas y completar el despacho con vehículos y conductores en Fulfillment (Proveedor).
+8. Consultar reportes, analíticas y notificaciones operativas (Proveedor).
 
 **Escala de severidad**
 
@@ -3095,29 +3495,31 @@ Los hallazgos se califican de acuerdo con la escala de severidad de Jakob Nielse
 
 | # | Problema | Escala de severidad | Heurística / Principio violado |
 |:---:|---|:---:|---|
-| 1 | Ausencia de línea de tiempo de despacho, ETA y botón de contacto directo con el conductor en pedidos activos | 3 | Usability: Visibilidad del estado del sistema (H1) |
+| 1 | Ausencia de línea de tiempo de auditoría y despacho, ETA y botón de contacto directo con el conductor en pedidos activos | 3 | Usability: Visibilidad del estado del sistema (H1) |
 | 2 | Reportes analíticos sin exportación a PDF/Excel ni impresión directa, y comprobante de pago dividido en dos páginas | 3 | Usability: Flexibilidad y eficiencia de uso (H7) |
 | 3 | Falta de alerta prioritaria ante quiebre de stock/cancelación y retardo en reflejar pagos recién confirmados en el historial | 3 | Usability: Visibilidad del estado del sistema (H1) / Ayudar a reconocer y recuperarse de errores (H9) |
-| 4 | Mezcla de etiquetas en inglés dentro de la interfaz en español y marca residual «PrimeFuel» en el inicio de sesión | 2 | Usability: Consistencia y estándares (H4) |
+| 4 | Mezcla de etiquetas en inglés dentro de la interfaz en español en vistas de ambos segmentos y marca residual «PrimeFuel» en el inicio de sesión | 2 | Usability: Consistencia y estándares (H4) |
 | 5 | Validación reactiva de capacidad restante del equipo y falta de filtros por placa o sede en el selector | 2 | Usability: Prevención de errores (H5) / Information Architecture |
 | 6 | Credenciales de acceso presentadas en texto plano sin botones de selección rápida | 2 | Usability: Flexibilidad y eficiencia de uso (H7) |
 | 7 | Presencia de registros incompletos y ausencia de indicador de menor tiempo de entrega en el catálogo | 2 | Usability: Diseño estético y minimalista (H8) / Coincidencia con el mundo real (H2) |
+| 8 | Falta de claridad en la vista de órdenes del proveedor por autocompletado ambiguo y ausencia de filtros explícitos | 2 | Usability: Prevención de errores (H5) / Reconocimiento antes que recuerdo (H6) |
+| 9 | Falta de historial auditable de movimientos e indicadores visibles de rigor operativo en la gestión del proveedor | 2 | Usability: Visibilidad del estado del sistema (H1) / Coincidencia con el mundo real (H2) |
 
 **Descripción de problemas**
 
-#### Problema 1 — Ausencia de línea de tiempo, ETA y contacto directo con el conductor en pedidos activos
+#### Problema 1 — Ausencia de línea de tiempo de auditoría, ETA y contacto directo con el conductor en pedidos activos
 - **Heurística violada:** H1 — Visibilidad del estado del sistema.
 - **Severidad:** `3` (Problema mayor).
-- **Evidencia en entrevistas:** E1 (`06:39`), E2 (`08:15`), E3 (`04:45`).
-- **Descripción:** En el listado y detalle de órdenes (`My Fuel Requests`), la interfaz solo expone un estado genérico («Pendiente» / aprobado) y los datos básicos del conductor y placa sin mostrar la evolución temporal (aprobación, salida de planta, en ruta), el tiempo estimado de arribo (ETA) ni un acceso rápido al teléfono del chofer. Esto obliga a los compradores a recurrir nuevamente a llamadas o WhatsApp para confirmar si la cisterna llegará a obra y coordinar el ingreso, además de presentar recorte horizontal en columnas derechas de la tabla.
+- **Evidencia en entrevistas:** E1 (`06:39`), E2 (`08:15`), E3 (`04:45`), P-E1 (`03:30`).
+- **Descripción:** En el listado y detalle de órdenes (`My Fuel Requests` para comprador y gestión de órdenes en `Ordering` para proveedor), la interfaz expone un estado genérico («Pendiente» / aprobado) y datos básicos del conductor y placa, pero carece de una línea de tiempo auditable con fecha, hora y usuario responsable de cada transición (aprobación, salida de planta, en ruta, entrega), tiempo estimado de arribo (ETA) y acceso directo al teléfono del conductor. En el Segmento 1 esto obliga a volver a llamadas o WhatsApp, mientras que en el Segmento 2 (`P-E1`) la trazabilidad completa de los pedidos fue señalada como un requisito no negociable; además, la tabla del comprador presenta recorte horizontal en las columnas derechas.
 - **Captura de pantalla:**
 
 <div align="center">
   <img src="../assets/chapter-5/ejecucion-tb1/solicitudes-desktop.png" alt="Vista de solicitudes y pedidos del comprador sin línea de tiempo ni contacto directo del conductor" width="750"/>
-  <p><em>Figura 5.3.3.1: Listado de solicitudes en Ordering sin línea de tiempo de despacho, ETA ni enlace directo al conductor asignado.</em></p>
+  <p><em>Figura 5.3.3.1: Listado de solicitudes en Ordering sin línea de tiempo auditable de despacho, ETA ni enlace directo al conductor asignado.</em></p>
 </div>
 
-- **Recomendación:** Incorporar en el detalle del pedido una línea de tiempo cronológica con marca horaria por hito, mostrar el ETA calculado y añadir junto al nombre del conductor asignado su número telefónico con acción directa de llamada/WhatsApp, ajustando además el ancho responsivo de la tabla.
+- **Recomendación:** Incorporar en el detalle del pedido una línea de tiempo de auditoría visible y exportable (con fecha, hora, estado y usuario responsable de cada cambio), mostrar el ETA calculado y añadir junto al nombre del conductor asignado su número telefónico con acción directa de llamada/WhatsApp, ajustando además el ancho responsivo de la tabla.
 
 #### Problema 2 — Reportes sin exportación PDF/Excel ni impresión y factura PDF extendida en dos hojas
 - **Heurística violada:** H7 — Flexibilidad y eficiencia de uso (y H8 — Diseño estético y minimalista en formato de impresión).
@@ -3147,11 +3549,11 @@ Los hallazgos se califican de acuerdo con la escala de severidad de Jakob Nielse
 
 - **Recomendación:** Rehidratar el store y la vista de *Payment History* automáticamente al confirmar el pago desde la API, e introducir severidades visuales (alerta crítica en rojo/ámbar) en **Notifications** cuando un pedido sea rechazado o cancelado, incluyendo un enlace directo hacia proveedores alternativos compatibles.
 
-#### Problema 4 — Mezcla de idioma inglés/español en la interfaz y referencia residual «PrimeFuel»
+#### Problema 4 — Mezcla de idioma inglés/español en la interfaz en ambos segmentos y referencia residual «PrimeFuel»
 - **Heurística violada:** H4 — Consistencia y estándares.
 - **Severidad:** `2` (Problema menor).
-- **Evidencia en entrevistas:** E1 (`14:12`), E2 (`06:10`), y observación directa en las capturas de validación (E3).
-- **Descripción:** Pese a contar con el conmutador `EN | ES`, múltiples encabezados de navegación, botones de acción (`Switch segment`, `Request Refill`, `Pay now`), mensajes de advertencia y descripciones mantienen literales en inglés cuando el usuario navega con perfil hispanohablante, y la pantalla de inicio de sesión todavía muestra la leyenda «B2B Fuel Distribution Platform by PrimeFuel» en lugar de la identidad vigente **FuelPoint**.
+- **Evidencia en entrevistas:** E1 (`14:12`), E2 (`06:10`), y observación directa en las vistas de ambos segmentos en producción (E3, P-E1).
+- **Descripción:** Pese a contar con el conmutador `EN | ES`, múltiples encabezados de navegación, botones de acción (`Switch segment`, `Request Refill`, `Pay now`, `Accept`, `Reject`), nombres de submenús de proveedor (`Pending Requests`, `Orders`, `Collections`, `Fulfillment`) y descripciones mantienen literales en inglés cuando el usuario navega con perfil hispanohablante; además, la pantalla de inicio de sesión todavía muestra la leyenda «B2B Fuel Distribution Platform by PrimeFuel» en lugar de la identidad vigente **FuelPoint**.
 - **Captura de pantalla:**
 
 <div align="center">
@@ -3195,6 +3597,34 @@ Los hallazgos se califican de acuerdo con la escala de severidad de Jakob Nielse
 </div>
 
 - **Recomendación:** Filtrar de los entornos productivos los proveedores sin productos activos (`0 PRODUCTS`) y añadir un indicador visible de tiempo estimado de entrega (SLA) con una insignia destacada para el proveedor de despacho más rápido.
+
+#### Problema 8 — Falta de claridad en la vista de órdenes del proveedor por autocompletado ambiguo y ausencia de filtros explícitos
+- **Heurística violada:** Usability: Prevención de errores (H5) y Reconocimiento antes que recuerdo (H6).
+- **Severidad:** `2` (Problema menor).
+- **Evidencia en entrevistas:** P-E1 (`00:44`).
+- **Descripción:** En la vista de gestión de solicitudes y órdenes del proveedor (`Ordering -> Pending Requests / Orders / Collections`), la presentación carece de etiquetas operativas en español y de filtros explícitos por cliente, estado o fecha, y el participante del segmento proveedor señaló que el comportamiento de autocompletado resulta confuso al momento de localizar o completar datos de una orden. Al no presentar criterios de búsqueda deterministas ni resultados diferenciados, el operador queda expuesto a seleccionar un registro incorrecto durante la atención simultánea de despachos.
+- **Captura de pantalla:**
+
+<div align="center">
+  <img src="../assets/chapter-5/ejecucion-sprint-3/solicitud-proveedor.png" alt="Vista Pending Fuel Requests del módulo Ordering para proveedor sin filtros explícitos de búsqueda" width="750"/>
+  <p><em>Figura 5.3.3.7: Vista Ordering del proveedor con solicitudes pendientes y navegación hacia Orders y Collections sin barra de filtros ni selector unívoco.</em></p>
+</div>
+
+- **Recomendación:** Incorporar filtros explícitos (por código de orden, empresa solicitante, combustible, estado y fecha), etiquetas claras en el idioma activo y reemplazar el autocompletado ambiguo por un buscador con resultados estructurados y selección unívoca.
+
+#### Problema 9 — Falta de historial auditable de movimientos e indicadores visibles de rigor operativo para la adopción del proveedor
+- **Heurística violada:** Usability: Visibilidad del estado del sistema (H1) y Coincidencia entre el sistema y el mundo real (H2).
+- **Severidad:** `2` (Problema menor).
+- **Evidencia en entrevistas:** P-E1 (`01:50`).
+- **Descripción:** Aunque las tarjetas de `Product Inventory` muestran el stock físico, reservado y disponible por tanque junto con las validaciones del formulario de creación, ni el módulo de inventario ni el de órdenes exhiben una bitácora auditable de movimientos (ajustes manuales, descuentos por reserva y responsable del cambio), confirmaciones reforzadas ante operaciones de alto volumen ni constancias de validación funcional, de seguridad y de concurrencia. El participante del segmento proveedor indicó que demostrar rigor técnico y trazabilidad verificable es determinante para confiar despachos reales a la plataforma.
+- **Captura de pantalla:**
+
+<div align="center">
+  <img src="../assets/chapter-5/ejecucion-tb1/inventario-desktop.png" alt="Módulo Product Inventory del proveedor mostrando tarjetas de tanques sin historial auditable ni bitácora de movimientos" width="750"/>
+  <p><em>Figura 5.3.3.8: Vista Product Inventory del proveedor con stock físico, reservado y disponible, sin registro histórico auditable de movimientos ni trazas de verificación operativa.</em></p>
+</div>
+
+- **Recomendación:** Añadir un registro de auditoría consultable para cambios de inventario y transiciones de órdenes, reforzar las confirmaciones de acciones críticas con resumen del impacto en stock/reserva y documentar los resultados de pruebas funcionales, de seguridad y de concurrencia como respaldo para las empresas distribuidoras.
 
 ## 5.4. Video About-the-Product
 
