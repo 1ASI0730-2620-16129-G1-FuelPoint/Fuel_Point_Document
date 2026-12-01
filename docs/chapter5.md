@@ -3198,6 +3198,16 @@ En la especificación OpenAPI / Swagger UI (`https://fulltank-av2-api-hqhk.onren
   <p><em>Figura 5.2.4.6.3: Especificación OpenAPI del endpoint <code>POST /api/v1/authentication/sign-in</code> mostrando cuerpo de petición y contrato de respuesta JWT (<code>200</code> / <code>401</code>).</em></p>
 </div>
 
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-iam-providers.png" alt="Documentación Swagger UI en Render mostrando endpoints de ProviderCompanies (IAM)" width="850"/>
+  <p><em>Figura 5.2.4.6.4: Documentación Swagger UI en producción (Render) — Endpoints de registro y gestión de empresas proveedoras (<code>ProviderCompanies</code>).</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-iam-users.png" alt="Documentación Swagger UI en Render mostrando endpoints de Users (IAM)" width="850"/>
+  <p><em>Figura 5.2.4.6.5: Documentación Swagger UI en producción (Render) — Endpoints de consulta de usuarios, perfil y cambio de contraseña (<code>Users</code>).</em></p>
+</div>
+
 **Endpoints RESTful de IAM (`/api/v1`):**
 
 | Contexto | Método | Ruta | Rol | Operación |
