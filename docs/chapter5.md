@@ -2929,6 +2929,11 @@ El objetivo principal del Sprint 4 es consolidar la autenticación y autorizaci�
 
 **Tablero del Sprint Backlog:** [FullTank · FuelPoint | Sprint 4 en Trello](https://trello.com/b/Y0aPdhdW/sprint-4) — https://trello.com/b/Y0aPdhdW/sprint-4.
 
+<div align="center">
+  <img src="../assets/chapter-5/trello-sprint-4.png" alt="Tablero de Trello oficial de FullTank para el Sprint 4 con las 12 tarjetas de IAM, ACL y Eventos de Dominio en Hecho" width="850"/>
+  <p><em>Figura 5.2.4.3.1. Tablero de Trello oficial de FullTank para el Sprint 4, mostrando las 8 historias técnicas de IAM y 4 soportes de ACL, Eventos de Dominio y Seguridad completados en «Hecho».</em></p>
+</div>
+
 A continuación se detalla la desagregación de las historias técnicas y soportes arquitectónicos en tareas del Sprint Backlog 4, todas completadas en estado **`Done`**:
 
 <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
@@ -3174,8 +3179,18 @@ Se verificó la ejecución integrada de autenticación JWT, control de acceso mu
 En la especificación OpenAPI / Swagger UI (`https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html`), los endpoints protegidos requieren el encabezado `Authorization: Bearer <token>` obtenido tras autenticarse mediante `POST /api/v1/authentication/sign-in`.
 
 <div align="center">
-  <img src="../assets/chapter-5/despliegue/swagger-iam-fulfillment.png" alt="Documentación Swagger UI en Render mostrando endpoints de BuyerCompanies (IAM)" width="850"/>
-  <p><em>Figura 5.2.4.6.1: Documentación Swagger UI en producción (Render) — Endpoints de gestión de empresas (IAM) y operación autenticada.</em></p>
+  <img src="../assets/chapter-5/despliegue/swagger-authorize-jwt.png" alt="Cabecera de Swagger UI FullTank API v1 en Render con botón Authorize JWT" width="850"/>
+  <p><em>Figura 5.2.4.6.1: Documentación Swagger UI en producción (Render) — Cabecera <code>FullTank API v1</code> con botón de autenticación Bearer JWT (<code>Authorize</code>).</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-iam-auth-buyers.png" alt="Documentación Swagger UI en Render mostrando endpoints de Authentication y BuyerCompanies (IAM)" width="850"/>
+  <p><em>Figura 5.2.4.6.2: Documentación Swagger UI en producción (Render) — Endpoints de <code>Authentication</code> (<code>sign-in</code>, <code>sign-up</code>) y gestión de empresas compradoras (<code>BuyerCompanies</code>).</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/swagger-authentication-signin-schema.png" alt="Contrato OpenAPI de POST /api/v1/authentication/sign-in con esquema de petición y respuestas JWT 200 y 401" width="850"/>
+  <p><em>Figura 5.2.4.6.3: Especificación OpenAPI del endpoint <code>POST /api/v1/authentication/sign-in</code> mostrando cuerpo de petición y contrato de respuesta JWT (<code>200</code> / <code>401</code>).</em></p>
 </div>
 
 **Endpoints RESTful de IAM (`/api/v1`):**
@@ -3217,7 +3232,7 @@ En el Sprint 4 se consolidó la separación arquitectónica entre el núcleo de 
 
 ##### Acciones de mejora y cierre
 
-- Completar las sesiones de validación restantes con el segmento de empresas proveedoras y adjuntar las capturas actualizadas de Trello y Swagger para Sprint 3 y Sprint 4.
+- Completar las sesiones de validación restantes con el segmento de empresas proveedoras y, de requerirse para el cierre final, adjuntar captura de ejecución xUnit (`dotnet test`) y del panel de Render.
 - Incorporar las mejoras de usabilidad priorizadas en la evaluación heurística ([5.3.3](#533-evaluaciones-según-heurísticas)) para el cierre final del producto.
 
 ---
