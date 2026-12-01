@@ -2806,7 +2806,6 @@ El cuarto sprint se dedicó a incorporar la capa de seguridad e identidad (**IAM
         <td>
           Corvacho Damian, Brayan Alexis — U20231A257<br>
           Huingo Tello, Frank Anthony — U202319057<br>
-          Payano Puchuri, Joan Fabricio — U202318620<br>
           Mantilla Maldonado, Enrique Manuel — U20231B842
         </td>
     </tr>
@@ -2903,16 +2902,6 @@ En el Sprint 4 el equipo distribuyó el liderazgo técnico (`L`) y la colaboraci
             <td align="center">C</td>
             <td align="center">C</td>
             <td align="center"><strong>L</strong></td>
-        </tr>
-        <tr>
-            <td>Payano Puchuri, Joan Fabricio</td>
-            <td>joanfpp2-ai</td>
-            <td align="center">C</td>
-            <td align="center">C</td>
-            <td align="center">C</td>
-            <td align="center">C</td>
-            <td align="center">C</td>
-            <td align="center">C</td>
         </tr>
     </tbody>
 </table>
@@ -3013,7 +3002,7 @@ A continuación se detalla la desagregación de las historias técnicas y soport
         <td>Manejadores de eventos de dominio</td>
         <td>Implementar <code>RequestApprovedEvent</code>, <code>OrderDispatchedEvent</code>, <code>OrderReceivedEvent</code>, <code>OrderCancelledEvent</code> (<code>OrderWorkflowEventHandler</code>) y <code>PaymentCompletedEvent</code> (<code>PaymentCompletedEventHandler</code>).</td>
         <td align="center">6</td>
-        <td>Enrique Mantilla, Joan Payano</td>
+        <td>Enrique Mantilla, Brayan Corvacho</td>
         <td align="center">Done</td>
     </tr>
     <tr>
@@ -3392,7 +3381,7 @@ La evaluación de experiencia de usuario se ejecutó aplicando las **10 heuríst
 | **Curso** | 1ASI0730 Aplicaciones Web |
 | **Sección** | 16129 |
 | **Profesor** | Sánchez Seña, Alberto Wilmer |
-| **Auditor** | Equipo FuelPoint — Frank Anthony Huingo Tello, Brayan Alexis Corvacho Damian, Enrique Manuel Mantilla Maldonado y Joan Fabricio Payano Puchuri |
+| **Auditor** | Equipo FuelPoint — Frank Anthony Huingo Tello, Brayan Alexis Corvacho Damian y Enrique Manuel Mantilla Maldonado |
 | **Cliente(s)** | Segmento 1 (Solicitantes): Daniel Angelo Siqueiros Cruz, Carlos Gutierrez y Alessandro Gonzales; Segmento 2 (Proveedores): Samuel Roca Rey |
 | **Site o App a evaluar** | FullTank Web Application ([https://full-tank-964e2.web.app/](https://full-tank-964e2.web.app/)) |
 
