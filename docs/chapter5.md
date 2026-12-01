@@ -3242,7 +3242,12 @@ En la especificación OpenAPI / Swagger UI (`https://fulltank-av2-api-hqhk.onren
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-Las capacidades de **IAM**, **ACL** y **Eventos de Dominio** operan en producción sobre el servicio `fulltank-av2-api` en **Render** (`https://fulltank-av2-api-hqhk.onrender.com`) con clave criptográfica JWT configurada en variables de entorno seguras de la plataforma y persistencia en **PostgreSQL 18** (`fulltank-av2-postgres`), conectadas de forma continua con el módulo `iam` del frontend en **Firebase Hosting** (`https://full-tank-964e2.web.app/iam/login`).
+Las capacidades de **IAM**, **ACL** y **Eventos de Dominio** operan en producción sobre el servicio `fulltank-av2-api-hqhk` en **Render** (`https://fulltank-av2-api-hqhk.onrender.com`) con clave criptográfica JWT configurada en variables de entorno seguras de la plataforma y persistencia en **PostgreSQL 18** (`fulltank-av2-postgres-hqhk`), conectadas de forma continua con el módulo `iam` del frontend en **Firebase Hosting** (`https://full-tank-964e2.web.app/iam/login`).
+
+<div align="center">
+  <img src="../assets/chapter-5/despliegue/render-dashboard-sprint4.png" alt="Panel del proyecto fulltank-av2 en Render mostrando fulltank-av2-api-hqhk en estado Deployed y fulltank-av2-postgres-hqhk Available" width="850"/>
+  <p><em>Figura 5.2.4.7.1: Panel de Render (proyecto <code>fulltank-av2</code>, entorno <code>av2</code>) con el Web Service Docker <code>fulltank-av2-api-hqhk</code> en estado <code>Deployed</code> y la base <code>fulltank-av2-postgres-hqhk</code> (PostgreSQL 18) en estado <code>Available</code> en Oregon.</em></p>
+</div>
 
 ---
 
@@ -3252,7 +3257,7 @@ En el Sprint 4 se consolidó la separación arquitectónica entre el núcleo de 
 
 ##### Acciones de mejora y cierre
 
-- Completar las sesiones de validación restantes con el segmento de empresas proveedoras y, de requerirse para el cierre final, adjuntar captura del panel de Render.
+- Completar las sesiones de validación restantes con el segmento de empresas proveedoras para el cierre final del producto.
 - Incorporar las mejoras de usabilidad priorizadas en la evaluación heurística ([5.3.3](#533-evaluaciones-según-heurísticas)) para el cierre final del producto.
 
 ---
