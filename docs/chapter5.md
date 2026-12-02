@@ -118,7 +118,7 @@ A la fecha del presente informe, la organización oficial cuenta con cuatro repo
    * **Nombre:** `Full_Tank_Backend`
    * **Propósito:** Aloja la API RESTful de FullTank desarrollada en C# con ASP.NET Core (.NET 10), Entity Framework Core 10 y PostgreSQL 18 (con soporte de contenedorización local en MySQL 8), organizada como monolito modular con nueve Bounded Contexts (`Iam`, `Catalog`, `Inventory`, `Ordering`, `Equipment`, `Fulfillment`, `Payment`, `Notification`, `ReportingAndAnalytics`) sobre una capa común (`Shared`). Incluye el proyecto de pruebas `TechnoSac.FullTank.Platform.Tests`, el `Dockerfile` de la API y el Blueprint `render.yaml`.
    * **URL pública:** [https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend)
-   * **URL de despliegue en producción:** [https://fulltank-av2-api-hqhk.onrender.com](https://fulltank-av2-api-hqhk.onrender.com) ([Documentación Swagger UI](https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html) — https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html)
+   * **URL de despliegue en producción:** [https://fulltank-av2-api-hqhk.onrender.com/health](https://fulltank-av2-api-hqhk.onrender.com/health) ([Documentación Swagger UI](https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html) — https://fulltank-av2-api-hqhk.onrender.com/swagger/index.html)
 
 #### Estrategia de Ramificación GitFlow
 
@@ -3068,7 +3068,7 @@ A continuación se detalla la desagregación de las historias técnicas y soport
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
-Los commits correspondientes a **Eventos de Dominio**, **contratos ACL**, **Bounded Context IAM** y **pruebas de seguridad y orquestación** se registran en [Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend) — https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend:
+Los commits correspondientes a **Eventos de Dominio**, **contratos ACL**, **Bounded Context IAM** y **pruebas de seguridad y orquestación** se registran en [Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend) — [https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend](https://github.com/1ASI0730-2620-16129-G1-FuelPoint/Full_Tank_Backend):
 
 <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
     <thead>
